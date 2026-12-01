@@ -24,6 +24,7 @@
    "area_m2": 1055589,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://www.osakacastlepark.jp/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -74,6 +75,7 @@
    "area_m2": 661132,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://nagaipark.com/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -125,6 +127,7 @@
    "area_m2": 1226698,
    "area_note": "開設面積（守口市域を含む）。うち大阪市域 686,768㎡",
    "operator": "大阪市",
+   "official_url": "https://www.tsurumi-ryokuchi.jp/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -176,6 +179,7 @@
    "area_m2": 261821,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://www.tennoji-park.jp/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -227,6 +231,7 @@
    "area_m2": 96723,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-utsubo/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -275,6 +280,7 @@
    "area_m2": 96275,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nakanoshima/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -322,6 +328,7 @@
    "area_m2": 73195,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-ogimachi/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -371,6 +378,7 @@
    "area_m2": 151000,
    "area_note": "開設面積 15.1ha（府営公園一覧より）",
    "operator": "大阪府（府営公園）",
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/suminoe_top",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -414,6 +422,7 @@
    "area_m2": 80000,
    "area_note": "開設面積 8.0ha（府営公園一覧より）",
    "operator": "大阪府（府営公園）",
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/sumiyoshi_top",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -457,6 +466,7 @@
    "area_m2": 237236,
    "area_note": "北区域 55,819㎡＋都島区域 181,417㎡の合計",
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-sakuranomiya/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -505,6 +515,7 @@
    "area_m2": 96481,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-shirokita/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -554,6 +565,7 @@
    "area_m2": 208820,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nankochuo/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -602,6 +614,7 @@
    "area_m2": 124811,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-yahataya/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -650,6 +663,7 @@
    "area_m2": 111970,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-chishima/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -698,6 +712,7 @@
    "area_m2": 130135,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nakajima/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -746,6 +761,7 @@
    "area_m2": 69137,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://www.city.osaka.lg.jp/kita/page/0000002170.html",
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -791,6 +807,7 @@
    "area_m2": 54119,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -840,6 +857,7 @@
    "area_m2": 34658,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://umekita.com/midori/",
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -888,6 +906,7 @@
    "area_m2": 66765,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -935,6 +954,7 @@
    "area_m2": 55438,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -980,6 +1000,7 @@
    "area_m2": 46880,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1027,6 +1048,7 @@
    "area_m2": 45299,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1074,6 +1096,7 @@
    "area_m2": 47644,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1121,6 +1144,7 @@
    "area_m2": 53685,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-shorenji/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1168,6 +1192,7 @@
    "area_m2": 44116,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1215,6 +1240,7 @@
    "area_m2": 42376,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1262,6 +1288,7 @@
    "area_m2": 41307,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1310,6 +1337,7 @@
    "area_m2": 40775,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1358,6 +1386,7 @@
    "area_m2": 39825,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1407,6 +1436,7 @@
    "area_m2": 37940,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1454,6 +1484,7 @@
    "area_m2": 37516,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1501,6 +1532,7 @@
    "area_m2": 35390,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1548,6 +1580,7 @@
    "area_m2": 35264,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1595,6 +1628,7 @@
    "area_m2": 34802,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1642,6 +1676,7 @@
    "area_m2": 34488,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1690,6 +1725,7 @@
    "area_m2": 33504,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/naniwanomiya/",
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -1736,6 +1772,7 @@
    "area_m2": 27979,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1784,6 +1821,7 @@
    "area_m2": 33441,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1831,6 +1869,7 @@
    "area_m2": 32681,
    "area_note": null,
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1878,6 +1917,7 @@
    "area_m2": null,
    "area_note": "都市公園一覧表に該当なし（未確認）",
    "operator": "大阪市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -1920,6 +1960,7 @@
    "area_m2": 1263000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://hattori-ryokuchi.com/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1965,6 +2006,7 @@
    "area_m2": 838000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://www.mino-park.jp/",
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -2008,6 +2050,7 @@
    "area_m2": 324000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://neyagawa.osaka-park.or.jp/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2051,6 +2094,7 @@
    "area_m2": 737000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://yamadaike.osaka-park.or.jp/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2094,6 +2138,7 @@
    "area_m2": 410000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://fukakitaryokuchi.jp/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2140,6 +2185,7 @@
    "area_m2": 422000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://kyuhoji-ryokuchi.jp/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2185,6 +2231,7 @@
    "area_m2": 438000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://hiraoka.osaka-park.or.jp/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2228,6 +2275,7 @@
    "area_m2": 463000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/nagano_top",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2271,6 +2319,7 @@
    "area_m2": 657000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://nishikori.osaka-park.or.jp/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2314,6 +2363,7 @@
    "area_m2": 737000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/ishikawa_top",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2357,6 +2407,7 @@
    "area_m2": 1015000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://oizumi.osaka-park.or.jp/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2401,6 +2452,7 @@
    "area_m2": 751000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://hamadera.osaka-park.or.jp/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2444,6 +2496,7 @@
    "area_m2": 411000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://nishikinohama-park.com/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2488,6 +2541,7 @@
    "area_m2": 661000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://tonboike-osakap.com/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2532,6 +2586,7 @@
    "area_m2": 204000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://rinku.osaka-park.or.jp/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -2577,6 +2632,7 @@
    "area_m2": 401000,
    "area_note": null,
    "operator": "大阪府（府営公園）",
+   "official_url": "https://sennan.osaka-park.or.jp/",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2620,6 +2676,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "大阪府",
+   "official_url": "https://www.expo70-park.jp/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2671,6 +2728,7 @@
    "area_m2": 405300,
    "area_note": null,
    "operator": "堺市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -2712,6 +2770,7 @@
    "area_m2": 387500,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2757,6 +2816,7 @@
    "area_m2": 335800,
    "area_note": null,
    "operator": "堺市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -2797,6 +2857,7 @@
    "area_m2": 177100,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kanaoka.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2842,6 +2903,7 @@
    "area_m2": 173500,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kozen/index.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2887,6 +2949,7 @@
    "area_m2": 171900,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.sakai-fureainomori.jp/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -2931,6 +2994,7 @@
    "area_m2": 163000,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohama.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2976,6 +3040,7 @@
    "area_m2": 154600,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohasu.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3021,6 +3086,7 @@
    "area_m2": 131200,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kamotani.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3065,6 +3131,7 @@
    "area_m2": 126700,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/nisihara.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3110,6 +3177,7 @@
    "area_m2": 110600,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/sinhinoo.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3154,6 +3222,7 @@
    "area_m2": 91800,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/miike.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3197,6 +3266,7 @@
    "area_m2": 90000,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/shirasagi.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3241,6 +3311,7 @@
    "area_m2": 78000,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/harayamakouen.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3286,6 +3357,7 @@
    "area_m2": 74100,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/baraike.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3336,6 +3408,7 @@
    "area_m2": 70600,
    "area_note": null,
    "operator": "堺市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -3376,6 +3449,7 @@
    "area_m2": 68900,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/niwashiro.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3419,6 +3493,7 @@
    "area_m2": 64300,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/doigawa.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3463,6 +3538,7 @@
    "area_m2": 62100,
    "area_note": null,
    "operator": "堺市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -3503,6 +3579,7 @@
    "area_m2": 59000,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/harumi.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3546,6 +3623,7 @@
    "area_m2": 53700,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/shiroyama.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3589,6 +3667,7 @@
    "area_m2": 43900,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/tyayama.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3632,6 +3711,7 @@
    "area_m2": 42600,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/akasaka.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3675,6 +3755,7 @@
    "area_m2": 41400,
    "area_note": null,
    "operator": "堺市",
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/ebaraooike.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3725,6 +3806,7 @@
    "area_m2": 45600,
    "area_note": null,
    "operator": "高槻市",
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5516.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3768,6 +3850,7 @@
    "area_m2": 339800,
    "area_note": null,
    "operator": "高槻市",
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5514.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3812,6 +3895,7 @@
    "area_m2": 426500,
    "area_note": null,
    "operator": "高槻市",
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5519.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3855,6 +3939,7 @@
    "area_m2": 83000,
    "area_note": null,
    "operator": "高槻市",
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5513.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3899,6 +3984,7 @@
    "area_m2": 44700,
    "area_note": null,
    "operator": "高槻市",
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5521.html",
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -3940,6 +4026,7 @@
    "area_m2": 21900,
    "area_note": null,
    "operator": "高槻市",
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5520.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3983,6 +4070,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "高槻市",
+   "official_url": "https://www.seibu-la.co.jp/park/ama-sitepark/",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4033,6 +4121,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "豊中市",
+   "official_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/hokubu/senrityuo.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4082,6 +4171,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "豊中市",
+   "official_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/seibu/teshima.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4125,6 +4215,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "東大阪市",
+   "official_url": "https://hanazono-centralparks-hos.com/",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4169,6 +4260,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "茨木市",
+   "official_url": "https://www.city.ibaraki.osaka.jp/kikou/kensetsu/koen/menu/koen_yugu/koen_yugu_syokai/nisigawara.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4217,6 +4309,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "茨木市",
+   "official_url": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4265,6 +4358,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "河内長野市",
+   "official_url": "https://www.city.kawachinagano.lg.jp/soshiki/23/4034.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4308,6 +4402,7 @@
    "area_m2": 92940,
    "area_note": null,
    "operator": "枚方市",
+   "official_url": "https://www.city.hirakata.osaka.jp/0000004640.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4351,6 +4446,7 @@
    "area_m2": 50165,
    "area_note": null,
    "operator": "枚方市",
+   "official_url": "https://www.city.hirakata.osaka.jp/0000004707.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4394,6 +4490,7 @@
    "area_m2": 65175,
    "area_note": null,
    "operator": "枚方市",
+   "official_url": "https://www.city.hirakata.osaka.jp/0000049238.html",
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4438,6 +4535,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "寝屋川市",
+   "official_url": "https://www.city.neyagawa.osaka.jp/organization_list/toshidesign/toshiyonka/sinai_no_kouenn_ni_tuite/tosikouenn_no_syoukai/1378271780241.html",
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4480,6 +4578,7 @@
    "area_m2": null,
    "area_note": null,
    "operator": "貝塚市",
+   "official_url": "https://www.city.kaizuka.lg.jp/kakuka/toshiseibi/koen/menu/kouennituite/kouen_ryokuti_itiran/mizumakouen.html",
    "facilities": {
     "playground": null,
     "toilet": true,

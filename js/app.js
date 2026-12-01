@@ -22,6 +22,9 @@
 
   /* ---------- 広告（もしもアフィリエイト経由の楽天市場） ---------- */
   var MOSHIMO = 'a_id=5916582&p_id=54&pc_id=54&pl_id=616';
+  // 口コミ投稿フォーム（Googleフォーム。公園名を入力済みの状態で開く）
+  var REVIEW_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSfXvmP1nJTSmlN2mtjYqtNroQCIyRDbxeuUi2MrlZ1-OLOVgQ/viewform';
+  var REVIEW_PARK_ENTRY = 'entry.651536073';
   // 商品ページは売り切れで消えることがあるので、楽天市場の検索結果にリンクする
   var SEASON_ITEMS = {
     spring: { title: '春のおでかけグッズ', items: [['お花見用レジャーシート', 'お花見 レジャーシート'], ['ピクニックバスケット', 'ピクニック バスケット'], ['子ども用の日焼け止め', '日焼け止め 子供']] },
@@ -248,6 +251,17 @@
       '</li>';
   }
 
+  function reviewUrl(p) {
+    var label = p.name + (placeLabel(p) ? '（' + placeLabel(p) + '）' : '');
+    return REVIEW_FORM + '?usp=pp_url&' + REVIEW_PARK_ENTRY + '=' + encodeURIComponent(label);
+  }
+
+  function officialBtnHtml(p) {
+    return /^https?:\/\//.test(p.official_url || '') ?
+      '<a class="btn btn-ghost" href="' + esc(p.official_url) + '" target="_blank" rel="noopener">公式HPへ</a>' :
+      '<span class="btn btn-disabled" aria-disabled="true" title="公式HPが見つかっていません">公式HPなし</span>';
+  }
+
   function cardHtml(p) {
     var checked = hasKnown(p) && p.checked_at ?
       '<span class="checked-mini">設備確認 ' + esc(p.checked_at) + '</span>' : '';
@@ -259,6 +273,8 @@
       '<ul class="fac-mini" aria-label="設備">' + cardFacilitiesHtml(p) + '</ul>' +
       '<div class="card-actions">' +
       '<button type="button" class="btn" data-open="' + esc(p.id) + '">詳しく見る</button>' +
+      officialBtnHtml(p) +
+      '<a class="btn btn-ghost" href="' + esc(reviewUrl(p)) + '" target="_blank" rel="noopener">口コミ</a>' +
       '<button type="button" class="btn btn-ghost" data-locate="' + esc(p.id) + '">地図で見る</button>' +
       '</div></li>';
   }
