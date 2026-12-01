@@ -22,9 +22,6 @@
 
   /* ---------- 広告（もしもアフィリエイト経由の楽天市場） ---------- */
   var MOSHIMO = 'a_id=5916582&p_id=54&pc_id=54&pl_id=616';
-  // 口コミ投稿フォーム（Googleフォーム。公園名を入力済みの状態で開く）
-  var REVIEW_FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSfXvmP1nJTSmlN2mtjYqtNroQCIyRDbxeuUi2MrlZ1-OLOVgQ/viewform';
-  var REVIEW_PARK_ENTRY = 'entry.651536073';
   // 商品ページは売り切れで消えることがあるので、楽天市場の検索結果にリンクする
   var SEASON_ITEMS = {
     spring: { title: '春のおでかけグッズ', items: [['お花見用レジャーシート', 'お花見 レジャーシート'], ['ピクニックバスケット', 'ピクニック バスケット'], ['子ども用の日焼け止め', '日焼け止め 子供']] },
@@ -251,9 +248,17 @@
       '</li>';
   }
 
-  function reviewUrl(p) {
-    var label = p.name + (placeLabel(p) ? '（' + placeLabel(p) + '）' : '');
-    return REVIEW_FORM + '?usp=pp_url&' + REVIEW_PARK_ENTRY + '=' + encodeURIComponent(label);
+  // 口コミ（表示・投稿フォームは js/reviews.js）
+  function reviewLabel(p) {
+    return p.name + (placeLabel(p) ? '（' + placeLabel(p) + '）' : '');
+  }
+
+  function reviewsSectionHtml(p) {
+    return '<section class="reviews" id="modal-reviews" data-reviews-park="' + esc(p.name) + '" data-reviews-label="' +
+      esc(reviewLabel(p)) + '"><h3>口コミ</h3><div class="review-summary-slot"></div>' +
+      '<ul class="review-list"><li class="review-empty">口コミを読み込んでいます…</li></ul>' +
+      '<p><a class="btn review-write" href="#" target="_blank" rel="noopener">口コミを書く</a></p>' +
+      '<p class="review-note">口コミは利用者の個人の感想です。投稿は数分後に表示されます。</p></section>';
   }
 
   function officialBtnHtml(p) {
@@ -274,7 +279,7 @@
       '<div class="card-actions">' +
       '<button type="button" class="btn" data-open="' + esc(p.id) + '">詳しく見る</button>' +
       officialBtnHtml(p) +
-      '<a class="btn btn-ghost" href="' + esc(reviewUrl(p)) + '" target="_blank" rel="noopener">口コミ</a>' +
+      '<button type="button" class="btn btn-ghost" data-open="' + esc(p.id) + '" data-open-reviews>口コミ</button>' +
       '<button type="button" class="btn btn-ghost" data-locate="' + esc(p.id) + '">地図で見る</button>' +
       '</div></li>';
   }
@@ -398,6 +403,7 @@
       '<p class="checked">設備の確認日：<strong>' + esc(p.checked_at || '未確認') + '</strong>' +
       (p.check_method ? '（確認方法：' + esc(p.check_method) + '）' : '') +
       '<br><small>「未確認」は、設備が無いという意味ではありません。お出かけ前に公式情報をご確認ください。</small></p>' +
+      reviewsSectionHtml(p) +
       (SHOW_ADS ? '<div class="ad-slot" style="margin-top:16px" aria-label="広告"><span class="ad-label">広告</span>' +
       '<p class="ad-title">この公園へのおでかけにあると便利（楽天市場）</p>' +
       adLinksHtml(detailAdItems(p)) + '</div>' : '') +
@@ -414,16 +420,18 @@
       '</div></div>';
   }
 
-  function openModal(id, push) {
+  function openModal(id, push, toReviews) {
     var p = byId(id);
     if (!p) return;
     lastFocus = document.activeElement;
     $('modal-body').innerHTML = detailHtml(p);
+    if (window.ParkReviews) window.ParkReviews.mountPark($('modal-reviews'));
     $('modal').hidden = false;
     document.body.style.overflow = 'hidden';
     document.title = p.name + '｜おおさか公園さがし';
     setActive(id, false);
     $('modal').querySelector('.modal-panel').focus();
+    if (toReviews && $('modal-reviews')) $('modal-reviews').scrollIntoView({ block: 'start' });
     if (push !== false && location.hash !== '#park=' + id) history.pushState(null, '', '#park=' + id);
   }
 
@@ -505,13 +513,23 @@
         // 公園名のリンク：新しいタブで開く操作（Ctrl/⌘/Shift/中クリック）はそのまま公園ページへ
         if (op.tagName === 'A' && (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0)) return;
         e.preventDefault();
-        openModal(op.getAttribute('data-open'));
+        openModal(op.getAttribute('data-open'), true, op.hasAttribute('data-open-reviews'));
         return;
       }
       if (e.target.closest('[data-close]')) closeModal();
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
     window.addEventListener('popstate', fromHash);
+  }
+
+  function mountLatestReviews() {
+    if (!window.ParkReviews || !$('latest-reviews')) return;
+    var byKey = {};
+    state.parks.forEach(function (p) { byKey[window.ParkReviews.normName(p.name)] = p; });
+    window.ParkReviews.mountLatest($('latest-reviews'), function (key) {
+      var p = byKey[key];
+      return p ? { href: parkUrl(p), id: p.id } : null;
+    });
   }
 
   function showError(msg) {
@@ -530,6 +548,7 @@
         if (window.L) initMap(); else $('map').textContent = '地図を読み込めませんでした。';
         render();
         fromHash();
+        mountLatestReviews();
         document.documentElement.setAttribute('data-ready', 'true');
       })
       .catch(function (err) {
