@@ -25,6 +25,31 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://www.osakacastlepark.jp/",
+   "parking": {
+    "total_spaces": 314,
+    "lots": [
+     {
+      "name": "大阪城公園駅前駐車場",
+      "spaces": 171
+     },
+     {
+      "name": "森ノ宮駐車場",
+      "spaces": 143
+     }
+    ],
+    "free": false,
+    "fee": "8〜22時 平日1時間400円／土日祝1時間500円、22〜8時 1時間200円",
+    "hours": "終日",
+    "discount": "障がい者手帳等の提示で入庫当日24時までの最大料金が平日400円・土日祝500円",
+    "notes": "一般車はこの2か所。城南第1・第2は団体バス専用",
+    "sources": [
+     {
+      "url": "https://www.osakacastle.net/access/",
+      "title": "大阪城天守閣 アクセス（駐車場）"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -76,6 +101,39 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://nagaipark.com/",
+   "parking": {
+    "total_spaces": 410,
+    "lots": [
+     {
+      "name": "長居公園地下駐車場",
+      "spaces": 255
+     },
+     {
+      "name": "スタジアム前駐車場",
+      "spaces": 118
+     },
+     {
+      "name": "長居植物園前駐車場",
+      "spaces": 37
+     }
+    ],
+    "free": false,
+    "fee": "地下駐車場：平日60分350円・最大1,000円／土日祝30分300円・最大2,000円（市の告示）。スタジアム前・植物園前の料金は公式で未確認",
+    "hours": "地下 7:00〜23:00、スタジアム前・植物園前 24時間",
+    "discount": null,
+    "notes": "植物園前駐車場は利用規制あり（2026-10-04から2027年11月ごろまで、内容は公式PDF参照）。スタジアム前の台数はバイク分を含む。イベント日は特別料金の日あり",
+    "sources": [
+     {
+      "url": "https://nagaipark.com/access/",
+      "title": "長居公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/koho/cmsfiles/0000018/18002/18002.pdf",
+      "title": "大阪市告示第1235号 長居公園地下駐車場の利用料金（2026-09-15）"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -128,6 +186,47 @@
    "area_note": "開設面積（守口市域を含む）。うち大阪市域 686,768㎡",
    "operator": "大阪市",
    "official_url": "https://www.tsurumi-ryokuchi.jp/",
+   "parking": {
+    "total_spaces": 1717,
+    "lots": [
+     {
+      "name": "中央第一駐車場",
+      "spaces": 760
+     },
+     {
+      "name": "中央第二駐車場",
+      "spaces": 239
+     },
+     {
+      "name": "南駐車場",
+      "spaces": 360
+     },
+     {
+      "name": "南第二駐車場",
+      "spaces": 141
+     },
+     {
+      "name": "北西駐車場",
+      "spaces": 148
+     },
+     {
+      "name": "西駐車場",
+      "spaces": 69
+     }
+    ],
+    "free": false,
+    "fee": "普通車 60分300円。24時間最大 平日700円／土日祝1,000〜1,400円（駐車場により異なる）。中央第二は夜間19〜7時 120分100円",
+    "hours": "24時間出庫可（中央第一は22時〜翌4時入庫不可）",
+    "discount": "障がい者手帳等の提示で24時間上限300円（パークセンターで事前認証すると200円）",
+    "notes": "休日は大変混雑。こどもの森は北西駐車場が便利。全駐車場キャッシュレス可",
+    "sources": [
+     {
+      "url": "https://www.tsurumi-ryokuchi.jp/access/",
+      "title": "花博記念公園鶴見緑地 アクセス（駐車場のご案内）"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -180,6 +279,27 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://www.tennoji-park.jp/",
+   "parking": {
+    "total_spaces": 70,
+    "lots": [
+     {
+      "name": "Pat天王寺区茶臼山駐車場（隣接・てんしば公式で案内）",
+      "spaces": 70
+     }
+    ],
+    "free": false,
+    "fee": "8〜20時 平日20分300円／土日祝15分300円、20〜8時 60分100円。当日最大 平日1,500円／土日祝2,500円",
+    "hours": "24時間",
+    "discount": null,
+    "notes": "公園専用ではなく隣接の時間貸し駐車場。最大料金は繰り返し加算",
+    "sources": [
+     {
+      "url": "https://www.tennoji-park.jp/access/",
+      "title": "てんしば アクセス・パーキング"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -232,6 +352,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-utsubo/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -281,6 +402,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nakanoshima/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -329,6 +451,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-ogimachi/",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -379,6 +502,27 @@
    "area_note": "開設面積 15.1ha（府営公園一覧より）",
    "operator": "大阪府（府営公園）",
    "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/suminoe_top",
+   "parking": {
+    "total_spaces": 63,
+    "lots": [
+     {
+      "name": "住之江公園駐車場",
+      "spaces": 63
+     }
+    ],
+    "free": false,
+    "fee": "8〜19時 最初の1時間390円・以降1時間100円。最大 平日800円／休日1,600円。19〜8時は一律300円",
+    "hours": "24時間",
+    "discount": null,
+    "notes": "野球大会・運動会などで一般利用できない場合あり",
+    "sources": [
+     {
+      "url": "https://www.toshi-kouen.jp/staticpages/index.php/suminoe_access",
+      "title": "住之江公園 アクセス（駐車場）"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -423,6 +567,7 @@
    "area_note": "開設面積 8.0ha（府営公園一覧より）",
    "operator": "大阪府（府営公園）",
    "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/sumiyoshi_top",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -467,6 +612,7 @@
    "area_note": "北区域 55,819㎡＋都島区域 181,417㎡の合計",
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-sakuranomiya/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -516,6 +662,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-shirokita/",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -566,6 +713,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nankochuo/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -615,6 +763,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-yahataya/",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -664,6 +813,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-chishima/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -713,6 +863,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nakajima/",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -762,6 +913,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://www.city.osaka.lg.jp/kita/page/0000002170.html",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -808,6 +960,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -858,6 +1011,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://umekita.com/midori/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -907,6 +1061,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -955,6 +1110,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -1001,6 +1157,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1049,6 +1206,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1097,6 +1255,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1145,6 +1304,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-shorenji/",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1193,6 +1353,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1241,6 +1402,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1289,6 +1451,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1338,6 +1501,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1387,6 +1551,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1437,6 +1602,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1485,6 +1651,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1533,6 +1700,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1581,6 +1749,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1629,6 +1798,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1677,6 +1847,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1726,6 +1897,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/naniwanomiya/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -1773,6 +1945,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -1822,6 +1995,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1870,6 +2044,7 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -1918,6 +2093,7 @@
    "area_note": "都市公園一覧表に該当なし（未確認）",
    "operator": "大阪市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -1961,6 +2137,43 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://hattori-ryokuchi.com/",
+   "parking": {
+    "total_spaces": 697,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": 206
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": 140
+     },
+     {
+      "name": "第3駐車場",
+      "spaces": 274
+     },
+     {
+      "name": "第4駐車場",
+      "spaces": 77
+     },
+     {
+      "name": "植物園駐車場",
+      "spaces": null
+     }
+    ],
+    "free": false,
+    "fee": "普通車 最初の1時間390円〜。1日最大 平日1,130円（第1・第2・第5は1,000円）／土日祝1,330円",
+    "hours": null,
+    "discount": "障がい者手帳等（ミライロID可）の提示で免除",
+    "notes": "春・秋の繁忙期は満車あり。繁忙期・プール期間はスポーツ広場A・B（計1,023台）などを臨時駐車場に",
+    "sources": [
+     {
+      "url": "https://hattori-ryokuchi.com/access/",
+      "title": "服部緑地 アクセス（駐車場）"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2007,6 +2220,7 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://www.mino-park.jp/",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -2051,6 +2265,35 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://neyagawa.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 454,
+    "lots": [
+     {
+      "name": "第1（北）駐車場",
+      "spaces": 244
+     },
+     {
+      "name": "第2（南）駐車場",
+      "spaces": 210
+     }
+    ],
+    "free": false,
+    "fee": "普通車 最大 平日800円／土日祝1,490円（10時間超〜24時間）",
+    "hours": "24時間",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額免除",
+    "notes": "春・秋の繁忙期は満車あり。現金のみ",
+    "sources": [
+     {
+      "url": "https://neyagawa.osaka-park.or.jp/access/",
+      "title": "寝屋川公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2095,6 +2338,39 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://yamadaike.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 460,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": 165
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": 295
+     },
+     {
+      "name": "臨時駐車場",
+      "spaces": null
+     }
+    ],
+    "free": false,
+    "fee": "普通車 平日1時間190円〜最大800円／土日祝1時間390円〜最大1,490円",
+    "hours": null,
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額免除",
+    "notes": "春・秋の日曜・祝日は満車あり",
+    "sources": [
+     {
+      "url": "https://yamadaike.osaka-park.or.jp/access/",
+      "title": "山田池公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2139,6 +2415,35 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://fukakitaryokuchi.jp/",
+   "parking": {
+    "total_spaces": null,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": null
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": null
+     }
+    ],
+    "free": false,
+    "fee": "普通車 1時間300円〜8時間超24時間まで1,100円（土日祝は1時間390円〜最大1,350円）",
+    "hours": "24時間365日",
+    "discount": "障がい者手帳等による免除あり（申請方法は公式参照）",
+    "notes": "高さ2.1m以上の車・大型車は第1駐車場。気象・地震などで利用できない場合あり",
+    "sources": [
+     {
+      "url": "https://fukakitaryokuchi.jp/guide",
+      "title": "深北緑地 施設利用案内（駐車場）"
+     },
+     {
+      "url": "https://fukakitaryokuchi.jp/access",
+      "title": "深北緑地 アクセス"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2186,6 +2491,31 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://kyuhoji-ryokuchi.jp/",
+   "parking": {
+    "total_spaces": 947,
+    "lots": [
+     {
+      "name": "第1〜第4駐車場（合計）",
+      "spaces": 947
+     }
+    ],
+    "free": false,
+    "fee": "普通車 1時間390円〜8時間超24時間まで1,350円。夜間20時〜翌7時は1時間120円・最大360円。現金のみ",
+    "hours": null,
+    "discount": "障がい者手帳の提示で免除（出庫時にコントロールセンターへ電話）",
+    "notes": "春・秋の繁忙期は満車あり。空き状況は公式Xで案内。車いす用区画 第1:5台・第2:4台・第3:3台",
+    "sources": [
+     {
+      "url": "https://kyuhoji-ryokuchi.jp/access.html",
+      "title": "久宝寺緑地 アクセス方法（駐車場）"
+     },
+     {
+      "url": "https://kyuhoji-ryokuchi.jp/guide.html",
+      "title": "久宝寺緑地 ご利用案内（駐車料金）"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2232,6 +2562,7 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://hiraoka.osaka-park.or.jp/",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2276,6 +2607,7 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/nagano_top",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2320,6 +2652,35 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://nishikori.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 245,
+    "lots": [
+     {
+      "name": "南駐車場",
+      "spaces": 245
+     },
+     {
+      "name": "北臨時駐車場（土日祝のみ）",
+      "spaces": null
+     }
+    ],
+    "free": null,
+    "fee": "普通車 平日無料／土日祝1日640円",
+    "hours": "9:00〜17:00（入庫は16:30まで）",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額免除（入庫時に申し出）",
+    "notes": "北臨時駐車場は7月と12月の土曜は利用不可",
+    "sources": [
+     {
+      "url": "https://nishikori.osaka-park.or.jp/access/",
+      "title": "錦織公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2364,6 +2725,27 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/ishikawa_top",
+   "parking": {
+    "total_spaces": null,
+    "lots": [
+     {
+      "name": "石川河川公園駐車場（駒ヶ谷地区）",
+      "spaces": null
+     }
+    ],
+    "free": null,
+    "fee": "平日無料／土日祝は普通車1回640円",
+    "hours": "9:00〜17:00（休み 12/29〜1/3、8/1）",
+    "discount": null,
+    "notes": "駐車場は羽曳野市の駒ヶ谷地区のみ",
+    "sources": [
+     {
+      "url": "https://www.toshi-kouen.jp/staticpages/index.php/ishikawa_access",
+      "title": "石川河川公園 アクセス"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2408,6 +2790,39 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://oizumi.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 787,
+    "lots": [
+     {
+      "name": "第1〜第3駐車場（合計）",
+      "spaces": 787
+     },
+     {
+      "name": "第4駐車場（混雑日のみ）",
+      "spaces": null
+     },
+     {
+      "name": "臨時駐車場",
+      "spaces": null
+     }
+    ],
+    "free": false,
+    "fee": "普通車 平日1時間190円〜最大800円／土日祝1時間390円〜最大1,490円（10時間超〜24時間）",
+    "hours": null,
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額免除",
+    "notes": "春・秋の繁忙期は満車あり。第4駐車場は満車が見込まれる日のみ開場。第1駐車場は北向き車線から右折入場不可",
+    "sources": [
+     {
+      "url": "https://oizumi.osaka-park.or.jp/access/",
+      "title": "大泉緑地 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2453,6 +2868,47 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://hamadera.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 1275,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": 760
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": 165
+     },
+     {
+      "name": "第3駐車場",
+      "spaces": 165
+     },
+     {
+      "name": "第4駐車場",
+      "spaces": 110
+     },
+     {
+      "name": "第5駐車場",
+      "spaces": 75
+     }
+    ],
+    "free": false,
+    "fee": "普通車 1時間390円〜。最大 平日（3〜11月）1,230円／平日（12〜2月）870円／土日祝1,350円。夜間20〜翌6時は条件付きで一律390円",
+    "hours": null,
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額免除",
+    "notes": "春・秋の繁忙期は満車・入庫制限あり。第3駐車場は満車時、和歌山方面からの左折入庫のみ。臨時駐車場あり",
+    "sources": [
+     {
+      "url": "https://hamadera.osaka-park.or.jp/access/",
+      "title": "浜寺公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2497,6 +2953,39 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://nishikinohama-park.com/",
+   "parking": {
+    "total_spaces": null,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": null
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": null
+     },
+     {
+      "name": "第3駐車場",
+      "spaces": null
+     },
+     {
+      "name": "第4駐車場",
+      "spaces": null
+     }
+    ],
+    "free": false,
+    "fee": "普通車 平日1時間200円／土日祝1時間300円、最大640円",
+    "hours": "第1 9:00〜21:00（出庫22時まで）、第2・第3 5:00〜21:00",
+    "discount": null,
+    "notes": "中央エリアは第1・第2、スポーツエリアは第3が最寄り",
+    "sources": [
+     {
+      "url": "https://nishikinohama-park.com/access/",
+      "title": "二色の浜公園 アクセス"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2542,6 +3031,35 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://tonboike-osakap.com/",
+   "parking": {
+    "total_spaces": null,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": null
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": null
+     },
+     {
+      "name": "第3駐車場",
+      "spaces": null
+     }
+    ],
+    "free": false,
+    "fee": "普通車 1日 平日300円／土日祝600円（24時を過ぎると翌日分加算）",
+    "hours": null,
+    "discount": null,
+    "notes": "途中出庫不可。管理事務所・スポーツハウスは第2駐車場が便利",
+    "sources": [
+     {
+      "url": "https://tonboike-osakap.com/access/",
+      "title": "蜻蛉池公園 アクセス"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2587,6 +3105,35 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://rinku.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 133,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": 73
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": 60
+     }
+    ],
+    "free": false,
+    "fee": "普通車 平日1時間190円〜最大800円／土日祝1時間310円〜最大1,490円",
+    "hours": "24時間",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額免除",
+    "notes": "イベントや工事で予告なく閉鎖する場合あり",
+    "sources": [
+     {
+      "url": "https://rinku.osaka-park.or.jp/parking",
+      "title": "りんくう公園 駐車場"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -2633,6 +3180,22 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://sennan.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": null,
+    "lots": [],
+    "free": false,
+    "fee": "普通車 1回 平日320円／土日祝640円",
+    "hours": "24時間",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額免除（入庫時にインターホンで申し出）",
+    "notes": "料金は入場時に精算。再入場は再度料金が必要",
+    "sources": [
+     {
+      "url": "https://sennan.osaka-park.or.jp/parkingarea/",
+      "title": "せんなん里海公園 アクセス・駐車料金"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -2677,6 +3240,43 @@
    "area_note": null,
    "operator": "大阪府",
    "official_url": "https://www.expo70-park.jp/",
+   "parking": {
+    "total_spaces": 4462,
+    "lots": [
+     {
+      "name": "東駐車場",
+      "spaces": 982
+     },
+     {
+      "name": "南駐車場",
+      "spaces": 1218
+     },
+     {
+      "name": "中央駐車場",
+      "spaces": 971
+     },
+     {
+      "name": "西駐車場",
+      "spaces": 744
+     },
+     {
+      "name": "日本庭園前駐車場",
+      "spaces": 547
+     }
+    ],
+    "free": false,
+    "fee": "普通車 平日2時間まで410円〜4時間超24時間まで1,100円／土日祝620円〜1,600円",
+    "hours": "中央・南・西は〜22:00出庫（南は7:00開場）、東・日本庭園前は16:30入庫まで。東・日本庭園前は水曜定休（春・秋は無休）",
+    "discount": null,
+    "notes": "台数はバス・障がい者用区画を含む。吹田スタジアムの試合日は予約制や入口変更あり。日をまたぐ駐車は不可",
+    "sources": [
+     {
+      "url": "https://www.expo70-park.jp/guide/parking/",
+      "title": "万博記念公園 駐車場情報"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2729,6 +3329,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -2771,6 +3372,51 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
+   "parking": {
+    "total_spaces": 523,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": 127
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": 144
+     },
+     {
+      "name": "第3駐車場",
+      "spaces": 98
+     },
+     {
+      "name": "東駐車場（土日祝のみ）",
+      "spaces": 90
+     },
+     {
+      "name": "タイムズ大仙公園駐車場",
+      "spaces": 64
+     }
+    ],
+    "free": false,
+    "fee": "第1〜第3：普通車 2時間まで200円、以降1時間100円、1日最大600円。タイムズは別料金",
+    "hours": "第1〜第3 5:00〜22:00（市の公園紹介）、東 8:00〜18:00、タイムズ 24時間",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額減免",
+    "notes": "営業時間は市の福祉の案内（第1・第2 7:00〜18:00、第3 7:00〜20:00）と食い違いあり。現地で確認を",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
+      "title": "堺市 大仙公園"
+     },
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/keikaku/jigyo/daisenparkingbosyu.files/bosyu.pdf",
+      "title": "堺市 大仙公園駐車場 事業者募集要項（料金の参考）"
+     },
+     {
+      "url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/waribiki2.files/2025tyusyajyou.pdf",
+      "title": "堺市 市内公共施設における駐車場料金"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2817,6 +3463,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -2858,6 +3505,31 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kanaoka.html",
+   "parking": {
+    "total_spaces": 400,
+    "lots": [
+     {
+      "name": "南駐車場",
+      "spaces": 265
+     },
+     {
+      "name": "北駐車場（土日祝のみ）",
+      "spaces": 135
+     }
+    ],
+    "free": false,
+    "fee": "普通車 2時間まで200円、以降1時間100円、1日最大600円",
+    "hours": "南 6:00〜22:00、北 7:00〜19:30（10〜3月は17:30まで）",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額減免",
+    "notes": "南駐車場は別に大型・マイクロバス6台。市民オリンピック・北区交流まつりの日は利用不可",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kanaoka.html",
+      "title": "堺市 金岡公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2904,6 +3576,35 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kozen/index.html",
+   "parking": {
+    "total_spaces": 90,
+    "lots": [
+     {
+      "name": "P1〜P3（合計）",
+      "spaces": 90
+     },
+     {
+      "name": "臨時駐車場（梅・桜の時期）",
+      "spaces": null
+     }
+    ],
+    "free": null,
+    "fee": "通常は無料。梅・桜の時期（2月上旬〜4月上旬）は全駐車場が有料",
+    "hours": "7:30〜18:30",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額減免",
+    "notes": "梅・桜の時期は臨時駐車場を増設。有料期間の料金は公式で未確認",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kozen/index.html",
+      "title": "堺市 荒山公園"
+     },
+     {
+      "url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/waribiki2.files/2025tyusyajyou.pdf",
+      "title": "堺市 市内公共施設における駐車場料金"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -2950,6 +3651,27 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.sakai-fureainomori.jp/",
+   "parking": {
+    "total_spaces": 40,
+    "lots": [
+     {
+      "name": "駐車場",
+      "spaces": 40
+     }
+    ],
+    "free": true,
+    "fee": "無料",
+    "hours": null,
+    "discount": null,
+    "notes": "約40台。カーナビは堺公園墓地で検索",
+    "sources": [
+     {
+      "url": "https://www.sakai-fureainomori.jp/html/access/access.html",
+      "title": "堺自然ふれあいの森 アクセス"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -2995,6 +3717,31 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohama.html",
+   "parking": {
+    "total_spaces": 335,
+    "lots": [
+     {
+      "name": "大浜公園駐車場",
+      "spaces": 265
+     },
+     {
+      "name": "野球場駐車場（土日祝のみ）",
+      "spaces": 70
+     }
+    ],
+    "free": false,
+    "fee": "普通車 2時間まで200円、以降1時間100円、1日最大600円",
+    "hours": "公園駐車場 6:00〜22:00、野球場駐車場 8:00〜17:30",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額減免",
+    "notes": "公園駐車場は別に大型・マイクロバス5台。市民オリンピック・堺大漁夜市の日は利用不可",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohama.html",
+      "title": "堺市 大浜公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3041,6 +3788,27 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohasu.html",
+   "parking": {
+    "total_spaces": 31,
+    "lots": [
+     {
+      "name": "タイムズ大蓮公園",
+      "spaces": 31
+     }
+    ],
+    "free": false,
+    "fee": "15分まで無料、以降60分200円。最大900円（平日のみ・当日24時まで）",
+    "hours": "24時間",
+    "discount": "障がい者手帳等（ミライロID可）の提示で全額減免",
+    "notes": "土日祝は最大料金なし",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohasu.html",
+      "title": "堺市 大蓮公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3087,6 +3855,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kamotani.html",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3132,6 +3901,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/nisihara.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3178,6 +3948,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/sinhinoo.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3223,6 +3994,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/miike.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3267,6 +4039,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/shirasagi.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3312,6 +4085,27 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/harayamakouen.html",
+   "parking": {
+    "total_spaces": 265,
+    "lots": [
+     {
+      "name": "原山公園駐車場",
+      "spaces": 265
+     }
+    ],
+    "free": false,
+    "fee": "1時間300円。最大 平日500円／土日祝900円（7〜8月の屋外プール期間は最大料金なし）",
+    "hours": "24時間",
+    "discount": "施設利用者向けの割引あり（詳細は施設へ）",
+    "notes": null,
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/harayamakouen.html",
+      "title": "堺市 原山公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3358,6 +4152,27 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/baraike.html",
+   "parking": {
+    "total_spaces": 453,
+    "lots": [
+     {
+      "name": "原池公園体育館駐車場",
+      "spaces": 453
+     }
+    ],
+    "free": false,
+    "fee": "普通車 30分まで無料、2時間まで200円、以降1時間100円（1日最大1,000円）",
+    "hours": "7:00〜21:30（体育館休館日は17:00まで）",
+    "discount": "障がい者手帳等を体育館受付で提示すると全額減免",
+    "notes": "別に大型バス12台。年末年始（12/29〜1/4）は休み",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/baraike.html",
+      "title": "堺市 原池公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3409,6 +4224,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -3450,6 +4266,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/niwashiro.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3494,6 +4311,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/doigawa.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3539,6 +4357,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": null,
@@ -3580,6 +4399,27 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/harumi.html",
+   "parking": {
+    "total_spaces": 20,
+    "lots": [
+     {
+      "name": "駐車場",
+      "spaces": 20
+     }
+    ],
+    "free": true,
+    "fee": "無料",
+    "hours": null,
+    "discount": null,
+    "notes": null,
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/harumi.html",
+      "title": "堺市 晴美公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3624,6 +4464,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/shiroyama.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3668,6 +4509,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/tyayama.html",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3712,6 +4554,7 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/akasaka.html",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3756,6 +4599,31 @@
    "area_note": null,
    "operator": "堺市",
    "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/ebaraooike.html",
+   "parking": {
+    "total_spaces": 109,
+    "lots": [
+     {
+      "name": "体育館前駐車場",
+      "spaces": 53
+     },
+     {
+      "name": "公園前駐車場",
+      "spaces": 56
+     }
+    ],
+    "free": false,
+    "fee": "最初の2時間200円、以降1時間100円、最大600円",
+    "hours": "8:00〜21:30",
+    "discount": "障がい者手帳等（ミライロID可）を体育館受付で提示すると全額減免",
+    "notes": null,
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/ebaraooike.html",
+      "title": "堺市 家原大池公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -3807,6 +4675,27 @@
    "area_note": null,
    "operator": "高槻市",
    "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5516.html",
+   "parking": {
+    "total_spaces": 84,
+    "lots": [
+     {
+      "name": "公園駐車場",
+      "spaces": 84
+     }
+    ],
+    "free": false,
+    "fee": "普通車 1時間ごとに100円（3時間超は400円で上限）",
+    "hours": "7:30〜22:00",
+    "discount": "障がい者減免あり（市の案内ページ参照）",
+    "notes": "ナビが車両進入不可の裏口へ案内することあり",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5516.html",
+      "title": "高槻市 古曽部防災公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3851,6 +4740,27 @@
    "area_note": null,
    "operator": "高槻市",
    "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5514.html",
+   "parking": {
+    "total_spaces": 350,
+    "lots": [
+     {
+      "name": "公園駐車場",
+      "spaces": 350
+     }
+    ],
+    "free": false,
+    "fee": "普通車 1時間ごとに100円（3時間超は400円で上限）",
+    "hours": "7:30〜18:00（4・5・9月は19時、6〜8月は20時まで）",
+    "discount": "障がい者減免あり（市の案内ページ参照）",
+    "notes": "ナビが進入不可の道路へ案内することあり",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5514.html",
+      "title": "高槻市 萩谷総合公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3896,6 +4806,31 @@
    "area_note": null,
    "operator": "高槻市",
    "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5519.html",
+   "parking": {
+    "total_spaces": 153,
+    "lots": [
+     {
+      "name": "下の口",
+      "spaces": 123
+     },
+     {
+      "name": "上の口",
+      "spaces": 30
+     }
+    ],
+    "free": false,
+    "fee": "1回1,000円",
+    "hours": null,
+    "discount": null,
+    "notes": "問い合わせは高槻市観光協会",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5519.html",
+      "title": "高槻市 摂津峡公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3940,6 +4875,27 @@
    "area_note": null,
    "operator": "高槻市",
    "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5513.html",
+   "parking": {
+    "total_spaces": 119,
+    "lots": [
+     {
+      "name": "公園駐車場",
+      "spaces": 119
+     }
+    ],
+    "free": false,
+    "fee": "普通車 1時間ごとに100円（3時間超は400円で上限）",
+    "hours": "8:00〜18:30（6〜9月は19:30まで）",
+    "discount": "障がい者減免あり（市の案内ページ参照）",
+    "notes": "12/28〜1/4は閉鎖。大型・中型・準中型車は駐車不可",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5513.html",
+      "title": "高槻市 芥川緑地"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -3985,6 +4941,7 @@
    "area_note": null,
    "operator": "高槻市",
    "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5521.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -4027,6 +4984,7 @@
    "area_note": null,
    "operator": "高槻市",
    "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5520.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4071,6 +5029,31 @@
    "area_note": null,
    "operator": "高槻市",
    "official_url": "https://www.seibu-la.co.jp/park/ama-sitepark/",
+   "parking": {
+    "total_spaces": 416,
+    "lots": [
+     {
+      "name": "西駐車場",
+      "spaces": 152
+     },
+     {
+      "name": "東駐車場",
+      "spaces": 264
+     }
+    ],
+    "free": false,
+    "fee": "30分100円・1日最大800円",
+    "hours": null,
+    "discount": "障がい者手帳等で半額（公園事務室へ）",
+    "notes": "土日祝は西164台・東336台に拡大。最大料金は24時を過ぎると加算、繁忙期は変更あり",
+    "sources": [
+     {
+      "url": "https://www.seibu-la.co.jp/park/ama-sitepark/access/",
+      "title": "安満遺跡公園 アクセス"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4122,6 +5105,35 @@
    "area_note": null,
    "operator": "豊中市",
    "official_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/hokubu/senrityuo.html",
+   "parking": {
+    "total_spaces": 144,
+    "lots": [
+     {
+      "name": "第1駐車場（体育館北側）",
+      "spaces": 100
+     },
+     {
+      "name": "第2駐車場（体育館南側）",
+      "spaces": 44
+     }
+    ],
+    "free": false,
+    "fee": "最初の30分無料、以降30分100円。20〜8時は最大500円",
+    "hours": "24時間",
+    "discount": "障がい者手帳等・指定難病等の受給者証で無料",
+    "notes": "千里中央公園・千里東町公園の利用者向け",
+    "sources": [
+     {
+      "url": "https://www.city.toyonaka.osaka.jp/machi/kouen_midori/kouen_joho/kouentyusyajyo.html",
+      "title": "豊中市 公園駐車場"
+     },
+     {
+      "url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/hokubu/senrityuo.html",
+      "title": "豊中市 千里中央公園"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4172,6 +5184,27 @@
    "area_note": null,
    "operator": "豊中市",
    "official_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/seibu/teshima.html",
+   "parking": {
+    "total_spaces": 105,
+    "lots": [
+     {
+      "name": "豊島公園自動車駐車場",
+      "spaces": 105
+     }
+    ],
+    "free": false,
+    "fee": "最初の30分無料、以降30分100円",
+    "hours": "5:00〜22:00",
+    "discount": "障がい者手帳等（ミライロID可）・指定難病等の受給者証で無料",
+    "notes": "混雑時は入庫待ちの停車を控えるよう案内",
+    "sources": [
+     {
+      "url": "https://www.city.toyonaka.osaka.jp/machi/kouen_midori/kouen_joho/kouentyusyajyo.html",
+      "title": "豊中市 公園駐車場"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4216,6 +5249,43 @@
    "area_note": null,
    "operator": "東大阪市",
    "official_url": "https://hanazono-centralparks-hos.com/",
+   "parking": {
+    "total_spaces": 405,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": 141
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": 61
+     },
+     {
+      "name": "第3駐車場",
+      "spaces": 81
+     },
+     {
+      "name": "第4駐車場",
+      "spaces": 100
+     },
+     {
+      "name": "第5駐車場",
+      "spaces": 22
+     }
+    ],
+    "free": false,
+    "fee": "30分以内無料。7〜22時 平日60分200円・最大1,000円／土日祝60分300円・最大1,500円。特定日は別料金",
+    "hours": "入場 第1 8:00〜21:00、第2・第5 8:00〜20:00、第4 6:00〜22:00、第3 24時間（出場は24時間可）",
+    "discount": "障がい者手帳等（ミライロID可）の提示で無料",
+    "notes": "イベント日は混雑、公共交通の利用を案内。近隣商業施設への駐車は禁止",
+    "sources": [
+     {
+      "url": "https://hanazono-centralparks-hos.com/hanazono-parking/",
+      "title": "花園中央公園駐車場"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4261,6 +5331,7 @@
    "area_note": null,
    "operator": "茨木市",
    "official_url": "https://www.city.ibaraki.osaka.jp/kikou/kensetsu/koen/menu/koen_yugu/koen_yugu_syokai/nisigawara.html",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4310,6 +5381,7 @@
    "area_note": null,
    "operator": "茨木市",
    "official_url": null,
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4359,6 +5431,31 @@
    "area_note": null,
    "operator": "河内長野市",
    "official_url": "https://www.city.kawachinagano.lg.jp/soshiki/23/4034.html",
+   "parking": {
+    "total_spaces": 71,
+    "lots": [
+     {
+      "name": "四季の広場駐車場",
+      "spaces": 41
+     },
+     {
+      "name": "第二駐車場",
+      "spaces": 30
+     }
+    ],
+    "free": null,
+    "fee": null,
+    "hours": null,
+    "discount": null,
+    "notes": "四季の広場は一般38台＋身障者用3台。テニス・野球場・プール利用は第二駐車場へ",
+    "sources": [
+     {
+      "url": "https://www.teragaike-park.com/",
+      "title": "寺ケ池公園 公式サイト"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4403,6 +5500,39 @@
    "area_note": null,
    "operator": "枚方市",
    "official_url": "https://www.city.hirakata.osaka.jp/0000004640.html",
+   "parking": {
+    "total_spaces": 203,
+    "lots": [
+     {
+      "name": "第1駐車場",
+      "spaces": 57
+     },
+     {
+      "name": "第2駐車場",
+      "spaces": 112
+     },
+     {
+      "name": "運動広場駐車場",
+      "spaces": 34
+     }
+    ],
+    "free": false,
+    "fee": "入庫30分無料。24時間最大600円（プール営業期間は800円）",
+    "hours": null,
+    "discount": null,
+    "notes": "大型車は駐車不可。2025年4月に最大料金を改定",
+    "sources": [
+     {
+      "url": "https://www.city.hirakata.osaka.jp/0000004640.html",
+      "title": "枚方市 王仁公園について"
+     },
+     {
+      "url": "https://gomypark.com/news/post-3961",
+      "title": "王仁公園駐車場 利用料金（指定管理者）"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4415,7 +5545,7 @@
    "facility_notes": {
     "playground": "ブランコ・すべり台・砂場など（2021年の市データ）",
     "toilet": "2か所（2021年の市データ）",
-    "parking": "有料駐車場あり（2019年度に有料化。市の資料）。料金は公式で確認を",
+    "parking": "有料駐車場（3か所・約200台。入庫30分無料）（市・指定管理者の案内、2026-12-07確認）",
     "pet": "公式サイト等に犬の同伴を禁止する記載なし（枚方市の公園利用案内、2026-11-26確認）。必ずリード着用・フンは持ち帰りを"
    },
    "checked_at": "2026-11-26",
@@ -4447,6 +5577,7 @@
    "area_note": null,
    "operator": "枚方市",
    "official_url": "https://www.city.hirakata.osaka.jp/0000004707.html",
+   "parking": null,
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4491,6 +5622,35 @@
    "area_note": null,
    "operator": "枚方市",
    "official_url": "https://www.city.hirakata.osaka.jp/0000049238.html",
+   "parking": {
+    "total_spaces": 90,
+    "lots": [
+     {
+      "name": "一般駐車場",
+      "spaces": 88
+     },
+     {
+      "name": "小型バス専用",
+      "spaces": 2
+     }
+    ],
+    "free": false,
+    "fee": "入庫30分無料、以降60分300円。24時間最大800円（繰り返しなし）",
+    "hours": null,
+    "discount": "障がい者手帳等の交付を受けた人が運転・同乗する車は全額免除",
+    "notes": "2026年10月1日から有料化。大型車は駐車不可。公園の開園は9:00〜18:00",
+    "sources": [
+     {
+      "url": "https://www.city.hirakata.osaka.jp/0000049238.html",
+      "title": "枚方市 東部公園について"
+     },
+     {
+      "url": "https://www.city.hirakata.osaka.jp/0000053561.html",
+      "title": "枚方市 東部公園駐車場の有料化"
+     }
+    ],
+    "checked_at": "2026-12-07"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -4503,7 +5663,7 @@
    "facility_notes": {
     "playground": "複合遊具・健康遊具（2021年の市データ）",
     "toilet": "2か所（2021年の市データ）",
-    "parking": "駐車場あり（市が2026年2月に有料駐車場化の事業者を募集。料金・運用は公式で確認を）",
+    "parking": "有料駐車場（約90台）。2026年10月1日から有料化（市の案内、2026-12-07確認）",
     "pet": "公式サイト等に犬の同伴を禁止する記載なし。無料のドッグランあり（小型犬・中大型犬エリア）。ドッグランの外では必ずリード着用",
     "dog_run": "小型犬エリア（約500㎡）と中大型犬エリア（約800㎡）。無料・予約不要（1年以内のワクチン接種が条件）。公園の開園時間（9:00～18:00）に利用可。市の試行運営"
    },
@@ -4536,6 +5696,7 @@
    "area_note": null,
    "operator": "寝屋川市",
    "official_url": "https://www.city.neyagawa.osaka.jp/organization_list/toshidesign/toshiyonka/sinai_no_kouenn_ni_tuite/tosikouenn_no_syoukai/1378271780241.html",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -4579,6 +5740,7 @@
    "area_note": null,
    "operator": "貝塚市",
    "official_url": "https://www.city.kaizuka.lg.jp/kakuka/toshiseibi/koen/menu/kouennituite/kouen_ryokuti_itiran/mizumakouen.html",
+   "parking": null,
    "facilities": {
     "playground": null,
     "toilet": true,

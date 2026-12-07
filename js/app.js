@@ -375,6 +375,23 @@
   }
 
   /* ---------- 詳細モーダル ---------- */
+  // 駐車場の詳細（parking.json → parks.json の parking）。「なし」や詳細がない公園は出さない
+  function parkingHtml(p) {
+    var d = p.parking;
+    if (!d || p.facilities.parking === false) return '';
+    var rows = [];
+    if (d.total_spaces) rows.push(['台数', '約' + Number(d.total_spaces).toLocaleString('ja-JP') + '台']);
+    var fee = d.fee || (d.free === true ? '無料' : d.free === false ? '有料（金額は公式情報をご確認ください）' : '');
+    if (fee) rows.push(['料金', fee]);
+    if (d.hours) rows.push(['営業時間', d.hours]);
+    if (d.notes) rows.push(['注意', d.notes]);
+    if (!rows.length) return '';
+    return '<h3>駐車場</h3><table class="info-table parking-table"><tbody>' + rows.map(function (r) {
+      return '<tr><th scope="row">' + r[0] + '</th><td>' + esc(r[1]) + '</td></tr>';
+    }).join('') + '</tbody></table>' +
+      '<p class="checked"><small>' + esc(d.checked_at || '') + '時点。料金・時間は変わることがあります。</small></p>';
+  }
+
   function detailHtml(p) {
     var facRows = FACILITY_ORDER.map(function (k) {
       var v = p.facilities[k], s = status(v, k);
@@ -398,6 +415,7 @@
       (p.area_note ? '<br><small>' + esc(p.area_note) + '</small>' : '') + '</td></tr>' +
       '<tr><th scope="row">種別</th><td>' + esc(p.park_type || '未確認') + '</td></tr>' +
       '</tbody></table>' +
+      parkingHtml(p) +
       '<h3>設備</h3>' +
       '<table class="info-table fac-table"><tbody>' + facRows + '</tbody></table>' +
       '<p class="checked">設備の確認日：<strong>' + esc(p.checked_at || '未確認') + '</strong>' +
