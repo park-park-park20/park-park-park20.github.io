@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>公園管理者のコラム｜おおさか公園さがし</title>
   <meta name="description" content="大阪で公園の管理運営の仕事をしている運営者「公園好きフクロウ」が、公園の裏側や上手な使い方を現場の目線で書くコラムです。">
-  <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="https://park-park-park20.github.io/column/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="おおさか公園さがし">
@@ -29,8 +28,8 @@
   </header>
 
   <main class="wrap">
-    <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../">トップ</a> › コラム</nav>
-    <article class="page">
+    <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../">トップ</a></li><li>コラム</li></ol></nav>
+    <article class="page" data-lastmod="2026-12-07">
       <h1>公園管理者のコラム</h1>
 
       <div class="author-card">
@@ -43,9 +42,13 @@
       </div>
 
       <h2>コラム一覧</h2>
-      <!-- 記事を追加したら、新しいものを上に <li> を足す。最初の記事を出すときに robots の noindex を外し、sitemap に追加する -->
+      <!-- 記事を追加したら、新しいものを上に <li> を足し、data-lastmod を更新する（sitemap は build_pages.py が自動で作る） -->
       <ul class="column-list">
-        <li class="column-empty">最初のコラムを準備しています。公開までもう少しお待ちください。</li>
+        <li><a class="column-item" href="playground-inspection/">
+          <span class="column-item-title">公園の遊具は誰がどう点検している？3つの点検と「使用禁止」の理由</span>
+          <span class="column-item-desc">日常点検・定期点検・専門点検の中身と、ぱっと見はまだ使えそうな遊具が使用禁止になるわけ。</span>
+          <span class="column-item-date">2026年12月7日</span>
+        </a></li>
       </ul>
 
       <p class="page-note">コラムは運営者個人の経験と考えにもとづくもので、勤務先とは関係ありません。公園ごとのルールは、各公園の公式情報をご確認ください。</p>
