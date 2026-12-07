@@ -304,3 +304,4 @@ img, svg { vertical-align: middle; }
 .column-point-title { font-weight: 700; color: var(--green-dark); }
 .column-author { margin-top: 28px; }
 .column-cta { text-align: center; margin: 20px 0 0; }
+.column-article h3 { font-size: 15px; margin: 16px 0 4px; color: var(--green-dark); }
