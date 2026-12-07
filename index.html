@@ -31,7 +31,8 @@
         <span class="logo-text">おおさか公園さがし</span>
       </a>
       <nav class="header-nav">
-        <a href="about.html">このサイトについて</a>
+        <a href="column/">コラム</a>
+        <a class="nav-about" href="about.html">このサイトについて</a>
       </nav>
     </div>
   </header>
@@ -42,6 +43,11 @@
       <h1>大阪府の公園を、条件でさがす</h1>
       <p>市区・設備・名前で絞り込めます。設備情報は<strong>運営者が事実確認したものだけ</strong>を、確認日つきで載せています。</p>
       <!-- /BUILD:intro -->
+      <a class="column-banner" href="column/">
+        <img src="img/owl.svg" alt="" width="44" height="44">
+        <span class="column-banner-text"><strong>公園管理者のコラムはこちら</strong><small>公園の管理運営をしている運営者が、現場の目線で書いています</small></span>
+        <span class="column-banner-arrow" aria-hidden="true">›</span>
+      </a>
     </section>
 
     <section class="filters" aria-label="絞り込み">
@@ -140,6 +146,32 @@
     </section>
     <!-- /BUILD:areas -->
   </main>
+
+  <!-- 運営者カード（画面の隅に常に表示。×で小さくできる） -->
+  <aside class="owner-badge" id="owner-badge" aria-label="サイト運営者">
+    <a class="owner-badge-link" href="column/">
+      <img src="img/owl.svg" alt="" width="40" height="40">
+      <span class="owner-badge-text"><span class="owner-badge-name">公園好きフクロウ</span><span class="owner-badge-cta">コラムはこちら ›</span></span>
+    </a>
+    <button type="button" class="owner-badge-toggle" id="owner-badge-toggle" aria-label="小さくする" aria-expanded="true">×</button>
+  </aside>
+  <script>
+    (function () {
+      var b = document.getElementById('owner-badge'), t = document.getElementById('owner-badge-toggle');
+      function set(min) {
+        b.classList.toggle('is-min', min);
+        t.setAttribute('aria-expanded', min ? 'false' : 'true');
+        t.setAttribute('aria-label', min ? '運営者カードを開く' : '小さくする');
+        t.textContent = min ? '' : '×';
+      }
+      try { set(localStorage.getItem('ownerBadgeMin') === '1'); } catch (e) {}
+      t.addEventListener('click', function () {
+        var min = !b.classList.contains('is-min');
+        set(min);
+        try { localStorage.setItem('ownerBadgeMin', min ? '1' : '0'); } catch (e) {}
+      });
+    })();
+  </script>
 
   <!-- 公園詳細モーダル -->
   <div id="modal" class="modal" hidden>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="公園好きフクロウ">
+  <circle cx="32" cy="32" r="32" fill="#e8f4ea"/>
+  <path d="M8 58c6-6 14-9 24-9s18 3 24 9" fill="#5fae6e"/>
+  <path d="M17 20l3-9 7 6h10l7-6 3 9c3 4 4 9 4 14 0 11-8 19-19 19s-19-8-19-19c0-5 1-10 4-14z" fill="#8a6a48"/>
+  <path d="M22 40c2 6 6 9 10 9s8-3 10-9c-3 2-6 3-10 3s-7-1-10-3z" fill="#f3e3c7"/>
+  <circle cx="24.5" cy="29" r="7.5" fill="#fff"/>
+  <circle cx="39.5" cy="29" r="7.5" fill="#fff"/>
+  <circle cx="25.5" cy="29.5" r="3.6" fill="#2b3a33"/>
+  <circle cx="38.5" cy="29.5" r="3.6" fill="#2b3a33"/>
+  <circle cx="26.6" cy="28.2" r="1.1" fill="#fff"/>
+  <circle cx="39.6" cy="28.2" r="1.1" fill="#fff"/>
+  <path d="M32 33l-2.6 3.6h5.2z" fill="#e8a33c"/>
+  <path d="M14 16c3-4 8-6 13-5l-2 3c-4 0-8 1-11 2z" fill="#3f8f52"/>
+  <path d="M50 16c-3-4-8-6-13-5l2 3c4 0 8 1 11 2z" fill="#3f8f52"/>
+  <path d="M27 49l-2 4M37 49l2 4" stroke="#e8a33c" stroke-width="2" stroke-linecap="round"/>
+</svg>
