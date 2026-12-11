@@ -113,26 +113,34 @@
       "spaces": 118
      },
      {
-      "name": "長居植物園前駐車場",
+      "name": "長居植物園前駐車場（工事で利用停止中）",
       "spaces": 37
      }
     ],
     "free": false,
-    "fee": "地下駐車場：平日60分350円・最大1,000円／土日祝30分300円・最大2,000円（市の告示）。スタジアム前・植物園前の料金は公式で未確認",
-    "hours": "地下 7:00〜23:00、スタジアム前・植物園前 24時間",
-    "discount": null,
-    "notes": "植物園前駐車場は利用規制あり（2026-10-04から2027年11月ごろまで、内容は公式PDF参照）。スタジアム前の台数はバイク分を含む。イベント日は特別料金の日あり",
+    "fee": "地下・スタジアム前とも：平日60分350円・最大1,000円／土日祝30分300円・最大2,000円（24時まで）。イベント日は特別料金の日あり（地下は4,000円の日も）",
+    "hours": "地下 7:00〜23:00（時間外は入出庫不可）、スタジアム前 24時間",
+    "discount": "障がい者割引：地下は当日1回300円（精算前に申し出）",
+    "notes": "植物園前駐車場は解体工事で立体が2026-10-04から、平面が2026-12-28から利用停止（再開は2027年11月ごろ予定）。スタジアム前の台数はバイク分を含む（バイクは無料）",
     "sources": [
      {
       "url": "https://nagaipark.com/access/",
       "title": "長居公園 アクセス（駐車場）"
      },
      {
-      "url": "https://www.city.osaka.lg.jp/koho/cmsfiles/0000018/18002/18002.pdf",
-      "title": "大阪市告示第1235号 長居公園地下駐車場の利用料金（2026-09-15）"
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258284.html",
+      "title": "大阪市 長居公園地下駐車場"
+     },
+     {
+      "url": "https://times-info.net/P27-osaka/C121/park-detail-BUK0038647/",
+      "title": "タイムズヤンマースタジアム前（駐車場運営会社）"
+     },
+     {
+      "url": "https://smaspo.raku-za.jp/apps/nagaipark/file/users/162749_45_116/%E6%A4%8D%E7%89%A9%E5%9C%92%E5%89%8D%E9%A7%90%E8%BB%8A%E5%A0%B4%E5%88%A9%E7%94%A8%E8%A6%8F%E5%88%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "title": "長居植物園前駐車場 工事と利用規制のお知らせ（指定管理者）"
      }
     ],
-    "checked_at": "2026-12-07"
+    "checked_at": "2026-12-11"
    },
    "facilities": {
     "playground": null,
@@ -352,7 +360,31 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-utsubo/",
-   "parking": null,
+   "parking": {
+    "total_spaces": 246,
+    "lots": [
+     {
+      "name": "靱地下駐車場（市立・靱公園の地下）",
+      "spaces": 246
+     }
+    ],
+    "free": false,
+    "fee": "30分300円。入庫後24時間ごとの上限は平日1,800円／土日祝1,600円。バイクは60分100円・上限500円",
+    "hours": "24時間（年中無休）",
+    "discount": "障がい者割引あり（一時料金・上限料金が半額。精算前に申し出が必要）",
+    "notes": "大阪市建設局が管理する市立駐車場（運営はタイムズ）。別にバイク24台。公園専用の駐車場ではなく、公園の地下にある市立駐車場",
+    "sources": [
+     {
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258266.html",
+      "title": "大阪市 靱地下駐車場（2024-03-26更新）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258249.html",
+      "title": "大阪市 市立駐車場の一覧"
+     }
+    ],
+    "checked_at": "2026-12-11"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -364,7 +396,7 @@
    },
    "facility_notes": {
     "toilet": "4か所（2019年時点の市資料）",
-    "parking": "市営の靱駐車場（地下・有料、約250台）。2019年時点の情報、料金は公式で確認",
+    "parking": "市立の靱地下駐車場（公園の地下・有料・246台）。詳細は駐車場の表を参照（2026-12-11確認）",
     "playground": "東園に遊具ありとの紹介はあるが公式で未確認",
     "pet": "公式サイト等に犬の同伴を禁止する記載なし（大阪市の公園利用案内、2026-11-26確認）。リード着用・フンの後始末が必要"
    },
@@ -451,7 +483,39 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-ogimachi/",
-   "parking": null,
+   "parking": {
+    "total_spaces": 388,
+    "lots": [
+     {
+      "name": "扇町公園 第1駐車場",
+      "spaces": 99
+     },
+     {
+      "name": "扇町公園 第2駐車場",
+      "spaces": 27
+     },
+     {
+      "name": "扇町通地下駐車場（市立・公園の地下）",
+      "spaces": 262
+     }
+    ],
+    "free": false,
+    "fee": "第1：30分200円・当日最大1,700円・夜間(18〜8時)最大500円／第2：30分300円・最大1,400円／地下：8〜22時30分300円、22〜8時60分100円、当日最大1,600円",
+    "hours": "第1・第2 7:00〜23:00（時間外は入出庫不可）、地下 24時間",
+    "discount": "第1・第2：障がい者手帳の提示で1日350円／地下：障がい者割引で一時料金・上限料金が半額（いずれも精算前に申し出）",
+    "notes": "第2駐車場の27台にはバスの予約区画（最大10台）を含む。第1駐車場のバイクは事前予約制。地下駐車場は大阪市の市立駐車場（運営はタイムズ）",
+    "sources": [
+     {
+      "url": "https://ogimachipark.com/access",
+      "title": "扇町公園 アクセス・駐車場のご案内（指定管理者）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258263.html",
+      "title": "大阪市 扇町通地下駐車場（2024-04-02更新）"
+     }
+    ],
+    "checked_at": "2026-12-11"
+   },
    "facilities": {
     "playground": true,
     "toilet": true,
@@ -464,7 +528,7 @@
    "facility_notes": {
     "playground": "大型の複合遊具あり",
     "toilet": "1か所（2019年時点の市資料）",
-    "parking": "公園駐車場（約100台）と市営の扇町駐車場（約260台）。いずれも有料、2019年時点",
+    "parking": "第1・第2駐車場と、公園の地下の市立扇町通地下駐車場（有料・合計388台）。詳細は駐車場の表を参照（2026-12-11確認）",
     "pet": "公式サイト等に犬の同伴を禁止する記載なし（大阪市の公園利用案内、2026-11-26確認）。リード着用・フンの後始末が必要",
     "nursing_room": "園内の扇町プールに授乳スペース（施設の営業時間内）"
    },
@@ -713,7 +777,31 @@
    "area_note": null,
    "operator": "大阪市",
    "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nankochuo/",
-   "parking": null,
+   "parking": {
+    "total_spaces": 195,
+    "lots": [
+     {
+      "name": "タイムズ南港中央公園",
+      "spaces": 195
+     }
+    ],
+    "free": false,
+    "fee": "普通車：7〜21時 30分220円、21〜7時 60分110円、当日最大1,700円（24時まで・繰り返しあり）",
+    "hours": "24時間",
+    "discount": null,
+    "notes": "公園の住所（南港東8-5）にある南港中央公園駐車場（運営はタイムズ24）。大型車区画あり（3台、最大4,500円）。高さ2.1m・長さ5m・幅1.9mまで。イベント日は特定日料金の場合あり",
+    "sources": [
+     {
+      "url": "https://times-info.net/P27-osaka/C125/park-detail-BUK0075595/",
+      "title": "タイムズ南港中央公園（駐車場運営会社）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000338961.html",
+      "title": "大阪市 南港中央公園駐車場（観光バス駐車場の案内）"
+     }
+    ],
+    "checked_at": "2026-12-11"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -725,7 +813,7 @@
    },
    "facility_notes": {
     "toilet": "3か所（2019年時点の市資料）",
-    "parking": "公園駐車場（約260台・有料）。2019年時点",
+    "parking": "タイムズ南港中央公園（有料・195台）。詳細は駐車場の表を参照（2026-12-11確認）",
     "pet": "公式サイト等に犬の同伴を禁止する記載なし（大阪市の公園利用案内、2026-11-26確認）。リード着用・フンの後始末が必要",
     "nursing_room": "園内の南港中央野球場・庭球場に授乳スペース（施設の営業時間内）"
    },
@@ -2562,7 +2650,27 @@
    "area_note": null,
    "operator": "大阪府（府営公園）",
    "official_url": "https://hiraoka.osaka-park.or.jp/",
-   "parking": null,
+   "parking": {
+    "total_spaces": 38,
+    "lots": [
+     {
+      "name": "芝生広場（多目的広場兼駐車場）",
+      "spaces": 38
+     }
+    ],
+    "free": null,
+    "fee": null,
+    "hours": null,
+    "discount": null,
+    "notes": "常設38台のほか臨時エリア58台（大阪府の管理計画による）。料金・利用時間は公式で確認できず",
+    "sources": [
+     {
+      "url": "https://www.pref.osaka.lg.jp/documents/11533/07hiraokakouen.pdf",
+      "title": "大阪府 枚岡公園マネジメントプラン（案）（令和7年4月）"
+     }
+    ],
+    "checked_at": "2026-12-11"
+   },
    "facilities": {
     "playground": true,
     "toilet": null,
@@ -5331,7 +5439,31 @@
    "area_note": null,
    "operator": "茨木市",
    "official_url": "https://www.city.ibaraki.osaka.jp/kikou/kensetsu/koen/menu/koen_yugu/koen_yugu_syokai/nisigawara.html",
-   "parking": null,
+   "parking": {
+    "total_spaces": 108,
+    "lots": [
+     {
+      "name": "西河原公園北駐車場",
+      "spaces": 66
+     },
+     {
+      "name": "西河原公園南駐車場",
+      "spaces": 42
+     }
+    ],
+    "free": false,
+    "fee": "最初の30分無料。8〜20時は30分100円（上限600円）、20〜翌8時は60分100円。1日最大1,200円",
+    "hours": "24時間",
+    "discount": null,
+    "notes": "茨木市のスポーツ施設駐車場として案内（2023年6月更新のページ）。障がい者等の減免は市の別ページで案内",
+    "sources": [
+     {
+      "url": "https://www.city.ibaraki.osaka.jp/kikou/shimin/sports_suishin/osirase/shisetsuosirase/1407305748272.html",
+      "title": "茨木市 スポーツ施設駐車場について（2023-06-12更新）"
+     }
+    ],
+    "checked_at": "2026-12-11"
+   },
    "facilities": {
     "playground": null,
     "toilet": true,
@@ -5345,7 +5477,7 @@
     "toilet": "南・北のトイレ棟（府の公衆トイレ一覧）",
     "pet": "茨木市の都市公園条例等に犬の同伴を禁止する記載なし（2026-11-26確認）。府の条例でリード必須・フンは持ち帰りを",
     "barrier_free": "両棟とも車いす対応・オストメイト・おむつ替え",
-    "parking": "駐車場あり（車いす使用者用区画あり）。府のバリアフリー情報（2011年更新）のため台数・料金は未確認"
+    "parking": "北・南の駐車場（合計108台・最初の30分無料）。障がい者用区画あり。詳細は駐車場の表を参照（2026-12-11確認）"
    },
    "checked_at": "2026-11-26",
    "check_method": "公式ページ等の公開情報",
