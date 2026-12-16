@@ -51,6 +51,10 @@ img, svg { vertical-align: middle; }
   .header-nav a { font-size: 13px; }
 }
 .header-nav a:hover { color: var(--green-dark); }
+/* 言語の切り替え（日本語版 ↔ 英語版 /en/。2026-12-16 追加） */
+.header-nav { align-items: center; }
+.header-nav .lang-switch { border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; font-weight: 600; color: var(--green-dark); }
+.header-nav .lang-switch:hover { background: var(--green-soft); }
 
 /* intro */
 .intro { padding: 20px 0 6px; }

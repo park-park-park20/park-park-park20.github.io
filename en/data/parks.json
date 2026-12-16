@@ -1,0 +1,5801 @@
+{
+ "generated_at": "2026-11-12",
+ "facility_labels": {
+  "playground": "Playground",
+  "toilet": "Toilets",
+  "parking": "Parking",
+  "pet": "Pets allowed",
+  "dog_run": "Dog run",
+  "nursing_room": "Nursing room",
+  "barrier_free": "Barrier-free"
+ },
+ "ward_order": {
+  "osaka": [
+   "Kita Ward",
+   "Miyakojima Ward",
+   "Fukushima Ward",
+   "Konohana Ward",
+   "Chuo Ward",
+   "Nishi Ward",
+   "Minato Ward",
+   "Taisho Ward",
+   "Tennoji Ward",
+   "Naniwa Ward",
+   "Nishiyodogawa Ward",
+   "Yodogawa Ward",
+   "Higashiyodogawa Ward",
+   "Higashinari Ward",
+   "Ikuno Ward",
+   "Asahi Ward",
+   "Joto Ward",
+   "Tsurumi Ward",
+   "Abeno Ward",
+   "Suminoe Ward",
+   "Sumiyoshi Ward",
+   "Higashisumiyoshi Ward",
+   "Hirano Ward",
+   "Nishinari Ward"
+  ],
+  "sakai": [
+   "Sakai Ward",
+   "Naka Ward",
+   "Higashi Ward",
+   "Nishi Ward",
+   "Minami Ward",
+   "Kita Ward",
+   "Mihara Ward"
+  ]
+ },
+ "parks": [
+  {
+   "id": "osakajo",
+   "name": "Osaka Castle Park",
+   "name_ja": "大阪城公園",
+   "kana": "おおさかじょうこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Chuo Ward",
+   "address": "大阪市中央区大阪城1-1外",
+   "lat": 34.6872376900003,
+   "lng": 135.5260371,
+   "park_type": "Historical park",
+   "area_m2": 1055589,
+   "area_note": null,
+   "official_url": "https://www.osakacastlepark.jp/",
+   "parking": {
+    "total_spaces": 314,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.osakacastle.net/access/",
+      "title": "大阪城天守閣 アクセス（駐車場）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Osakajo Koen Station Parking",
+      "spaces": 171
+     },
+     {
+      "name": "Morinomiya Parking",
+      "spaces": 143
+     }
+    ],
+    "fee": "8:00–22:00: weekdays ¥400/hour, weekends & holidays ¥500/hour; 22:00–8:00: ¥200/hour",
+    "hours": "Open all day",
+    "discount": "With a disability certificate etc., the daily maximum (until 24:00 on the day of entry) is ¥400 on weekdays and ¥500 on weekends & holidays",
+    "notes": "These two lots are for regular cars. Jonan Lots 1 and 2 are for group buses only"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": true,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Large combination play structure (confirmed in city documents)",
+    "toilet": "Barrier-free toilets at various places in the park",
+    "parking": "Paid. Osakajo Koen Station Parking (approx. 170 spaces) and Morinomiya Parking (approx. 140 spaces). Check fees on the official website",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Nursing rooms at JO-TERRACE OSAKA 1F and MIRAIZA OSAKA-JO",
+    "barrier_free": "Barrier-free routes and multipurpose toilets (official barrier-free map)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "nagai",
+   "name": "Nagai Park",
+   "name_ja": "長居公園",
+   "kana": "ながいこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Higashisumiyoshi Ward",
+   "address": "大阪市東住吉区長居公園1-1",
+   "lat": 34.6128683500003,
+   "lng": 135.5224437,
+   "park_type": "Sports park",
+   "area_m2": 661132,
+   "area_note": null,
+   "official_url": "https://nagaipark.com/",
+   "parking": {
+    "total_spaces": 410,
+    "free": false,
+    "checked_at": "2026-12-11",
+    "sources": [
+     {
+      "url": "https://nagaipark.com/access/",
+      "title": "長居公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258284.html",
+      "title": "大阪市 長居公園地下駐車場"
+     },
+     {
+      "url": "https://times-info.net/P27-osaka/C121/park-detail-BUK0038647/",
+      "title": "タイムズヤンマースタジアム前（駐車場運営会社）"
+     },
+     {
+      "url": "https://smaspo.raku-za.jp/apps/nagaipark/file/users/162749_45_116/%E6%A4%8D%E7%89%A9%E5%9C%92%E5%89%8D%E9%A7%90%E8%BB%8A%E5%A0%B4%E5%88%A9%E7%94%A8%E8%A6%8F%E5%88%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "title": "長居植物園前駐車場 工事と利用規制のお知らせ（指定管理者）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Nagai Park Underground Parking",
+      "spaces": 255
+     },
+     {
+      "name": "Stadium-front Parking",
+      "spaces": 118
+     },
+     {
+      "name": "Nagai Botanical Garden-front Parking (closed for construction)",
+      "spaces": 37
+     }
+    ],
+    "fee": "Underground and Stadium-front lots: weekdays ¥350/60 min, max ¥1,000; weekends & holidays ¥300/30 min, max ¥2,000 (until 24:00). Special rates on some event days (¥4,000 on some days at the underground lot)",
+    "hours": "Underground 7:00–23:00 (no entry or exit outside these hours); Stadium-front 24 hours",
+    "discount": "Disability discount: underground lot ¥300 per visit per day (tell staff before paying)",
+    "notes": "Botanical Garden-front parking is closed for demolition work: the multi-story lot from 2026-10-04 and the surface lot from 2026-12-28 (reopening planned around November 2027). The Stadium-front space count includes motorcycle spaces (motorcycles free)"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": true,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "The official guide lists 4 \"Kodomo Hiroba\" (children's areas), but does not describe the play equipment (check on site)",
+    "toilet": "Several public toilets in the park. Some have baby beds",
+    "parking": "Paid (Stadium-front, Underground, Botanical Garden-front, etc.). Use of the Botanical Garden parking is restricted from 2026-10-04 until around November 2027. Some lots may be closed at times for construction etc.",
+    "pet": "Dogs must be leashed; take droppings home. Pets are not allowed in Nagai Botanical Garden (paid), except assistance dogs",
+    "dog_run": "No dog run listed in the official facility guide (34 facilities)",
+    "nursing_room": "Inside facilities such as the Flower and Green Information Center, the Museum of Natural History and Nagai Pool",
+    "barrier_free": "Accessible parking spaces at each lot. Multipurpose toilets are not mentioned officially"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "tsurumi-ryokuchi",
+   "name": "Flower Expo Commemorative Park Tsurumi Ryokuchi",
+   "name_ja": "花博記念公園鶴見緑地",
+   "kana": "はなはくきねんこうえんつるみりょくち",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Tsurumi Ward",
+   "address": "大阪市鶴見区緑地公園2外",
+   "lat": 34.7133239300002,
+   "lng": 135.57708,
+   "park_type": "Regional park",
+   "area_m2": 1226698,
+   "area_note": "Opened area (including the part in Moriguchi City). Of this, 686,768 m² is in Osaka City",
+   "official_url": "https://www.tsurumi-ryokuchi.jp/",
+   "parking": {
+    "total_spaces": 1717,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.tsurumi-ryokuchi.jp/access/",
+      "title": "花博記念公園鶴見緑地 アクセス（駐車場のご案内）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Chuo Lot 1",
+      "spaces": 760
+     },
+     {
+      "name": "Chuo Lot 2",
+      "spaces": 239
+     },
+     {
+      "name": "South Lot",
+      "spaces": 360
+     },
+     {
+      "name": "South Lot 2",
+      "spaces": 141
+     },
+     {
+      "name": "Northwest Lot",
+      "spaces": 148
+     },
+     {
+      "name": "West Lot",
+      "spaces": 69
+     }
+    ],
+    "fee": "Regular cars ¥300/60 min. 24-hour maximum: weekdays ¥700; weekends & holidays ¥1,000–1,400 (varies by lot). Chuo Lot 2 at night (19:00–7:00): ¥100/120 min",
+    "hours": "Exit possible 24 hours (no entry at Chuo Lot 1 from 22:00 to 4:00)",
+    "discount": "With a disability certificate etc., the 24-hour maximum is ¥300 (¥200 with advance verification at the Park Center)",
+    "notes": "Very crowded on holidays. For Kodomo no Mori (children's forest), the Northwest lot is convenient. Cashless payment accepted at all lots"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": true,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Play equipment could not be confirmed on the official website (news and introductory articles mention a playground; check on site)",
+    "toilet": "Toilets in the park have toilet paper (no mention of multipurpose toilets)",
+    "parking": "6 paid parking lots in the park. Discount with a disability certificate",
+    "pet": "Dogs must be leashed; take droppings home. Not allowed in flower beds and some paid facilities",
+    "dog_run": "\"Tsurumi Ryokuchi Partner Dog Town\" in the park (a dog run with staff on site; also hosts adoption events for rescue dogs). 10:00–17:00, closed Tuesdays and Fridays. Check fees and conditions with the facility",
+    "nursing_room": "The only nursing room in the park is inside Sakuya Konohana Kan (closed on some days)",
+    "barrier_free": "Accessible parking spaces at each lot"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "tennoji",
+   "name": "Tennoji Park",
+   "name_ja": "天王寺公園",
+   "kana": "てんのうじこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Tennoji Ward",
+   "address": "大阪市天王寺区茶臼山町1外",
+   "lat": 34.6507980400003,
+   "lng": 135.5100192,
+   "park_type": "Zoological and botanical park",
+   "area_m2": 261821,
+   "area_note": null,
+   "official_url": "https://www.tennoji-park.jp/",
+   "parking": {
+    "total_spaces": 70,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.tennoji-park.jp/access/",
+      "title": "てんしば アクセス・パーキング"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Pat Tennoji-ku Chausuyama Parking (adjacent; listed on the official Tenshiba website)",
+      "spaces": 70
+     }
+    ],
+    "fee": "8:00–20:00: weekdays ¥300/20 min, weekends & holidays ¥300/15 min; 20:00–8:00: ¥100/60 min. Daily maximum: weekdays ¥1,500, weekends & holidays ¥2,500",
+    "hours": "24 hours",
+    "notes": "Not dedicated to the park; an adjacent hourly parking lot. The maximum charge applies repeatedly"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": true,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Tenshiba has a paid children's play area. Free outdoor play equipment not confirmed",
+    "toilet": "Barrier-free toilets in Tenshiba (ostomate facilities, diaper-changing table)",
+    "parking": "Adjacent paid parking lot (listed on the official Tenshiba website, approx. 70 spaces)",
+    "pet": "Walking dogs on a leash is allowed. Dogs are not allowed on the lawn",
+    "dog_run": "Paid dog run at the pet shop \"Pet Paradise DX\" in Tenshiba (weekdays from ¥660/30 min). 10:00–19:00 (last entry 18:00)",
+    "nursing_room": "One room inside Tenshiba i:na (none in the outdoor area of Tenshiba)",
+    "barrier_free": "2 barrier-free toilets; elevator from the underground level"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "utsubo",
+   "name": "Utsubo Park",
+   "name_ja": "靱公園",
+   "kana": "うつぼこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Nishi Ward",
+   "address": "大阪市西区靱本町1-9ほか",
+   "lat": 34.6846903,
+   "lng": 135.4926965,
+   "park_type": "Comprehensive park",
+   "area_m2": 96723,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-utsubo/",
+   "parking": {
+    "total_spaces": 246,
+    "free": false,
+    "checked_at": "2026-12-11",
+    "sources": [
+     {
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258266.html",
+      "title": "大阪市 靱地下駐車場（2024-03-26更新）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258249.html",
+      "title": "大阪市 市立駐車場の一覧"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Utsubo Underground Parking (municipal, under Utsubo Park)",
+      "spaces": 246
+     }
+    ],
+    "fee": "¥300/30 min. Maximum per 24 hours after entry: weekdays ¥1,800, weekends & holidays ¥1,600. Motorcycles ¥100/60 min, max ¥500",
+    "hours": "24 hours (open every day)",
+    "discount": "Disability discount (hourly and maximum charges are halved; tell staff before paying)",
+    "notes": "A municipal parking lot managed by the Osaka City Construction Bureau (operated by Times). 24 separate motorcycle spaces. Not a park-only lot; it is a municipal lot under the park"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Some introductions mention play equipment in the East Garden, but not confirmed officially",
+    "toilet": "4 locations (city documents as of 2019)",
+    "parking": "Municipal Utsubo Underground Parking (under the park, paid, 246 spaces). See the parking table for details (checked 2026-12-11)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "nakanoshima",
+   "name": "Nakanoshima Park",
+   "name_ja": "中之島公園",
+   "kana": "なかのしまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Kita Ward",
+   "address": "大阪市北区中之島1-1外",
+   "lat": 34.6930833400003,
+   "lng": 135.504462,
+   "park_type": "Scenic park",
+   "area_m2": 96275,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nakanoshima/",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "2 locations (city documents as of 2019)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Both public toilets are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "ogimachi",
+   "name": "Ogimachi Park",
+   "name_ja": "扇町公園",
+   "kana": "おうぎまちこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Kita Ward",
+   "address": "大阪市北区扇町1-1",
+   "lat": 34.7036266800003,
+   "lng": 135.5091164,
+   "park_type": "District park",
+   "area_m2": 73195,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-ogimachi/",
+   "parking": {
+    "total_spaces": 388,
+    "free": false,
+    "checked_at": "2026-12-11",
+    "sources": [
+     {
+      "url": "https://ogimachipark.com/access",
+      "title": "扇町公園 アクセス・駐車場のご案内（指定管理者）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000258263.html",
+      "title": "大阪市 扇町通地下駐車場（2024-04-02更新）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Ogimachi Park Lot 1",
+      "spaces": 99
+     },
+     {
+      "name": "Ogimachi Park Lot 2",
+      "spaces": 27
+     },
+     {
+      "name": "Ogimachi-dori Underground Parking (municipal, under the park)",
+      "spaces": 262
+     }
+    ],
+    "fee": "Lot 1: ¥200/30 min, daily max ¥1,700, night (18:00–8:00) max ¥500; Lot 2: ¥300/30 min, max ¥1,400; Underground: 8:00–22:00 ¥300/30 min, 22:00–8:00 ¥100/60 min, daily max ¥1,600",
+    "hours": "Lots 1 and 2: 7:00–23:00 (no entry or exit outside these hours); Underground: 24 hours",
+    "discount": "Lots 1 and 2: ¥350 per day with a disability certificate; Underground: hourly and maximum charges halved with the disability discount (in both cases, tell staff before paying)",
+    "notes": "The 27 spaces of Lot 2 include reserved bus spaces (up to 10). Motorcycle parking at Lot 1 requires advance reservation. The underground lot is an Osaka City municipal lot (operated by Times)"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": true,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Large combination play structure",
+    "toilet": "1 location (city documents as of 2019)",
+    "parking": "Lots 1 and 2, plus the municipal Ogimachi-dori Underground Parking under the park (paid, 388 spaces in total). See the parking table for details (checked 2026-12-11)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Nursing space at Ogimachi Pool in the park (during the facility's opening hours)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "suminoe",
+   "name": "Suminoe Park",
+   "name_ja": "住之江公園",
+   "kana": "すみのえこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Suminoe Ward",
+   "address": "大阪市住之江区南加賀屋1-1-117",
+   "lat": 34.60968,
+   "lng": 135.47462,
+   "park_type": "Prefectural park",
+   "area_m2": 151000,
+   "area_note": "Opened area 15.1 ha (from the prefectural park list)",
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/suminoe_top",
+   "parking": {
+    "total_spaces": 63,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.toshi-kouen.jp/staticpages/index.php/suminoe_access",
+      "title": "住之江公園 アクセス（駐車場）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Suminoe Park Parking",
+      "spaces": 63
+     }
+    ],
+    "fee": "8:00–19:00: ¥390 for the first hour, then ¥100/hour. Maximum: weekdays ¥800, holidays ¥1,600. 19:00–8:00: flat ¥300",
+    "hours": "24 hours",
+    "notes": "May not be available to the general public during baseball tournaments, sports days, etc."
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (sandbox, play equipment, long slide)",
+    "parking": "Approx. 60 spaces next to the management office, 24 hours. Limited spaces; check fees on the official website",
+    "pet": "Under prefectural park rules, dogs must be leashed and droppings cleaned up. Dog run available (registration required)",
+    "dog_run": "A registration card is required (registration fee ¥200 per dog, renewed every fiscal year). Hours vary by season (from October: 9:00–17:00)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "sumiyoshi",
+   "name": "Sumiyoshi Park",
+   "name_ja": "住吉公園",
+   "kana": "すみよしこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Suminoe Ward",
+   "address": "大阪市住之江区浜口東1-1-13",
+   "lat": 34.61375,
+   "lng": 135.48764,
+   "park_type": "Prefectural park",
+   "area_m2": 80000,
+   "area_note": "Opened area 8.0 ha (from the prefectural park list)",
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/sumiyoshi_top",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": false,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (play equipment for small children, fitness equipment)",
+    "parking": "No parking (clearly stated in the prefectural park list)",
+    "pet": "Under prefectural park rules, dogs must be leashed and droppings cleaned up",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "sakuranomiya",
+   "name": "Kema Sakuranomiya Park",
+   "name_ja": "桜之宮公園",
+   "kana": "さくらのみやこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Miyakojima Ward",
+   "address": "大阪市都島区中野町1-10外",
+   "lat": 34.6985720100003,
+   "lng": 135.5236042,
+   "park_type": "Comprehensive park",
+   "area_m2": 237236,
+   "area_note": "Total of the Kita Ward part (55,819 m²) and the Miyakojima Ward part (181,417 m²)",
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-sakuranomiya/",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Some introductions mention a children's play area (known as \"Panda Park\"), but not confirmed officially",
+    "toilet": "10 locations (city documents as of 2019)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilets (e.g. north of the boathouse in Nakanocho 1-chome; listed on Map Navi as Kema Sakuranomiya Park)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "shirokita",
+   "name": "Shirokita Park",
+   "name_ja": "城北公園",
+   "kana": "しろきたこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Asahi Ward",
+   "address": "大阪市旭区生江3-29",
+   "lat": 34.7293049700003,
+   "lng": 135.5396445,
+   "park_type": "Comprehensive park",
+   "area_m2": 96481,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-shirokita/",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Playground area (city documents)",
+    "toilet": "5 locations (city documents as of 2019)",
+    "parking": "Some introductions say there is no park-only parking, but not confirmed officially",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "4 of the 5 public toilets are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "nanko-chuo",
+   "name": "Nanko Chuo Park",
+   "name_ja": "南港中央公園",
+   "kana": "なんこうちゅうおうこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Suminoe Ward",
+   "address": "大阪市住之江区南港東8-5",
+   "lat": 34.6319450400006,
+   "lng": 135.432219900001,
+   "park_type": "Comprehensive park",
+   "area_m2": 208820,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nankochuo/",
+   "parking": {
+    "total_spaces": 195,
+    "free": false,
+    "checked_at": "2026-12-11",
+    "sources": [
+     {
+      "url": "https://times-info.net/P27-osaka/C125/park-detail-BUK0075595/",
+      "title": "タイムズ南港中央公園（駐車場運営会社）"
+     },
+     {
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000338961.html",
+      "title": "大阪市 南港中央公園駐車場（観光バス駐車場の案内）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Times Nanko Chuo Park",
+      "spaces": 195
+     }
+    ],
+    "fee": "Regular cars: 7:00–21:00 ¥220/30 min, 21:00–7:00 ¥110/60 min, daily max ¥1,700 (until 24:00; applies repeatedly)",
+    "hours": "24 hours",
+    "notes": "Nanko Chuo Park Parking at the park's address (Nanko-higashi 8-5; operated by Times 24). Spaces for large vehicles (3 spaces, max ¥4,500). Vehicle limits: height 2.1 m, length 5 m, width 1.9 m. Special rates may apply on event days"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": true,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "toilet": "3 locations (city documents as of 2019)",
+    "parking": "Times Nanko Chuo Park (paid, 195 spaces). See the parking table for details (checked 2026-12-11)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Nursing space at Nanko Chuo Baseball Stadium and Tennis Courts in the park (during the facilities' opening hours)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "yahataya",
+   "name": "Yahataya Park",
+   "name_ja": "八幡屋公園",
+   "kana": "やはたやこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Minato Ward",
+   "address": "大阪市港区田中3-1",
+   "lat": 34.6601760800006,
+   "lng": 135.446442200001,
+   "park_type": "Comprehensive park",
+   "area_m2": 124811,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-yahataya/",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Animal-themed play equipment",
+    "toilet": "3 public toilets (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "All 3 are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "chishima",
+   "name": "Chishima Park",
+   "name_ja": "千島公園",
+   "kana": "ちしまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Taisho Ward",
+   "address": "大阪市大正区千島2-7",
+   "lat": 34.6488972900004,
+   "lng": 135.474035600001,
+   "park_type": "Comprehensive park",
+   "area_m2": 111970,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-chishima/",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "4 locations (city documents as of 2019)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Chishima Gymnasium in the park has diaper changing only. Nursing room at the neighboring Taisho Ward Office (weekdays)",
+    "barrier_free": "All 4 public toilets are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "nakajima",
+   "name": "Nakajima Park",
+   "name_ja": "中島公園",
+   "kana": "なかじまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Nishiyodogawa Ward",
+   "address": "大阪市西淀川区中島1-22",
+   "lat": 34.6987443600006,
+   "lng": 135.426488800001,
+   "park_type": "Comprehensive park",
+   "area_m2": 130135,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-nakajima/",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Playground area in the southern part of the park (city documents)",
+    "toilet": "4 locations (city documents as of 2019)",
+    "parking": "Nakajima Park Parking (approx. 90 spaces) and Lot 2 (approx. 55 spaces). Paid; as of 2019",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "kema",
+   "name": "Kema Park",
+   "name_ja": "毛馬公園",
+   "kana": "けまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Kita Ward",
+   "address": "大阪市北区長柄東1-6・2-9",
+   "lat": 34.7147780000003,
+   "lng": 135.5203062,
+   "park_type": "District park",
+   "area_m2": 69137,
+   "area_note": null,
+   "official_url": "https://www.city.osaka.lg.jp/kita/page/0000002170.html",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "sanadayama",
+   "name": "Sanadayama Park",
+   "name_ja": "真田山公園",
+   "kana": "さなだやまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Tennoji Ward",
+   "address": "大阪市天王寺区真田山町5",
+   "lat": 34.6698744100003,
+   "lng": 135.5282939,
+   "park_type": "District park",
+   "area_m2": 54119,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": true,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Playground area (city documents)",
+    "toilet": "1 location (city documents as of 2019)",
+    "parking": "Park Lot 2 (approx. 45 spaces, paid) and others. As of 2019",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Nursing space at Tennoji Sports Center in the park (during the facility's opening hours)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "umekita",
+   "name": "Umekita Park",
+   "name_ja": "うめきた公園",
+   "kana": "うめきたこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Kita Ward",
+   "address": "大阪市北区大深町１丁目",
+   "lat": 34.7033589300004,
+   "lng": 135.492448200001,
+   "park_type": "Comprehensive park",
+   "area_m2": 34658,
+   "area_note": null,
+   "official_url": "https://umekita.com/midori/",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": false,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "parking": "No parking in the park. Paid parking at the North and South buildings of the neighboring Grand Green Osaka",
+    "pet": "Walking dogs on a leash or carried is allowed. No long leads; dogs are not allowed in planted areas, inside facilities, etc.",
+    "dog_run": "No dog run mentioned in the official pet guide (only leashed walks)",
+    "nursing_room": "Nursing rooms inside the adjacent North and South buildings (not in the park)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "momogaike",
+   "name": "Momogaike Park",
+   "name_ja": "桃ヶ池公園",
+   "kana": "ももがいけこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Abeno Ward",
+   "address": "大阪市阿倍野区桃ヶ池町1-6外",
+   "lat": 34.6308200000003,
+   "lng": 135.52145,
+   "park_type": "District park",
+   "area_m2": 66765,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "uriwari-minami-yamatogawa",
+   "name": "Uriwari Minami Yamatogawa Park",
+   "name_ja": "瓜破南大和川公園",
+   "kana": "うりわりみなみやまとがわこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Hirano Ward",
+   "address": "大阪市平野区瓜破南1-4",
+   "lat": 34.5975969000002,
+   "lng": 135.5495362,
+   "park_type": "District park",
+   "area_m2": 55438,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "nagaike",
+   "name": "Nagaike Park",
+   "name_ja": "長池公園",
+   "kana": "ながいけこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Abeno Ward",
+   "address": "大阪市阿倍野区長池町14外",
+   "lat": 34.6230334400003,
+   "lng": 135.5192348,
+   "park_type": "District park",
+   "area_m2": 46880,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "izuo",
+   "name": "Izuo Park",
+   "name_ja": "泉尾公園",
+   "kana": "いずおこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Taisho Ward",
+   "address": "大阪市大正区泉尾4-21",
+   "lat": 34.6572298200005,
+   "lng": 135.468648900001,
+   "park_type": "District park",
+   "area_m2": 45299,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "2 public toilets (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Both are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "tatsumi-higashi-ryokuchi",
+   "name": "Tatsumi Higashi Ryokuchi Park",
+   "name_ja": "巽東緑地公園",
+   "kana": "たつみひがしりょくちこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Ikuno Ward",
+   "address": "大阪市生野区巽東4-10外",
+   "lat": 34.6453136500002,
+   "lng": 135.5596354,
+   "park_type": "District park",
+   "area_m2": 47644,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (listed on Map Navi as \"Tatsumi Higashi Ryokuchi public toilet\")"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "shorenjigawa",
+   "name": "Shorenjigawa Park",
+   "name_ja": "正蓮寺川公園",
+   "kana": "しょうれんじがわこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Konohana Ward",
+   "address": "大阪市此花区朝日2",
+   "lat": 34.6865246500005,
+   "lng": 135.461800100001,
+   "park_type": "Urban green space",
+   "area_m2": 53685,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/parks-shorenji/",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Play equipment (city documents, 2020). The park is being expanded",
+    "toilet": "Public toilet (Map Navi Osaka public toilet data; not marked as wheelchair accessible)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "mandaiike",
+   "name": "Bandaiike Park",
+   "name_ja": "万代池公園",
+   "kana": "ばんだいいけこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Sumiyoshi Ward",
+   "address": "大阪市住吉区万代3-7",
+   "lat": 34.6203100000004,
+   "lng": 135.50365,
+   "park_type": "District park",
+   "area_m2": 44116,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "2 public toilets (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Both are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "nishinari",
+   "name": "Nishinari Park",
+   "name_ja": "西成公園",
+   "kana": "にしなりこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Nishinari Ward",
+   "address": "大阪市西成区津守1-13",
+   "lat": 34.6458291100004,
+   "lng": 135.482000300001,
+   "park_type": "District park",
+   "area_m2": 42376,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "shimofukushima",
+   "name": "Shimofukushima Park",
+   "name_ja": "下福島公園",
+   "kana": "しもふくしまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Fukushima Ward",
+   "address": "大阪市福島区福島4-1",
+   "lat": 34.6906375000004,
+   "lng": 135.482765400001,
+   "park_type": "District park",
+   "area_m2": 41307,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Nursing space at Shimofukushima Pool (Fukushima 4-1-82). Not confirmed whether it is a facility inside the park",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "asahi",
+   "name": "Asahi Park",
+   "name_ja": "旭公園",
+   "kana": "あさひこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Asahi Ward",
+   "address": "大阪市旭区高殿5-7",
+   "lat": 34.7183600000003,
+   "lng": 135.54091,
+   "park_type": "District park",
+   "area_m2": 40775,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "3 public toilets (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Nursing space at the nearby Asahi Sports Center (Takadono 5-3-25). Not confirmed whether it is inside the park",
+    "barrier_free": "2 of the 3 are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "tatsumi",
+   "name": "Tatsumi Park",
+   "name_ja": "巽公園",
+   "kana": "たつみこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Ikuno Ward",
+   "address": "大阪市生野区巽西1-7",
+   "lat": 34.6515200000002,
+   "lng": 135.54744,
+   "park_type": "District park",
+   "area_m2": 39825,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Rock mound, climbing slider and net play equipment",
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "nursing_room": "Nursing space at the nearby Ikuno Sports Center (Tatsuminishi 1-1-3). Not confirmed whether it is inside the park",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "hirano-shirasagi",
+   "name": "Hirano Shirasagi Park",
+   "name_ja": "平野白鷺公園",
+   "kana": "ひらのしらさぎこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Higashisumiyoshi Ward",
+   "address": "大阪市東住吉区今川6-7",
+   "lat": 34.6270992400003,
+   "lng": 135.5428407,
+   "park_type": "District park",
+   "area_m2": 37940,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "2 public toilets (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Both are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "minamitsumori-sakura",
+   "name": "Minamitsumori Sakura Park",
+   "name_ja": "南津守さくら公園",
+   "kana": "みなみつもりさくらこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Nishinari Ward",
+   "address": "大阪市西成区南津守1丁目2番",
+   "lat": 34.6372139000004,
+   "lng": 135.483956100001,
+   "park_type": "District park",
+   "area_m2": 37516,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "kobayashi",
+   "name": "Kobayashi Park",
+   "name_ja": "小林公園",
+   "kana": "こばやしこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Taisho Ward",
+   "address": "大阪市大正区小林東2-12",
+   "lat": 34.6439502500004,
+   "lng": 135.475444800001,
+   "park_type": "District park",
+   "area_m2": 35390,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "matsushima",
+   "name": "Matsushima Park",
+   "name_ja": "松島公園",
+   "kana": "まつしまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Nishi Ward",
+   "address": "大阪市西区千代崎1-3外",
+   "lat": 34.6762000000004,
+   "lng": 135.480530000001,
+   "park_type": "District park",
+   "area_m2": 35264,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "2 public toilets (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Both are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "juhachijo-higashi",
+   "name": "Juhachijo Higashi Park",
+   "name_ja": "十八条東公園",
+   "kana": "じゅうはちじょうひがしこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Yodogawa Ward",
+   "address": "大阪市淀川区十八条1-8",
+   "lat": 34.7476745100004,
+   "lng": 135.4954588,
+   "park_type": "District park",
+   "area_m2": 34802,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "asaka-chuo",
+   "name": "Asaka Chuo Park",
+   "name_ja": "浅香中央公園",
+   "kana": "あさかちゅうおうこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Sumiyoshi Ward",
+   "address": "大阪市住吉区浅香1-6",
+   "lat": 34.5910095900003,
+   "lng": 135.5088229,
+   "park_type": "District park",
+   "area_m2": 34488,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Inclusive play equipment",
+    "toilet": "2 public toilets (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Both are wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "naniwanomiya",
+   "name": "Naniwa Palace Ruins Park",
+   "name_ja": "難波宮跡公園",
+   "kana": "なにわのみやあとこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Chuo Ward",
+   "address": "大阪市中央区法円坂1丁目6",
+   "lat": 34.6800860000003,
+   "lng": 135.5224392,
+   "park_type": "Historical park",
+   "area_m2": 33504,
+   "area_note": null,
+   "official_url": "https://parksgreenery.city.osaka.lg.jp/article/naniwanomiya/",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "parking": "Parking is planned in the operator recruitment documents. Number of spaces and opening status not confirmed",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "juso",
+   "name": "Juso Park",
+   "name_ja": "十三公園",
+   "kana": "じゅうそうこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Yodogawa Ward",
+   "address": "大阪市淀川区十三元今里1-1",
+   "lat": 34.7173758500004,
+   "lng": 135.477832000001,
+   "park_type": "District park",
+   "area_m2": 27979,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Playground area (city documents)",
+    "toilet": "2 locations (city documents as of 2019)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "1 of the 2 public toilets is wheelchair accessible (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "utajima",
+   "name": "Utajima Park",
+   "name_ja": "歌島公園",
+   "kana": "うたじまこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Nishiyodogawa Ward",
+   "address": "大阪市西淀川区御幣島5-7",
+   "lat": 34.7199200000005,
+   "lng": 135.457780000001,
+   "park_type": "District park",
+   "area_m2": 33441,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "nishiyodo",
+   "name": "Nishiyodo Park",
+   "name_ja": "西淀公園",
+   "kana": "にしよどこうえん",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Nishiyodogawa Ward",
+   "address": "大阪市西淀川区大和田1-1",
+   "lat": 34.7066700000005,
+   "lng": 135.451930000001,
+   "park_type": "District park",
+   "area_m2": 32681,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "1 public toilet (Map Navi Osaka public toilet data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "barrier_free": "Wheelchair-accessible toilet (Map Navi Osaka public toilet data)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     },
+     {
+      "name": "大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）",
+      "url": "https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "maishima-ryokuchi",
+   "name": "Maishima Ryokuchi Park",
+   "name_ja": "舞洲緑地",
+   "kana": "まいしまりょくち",
+   "city": "Osaka City",
+   "city_slug": "osaka",
+   "ward": "Konohana Ward",
+   "address": "大阪市此花区北港緑地2-3",
+   "lat": 34.6635733700008,
+   "lng": 135.393967400001,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": "Not found in the city park list (unconfirmed)",
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Some articles mention large play equipment, toilets and paid parking, but not confirmed officially",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Osaka City park usage guide, checked 2026-11-26). Dogs must be leashed and owners must clean up after them",
+    "dog_run": "There is a private dog run facility in the same Hokko Ryokuchi (Maishima) area, but it could not be officially confirmed whether it is within the park"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）",
+      "url": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html",
+      "license": "CC BY"
+     }
+    ],
+    "retrieved_at": "2026-11-12"
+   }
+  },
+  {
+   "id": "hattori-ryokuchi",
+   "name": "Hattori Ryokuchi",
+   "name_ja": "服部緑地",
+   "kana": "はっとりりょくち",
+   "city": "Toyonaka City",
+   "city_slug": "toyonaka",
+   "ward": null,
+   "address": "豊中市服部緑地1-1",
+   "lat": 34.77241,
+   "lng": 135.48216,
+   "park_type": "Prefectural park",
+   "area_m2": 1263000,
+   "area_note": null,
+   "official_url": "https://hattori-ryokuchi.com/",
+   "parking": {
+    "total_spaces": 697,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://hattori-ryokuchi.com/access/",
+      "title": "服部緑地 アクセス（駐車場）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": 206
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 140
+     },
+     {
+      "name": "Lot 3",
+      "spaces": 274
+     },
+     {
+      "name": "Lot 4",
+      "spaces": 77
+     },
+     {
+      "name": "Botanical Garden Lot",
+      "spaces": null
+     }
+    ],
+    "fee": "Regular cars from ¥390 for the first hour. Daily maximum: weekdays ¥1,130 (¥1,000 at Lots 1, 2 and 5); weekends & holidays ¥1,330",
+    "discount": "Free with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "Lots may be full in the busy spring and autumn seasons. In busy periods and the pool season, Sports Fields A and B (1,023 spaces in total) etc. are used as temporary parking"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list). As of November 2026, some play equipment is out of use for safety checks",
+    "toilet": "Toilets at Water Land, the Rest House, the Open-Air Theater, etc. (prefectural public toilet list)",
+    "parking": "Parking available (limited spaces; listed in the prefectural park list)",
+    "pet": "No statement prohibiting dogs in Osaka Prefecture's facility guides etc. (checked 2026-11-26). Under prefectural ordinance, dogs must be leashed; take droppings home",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)",
+    "barrier_free": "Several buildings have wheelchair-accessible toilets (the Open-Air Theater also has ostomate facilities and diaper changing)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "minoh",
+   "name": "Minoh Park",
+   "name_ja": "箕面公園",
+   "kana": "みのおこうえん",
+   "city": "Minoh City",
+   "city_slug": "minoh",
+   "ward": null,
+   "address": "箕面市箕面公園1-18",
+   "lat": 34.8435,
+   "lng": 135.47006,
+   "park_type": "Prefectural park",
+   "area_m2": 838000,
+   "area_note": null,
+   "official_url": "https://www.mino-park.jp/",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": false,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "parking": "The park has no parking (clearly stated in the prefectural park list)",
+    "pet": "Dogs must be leashed; take droppings home. No dog run (park FAQ)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)",
+    "barrier_free": "The waterfall path from the station is paved with no steps (one steep slope on the way). Power-assisted wheelchairs can be borrowed at the management office. The Senbon path from above the waterfall is steep and not wheelchair accessible"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "neyagawa",
+   "name": "Neyagawa Park",
+   "name_ja": "寝屋川公園",
+   "kana": "ねやがわこうえん",
+   "city": "Neyagawa City",
+   "city_slug": "neyagawa",
+   "ward": null,
+   "address": "寝屋川市寝屋川公園1707",
+   "lat": 34.76039,
+   "lng": 135.65222,
+   "park_type": "Prefectural park",
+   "area_m2": 324000,
+   "area_note": null,
+   "official_url": "https://neyagawa.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 454,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://neyagawa.osaka-park.or.jp/access/",
+      "title": "寝屋川公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1 (North)",
+      "spaces": 244
+     },
+     {
+      "name": "Lot 2 (South)",
+      "spaces": 210
+     }
+    ],
+    "fee": "Regular cars maximum: weekdays ¥800, weekends & holidays ¥1,490 (over 10 hours up to 24 hours)",
+    "hours": "24 hours",
+    "discount": "Completely free with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "Lots may be full in the busy spring and autumn seasons. Cash only"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area in the South District (prefectural park list)",
+    "parking": "Paid parking available (park manager's Q&A for prefectural parks). Free with a disability certificate",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "yamadaike",
+   "name": "Yamadaike Park",
+   "name_ja": "山田池公園",
+   "kana": "やまだいけこうえん",
+   "city": "Hirakata City",
+   "city_slug": "hirakata",
+   "ward": null,
+   "address": "枚方市山田池公園1-1",
+   "lat": 34.8245,
+   "lng": 135.68983,
+   "park_type": "Prefectural park",
+   "area_m2": 737000,
+   "area_note": null,
+   "official_url": "https://yamadaike.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 460,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://yamadaike.osaka-park.or.jp/access/",
+      "title": "山田池公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": 165
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 295
+     },
+     {
+      "name": "Temporary Lot",
+      "spaces": null
+     }
+    ],
+    "fee": "Regular cars: weekdays from ¥190/hour, max ¥800; weekends & holidays from ¥390/hour, max ¥1,490",
+    "discount": "Completely free with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "Lots may be full on Sundays and holidays in spring and autumn"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area in the Free Field (prefectural park list)",
+    "parking": "Paid parking available (park manager's Q&A for prefectural parks). Free with a disability certificate",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "fukakita-ryokuchi",
+   "name": "Fukakita Ryokuchi Park",
+   "name_ja": "深北緑地",
+   "kana": "ふかきたりょくち",
+   "city": "Daito City",
+   "city_slug": "daito",
+   "ward": null,
+   "address": "大東市深野北4-284",
+   "lat": 34.72735,
+   "lng": 135.62875,
+   "park_type": "Prefectural park",
+   "area_m2": 410000,
+   "area_note": null,
+   "official_url": "https://fukakitaryokuchi.jp/",
+   "parking": {
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://fukakitaryokuchi.jp/guide",
+      "title": "深北緑地 施設利用案内（駐車場）"
+     },
+     {
+      "url": "https://fukakitaryokuchi.jp/access",
+      "title": "深北緑地 アクセス"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": null
+     },
+     {
+      "name": "Lot 2",
+      "spaces": null
+     }
+    ],
+    "fee": "Regular cars from ¥300 for 1 hour up to ¥1,100 for over 8 hours to 24 hours (weekends & holidays: from ¥390 for 1 hour, max ¥1,350)",
+    "hours": "24 hours, 365 days",
+    "discount": "Exemption with a disability certificate etc. (see the official website for how to apply)",
+    "notes": "Vehicles 2.1 m or taller and large vehicles use Lot 1. May be unavailable due to weather, earthquakes, etc."
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": true,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Play equipment at Rocket Square, Dinosaur Square and Fort Square. The observation deck at Fort Square is partly closed due to a defect",
+    "toilet": "Barrier-free toilets in the official facility list (locations not stated)",
+    "parking": "Lots 1 and 2 (24 hours). Check fees and spaces on the official website",
+    "pet": "Dogs must be leashed in the park (except in the dog run)",
+    "dog_run": "A dog run for all sizes near Lot 1 (near the tennis courts), and a small-dog-only run (under 8 kg) under the bridge piers. Open 24 hours (lighting is dim at night)",
+    "nursing_room": "The management office is an \"Akachan no Eki\" baby station (nursing and diaper changing)",
+    "barrier_free": "Barrier-free toilets in the official facility list"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "kyuhoji-ryokuchi",
+   "name": "Kyuhoji Ryokuchi Park",
+   "name_ja": "久宝寺緑地",
+   "kana": "きゅうほうじりょくち",
+   "city": "Yao City",
+   "city_slug": "yao",
+   "ward": null,
+   "address": "八尾市西久宝寺323",
+   "lat": 34.63141,
+   "lng": 135.5788,
+   "park_type": "Prefectural park",
+   "area_m2": 422000,
+   "area_note": null,
+   "official_url": "https://kyuhoji-ryokuchi.jp/",
+   "parking": {
+    "total_spaces": 947,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://kyuhoji-ryokuchi.jp/access.html",
+      "title": "久宝寺緑地 アクセス方法（駐車場）"
+     },
+     {
+      "url": "https://kyuhoji-ryokuchi.jp/guide.html",
+      "title": "久宝寺緑地 ご利用案内（駐車料金）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lots 1–4 (total)",
+      "spaces": 947
+     }
+    ],
+    "fee": "Regular cars from ¥390 for 1 hour up to ¥1,350 for over 8 hours to 24 hours. Night (20:00–7:00): ¥120/hour, max ¥360. Cash only",
+    "discount": "Exemption with a disability certificate (call the control center when exiting)",
+    "notes": "Lots may be full in the busy spring and autumn seasons. Availability is posted on the official X account. Wheelchair spaces: Lot 1: 5, Lot 2: 4, Lot 3: 3"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list)",
+    "toilet": "Toilets at the management office, Sports House, pool building, etc. (prefectural public toilet list)",
+    "parking": "Parking available (limited spaces; listed in the prefectural park list). Pay machines available",
+    "pet": "No statement prohibiting dogs in Osaka Prefecture's guides (checked 2026-11-26). Dogs must always be leashed on walks (there have been biting incidents by unleashed dogs)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)",
+    "barrier_free": "Several buildings have wheelchair-accessible toilets (the management office also has ostomate facilities)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "hiraoka",
+   "name": "Hiraoka Park",
+   "name_ja": "枚岡公園",
+   "kana": "ひらおかこうえん",
+   "city": "Higashiosaka City",
+   "city_slug": "higashiosaka",
+   "ward": null,
+   "address": "東大阪市東豊浦町12-12",
+   "lat": 34.67479,
+   "lng": 135.65491,
+   "park_type": "Prefectural park",
+   "area_m2": 438000,
+   "area_note": null,
+   "official_url": "https://hiraoka.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 38,
+    "checked_at": "2026-12-11",
+    "sources": [
+     {
+      "url": "https://www.pref.osaka.lg.jp/documents/11533/07hiraokakouen.pdf",
+      "title": "大阪府 枚岡公園マネジメントプラン（案）（令和7年4月）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lawn Field (multipurpose field and parking)",
+      "spaces": 38
+     }
+    ],
+    "notes": "38 permanent spaces plus a 58-space temporary area (according to Osaka Prefecture's management plan). Fees and hours could not be confirmed officially"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list)",
+    "parking": "Parking available (limited spaces; listed in the prefectural park list)",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "nagano",
+   "name": "Nagano Park",
+   "name_ja": "長野公園",
+   "kana": "ながのこうえん",
+   "city": "Kawachinagano City",
+   "city_slug": "kawachinagano",
+   "ward": null,
+   "address": "河内長野市末広町581-1",
+   "lat": 34.44807,
+   "lng": 135.57449,
+   "park_type": "Prefectural park",
+   "area_m2": 463000,
+   "area_note": null,
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/nagano_top",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": false,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list). The park is split into separate districts; check the location on the official website",
+    "parking": "The park has no parking (clearly stated in the prefectural park list)",
+    "pet": "Keep dogs on a leash and clean up after them (information site for 4 prefectural parks)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "nishikori",
+   "name": "Nishikori Park",
+   "name_ja": "錦織公園",
+   "kana": "にしこりこうえん",
+   "city": "Tondabayashi City",
+   "city_slug": "tondabayashi",
+   "ward": null,
+   "address": "富田林市錦織1560",
+   "lat": 34.48347,
+   "lng": 135.57272,
+   "park_type": "Prefectural park",
+   "area_m2": 657000,
+   "area_note": null,
+   "official_url": "https://nishikori.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 245,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://nishikori.osaka-park.or.jp/access/",
+      "title": "錦織公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "lots": [
+     {
+      "name": "South Lot",
+      "spaces": 245
+     },
+     {
+      "name": "North Temporary Lot (weekends & holidays only)",
+      "spaces": null
+     }
+    ],
+    "fee": "Regular cars: free on weekdays; weekends & holidays ¥640 per day",
+    "hours": "9:00–17:00 (entry until 16:30)",
+    "discount": "Completely free with a disability certificate etc. (Mirairo ID accepted; tell staff on entry)",
+    "notes": "The North Temporary Lot is not available on Saturdays in July and December"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list)",
+    "parking": "Paid parking available (park manager's Q&A for prefectural parks). Free with a disability certificate (fee per visit)",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "ishikawa-kasen",
+   "name": "Ishikawa Kasen Park",
+   "name_ja": "石川河川公園",
+   "kana": "いしかわかせんこうえん",
+   "city": "Habikino City",
+   "city_slug": "habikino",
+   "ward": null,
+   "address": "羽曳野市駒ヶ谷140",
+   "lat": 34.5456,
+   "lng": 135.62131,
+   "park_type": "Prefectural park",
+   "area_m2": 737000,
+   "area_note": null,
+   "official_url": "https://www.toshi-kouen.jp/staticpages/index.php/ishikawa_top",
+   "parking": {
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.toshi-kouen.jp/staticpages/index.php/ishikawa_access",
+      "title": "石川河川公園 アクセス"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Ishikawa Kasen Park Parking (Komagatani district)",
+      "spaces": null
+     }
+    ],
+    "fee": "Free on weekdays; weekends & holidays ¥640 per visit for regular cars",
+    "hours": "9:00–17:00 (closed 12/29–1/3 and 8/1)",
+    "notes": "Parking only in the Komagatani district of Habikino City"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list). The park is split into separate districts; check the location on the official website",
+    "parking": "Parking available (limited spaces; listed in the prefectural park list)",
+    "pet": "Keep dogs on a leash and clean up after them (information site for 4 prefectural parks)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "oizumi-ryokuchi",
+   "name": "Oizumi Ryokuchi Park",
+   "name_ja": "大泉緑地",
+   "kana": "おおいずみりょくち",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Kita Ward",
+   "address": "堺市北区金岡町128",
+   "lat": 34.56602,
+   "lng": 135.52419,
+   "park_type": "Prefectural park",
+   "area_m2": 1015000,
+   "area_note": null,
+   "official_url": "https://oizumi.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 787,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://oizumi.osaka-park.or.jp/access/",
+      "title": "大泉緑地 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lots 1–3 (total)",
+      "spaces": 787
+     },
+     {
+      "name": "Lot 4 (busy days only)",
+      "spaces": null
+     },
+     {
+      "name": "Temporary Lot",
+      "spaces": null
+     }
+    ],
+    "fee": "Regular cars: weekdays from ¥190/hour, max ¥800; weekends & holidays from ¥390/hour, max ¥1,490 (over 10 hours up to 24 hours)",
+    "discount": "Completely free with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "Lots may be full in the busy spring and autumn seasons. Lot 4 opens only on days when the lots are expected to be full. No right turn into Lot 1 from the northbound lane"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": true,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "The official website lists facilities for \"playing on play equipment\"",
+    "parking": "Paid parking available (park manager's Q&A for prefectural parks). Free with a disability certificate. Lots 1–4; some may be closed for construction at times",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks)",
+    "dog_run": "For small dogs only (roughly under 10 kg). Free. Dogs without vaccinations may not use it. May be closed due to weather etc.",
+    "nursing_room": "The management office provides a baby room"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "hamadera",
+   "name": "Hamadera Park",
+   "name_ja": "浜寺公園",
+   "kana": "はまでらこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Nishi Ward",
+   "address": "堺市西区浜寺公園町",
+   "lat": 34.54496,
+   "lng": 135.44385,
+   "park_type": "Prefectural park",
+   "area_m2": 751000,
+   "area_note": null,
+   "official_url": "https://hamadera.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 1275,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://hamadera.osaka-park.or.jp/access/",
+      "title": "浜寺公園 アクセス（駐車場）"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": 760
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 165
+     },
+     {
+      "name": "Lot 3",
+      "spaces": 165
+     },
+     {
+      "name": "Lot 4",
+      "spaces": 110
+     },
+     {
+      "name": "Lot 5",
+      "spaces": 75
+     }
+    ],
+    "fee": "Regular cars from ¥390/hour. Maximum: weekdays (Mar–Nov) ¥1,230; weekdays (Dec–Feb) ¥870; weekends & holidays ¥1,350. Night (20:00–6:00): flat ¥390 under certain conditions",
+    "discount": "Completely free with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "In the busy spring and autumn seasons, lots may be full and entry restricted. When full, Lot 3 accepts only left-turn entry from the Wakayama direction. Temporary parking available"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area and traffic park (prefectural park list). A notice says the children's train is suspended",
+    "parking": "Paid parking available (park manager's Q&A for prefectural parks). Free with a disability certificate",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks). Dog run available",
+    "dog_run": "Field for medium and large dogs (approx. 400 m²) and small-dog-only field (approx. 100 m²). Free. 10:00–16:30, closed 12/29–1/3. Vaccination within the past year required"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "nishikinohama",
+   "name": "Nishikinohama Park",
+   "name_ja": "二色の浜公園",
+   "kana": "にしきのはまこうえん",
+   "city": "Kaizuka City",
+   "city_slug": "kaizuka",
+   "ward": null,
+   "address": "貝塚市沢859-1",
+   "lat": 34.4357,
+   "lng": 135.33537,
+   "park_type": "Prefectural park",
+   "area_m2": 411000,
+   "area_note": null,
+   "official_url": "https://nishikinohama-park.com/",
+   "parking": {
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://nishikinohama-park.com/access/",
+      "title": "二色の浜公園 アクセス"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": null
+     },
+     {
+      "name": "Lot 2",
+      "spaces": null
+     },
+     {
+      "name": "Lot 3",
+      "spaces": null
+     },
+     {
+      "name": "Lot 4",
+      "spaces": null
+     }
+    ],
+    "fee": "Regular cars: weekdays ¥200/hour, weekends & holidays ¥300/hour, max ¥640",
+    "hours": "Lot 1 9:00–21:00 (exit until 22:00); Lots 2 and 3 5:00–21:00",
+    "notes": "Lots 1 and 2 are closest to the Central Area; Lot 3 is closest to the Sports Area"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": true,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list)",
+    "parking": "Parking available (limited spaces; listed in the prefectural park list)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (checked 2026-11-26). Under prefectural ordinance, dogs must be leashed; take droppings home",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)",
+    "nursing_room": "Nursing room in the park (while the management office is open; diaper changing also available)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "tonboike",
+   "name": "Tomboike Park",
+   "name_ja": "蜻蛉池公園",
+   "kana": "とんぼいけこうえん",
+   "city": "Kishiwada City",
+   "city_slug": "kishiwada",
+   "ward": null,
+   "address": "岸和田市三ヶ山町字大池尻701",
+   "lat": 34.4331,
+   "lng": 135.42403,
+   "park_type": "Prefectural park",
+   "area_m2": 661000,
+   "area_note": null,
+   "official_url": "https://tonboike-osakap.com/",
+   "parking": {
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://tonboike-osakap.com/access/",
+      "title": "蜻蛉池公園 アクセス"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": null
+     },
+     {
+      "name": "Lot 2",
+      "spaces": null
+     },
+     {
+      "name": "Lot 3",
+      "spaces": null
+     }
+    ],
+    "fee": "Regular cars per day: weekdays ¥300, weekends & holidays ¥600 (an extra day is charged after 24:00)",
+    "notes": "No exit and re-entry. Lot 2 is convenient for the management office and Sports House"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": true,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "4 playground areas. Notices of renovation work and partial closures",
+    "parking": "Paid (Lots 1–3). Check fees on the official website",
+    "pet": "Walking dogs on paths and open areas is allowed. Non-extendable leash (2 m or less); take droppings home. Not allowed in some paid facilities",
+    "dog_run": "Paid dog run on the Large Lawn (visitors: weekdays ¥600, weekends & holidays ¥1,600; membership available). 10:00–16:00 (evening hours in June–September)",
+    "nursing_room": "Nursing room in the park management office"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "rinku",
+   "name": "Rinku Park",
+   "name_ja": "りんくう公園",
+   "kana": "りんくうこうえん",
+   "city": "Izumisano City",
+   "city_slug": "izumisano",
+   "ward": null,
+   "address": "泉佐野市りんくう往来北1-271",
+   "lat": 34.41192,
+   "lng": 135.29394,
+   "park_type": "Prefectural park",
+   "area_m2": 204000,
+   "area_note": null,
+   "official_url": "https://rinku.osaka-park.or.jp/",
+   "parking": {
+    "total_spaces": 133,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://rinku.osaka-park.or.jp/parking",
+      "title": "りんくう公園 駐車場"
+     },
+     {
+      "url": "https://www.osaka-park.or.jp/inquiry/qa.html",
+      "title": "大阪府公園協会 よくある質問"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": 73
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 60
+     }
+    ],
+    "fee": "Regular cars: weekdays from ¥190/hour, max ¥800; weekends & holidays from ¥310/hour, max ¥1,490",
+    "hours": "24 hours",
+    "discount": "Completely free with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "May close without notice for events or construction"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": true,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilets at Symbol Ryokuchi, Seaside Ryokuchi, the General Rest Area and Hagi Rest Area. Some may be posted as out of use; check the official website",
+    "parking": "Paid parking available (park manager's Q&A for prefectural parks). Free with a disability certificate",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks)",
+    "dog_run": "Not listed in Osaka Prefecture's list of dog runs in prefectural parks (updated 2025-02-19)",
+    "nursing_room": "Nursing room at the General Rest Area",
+    "barrier_free": "Wheelchair-accessible toilet and elevator at the General Rest Area. Step-free boardwalk from Lot 1. Wheelchairs can be borrowed at the management office"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "sennan-satoumi",
+   "name": "Sennan Satoumi Park",
+   "name_ja": "せんなん里海公園",
+   "kana": "せんなんさとうみこうえん",
+   "city": "Misaki Town",
+   "city_slug": "misaki",
+   "ward": null,
+   "address": "泉南郡岬町淡輪地先",
+   "lat": 34.33656,
+   "lng": 135.19203,
+   "park_type": "Prefectural park",
+   "area_m2": 401000,
+   "area_note": null,
+   "official_url": "https://sennan.osaka-park.or.jp/",
+   "parking": {
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://sennan.osaka-park.or.jp/parkingarea/",
+      "title": "せんなん里海公園 アクセス・駐車料金"
+     }
+    ],
+    "fee": "Regular cars per visit: weekdays ¥320, weekends & holidays ¥640",
+    "hours": "24 hours",
+    "discount": "Completely free with a disability certificate etc. (Mirairo ID accepted; tell staff via the intercom on entry)",
+    "notes": "Pay on entry. Re-entry requires paying again",
+    "lots": []
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Children's play area (prefectural park list)",
+    "parking": "Paid parking available (park manager's Q&A for prefectural parks). Free with a disability certificate (fee per visit)",
+    "pet": "Dogs must be leashed; take droppings home. Dogs are not allowed in paid facilities (park manager's Q&A for prefectural parks)",
+    "dog_run": "Field for medium and large dogs (approx. 460 m²) and small-dog field (approx. 100 m²). Free, unstaffed, open use. 24 hours; closed 12/29–1/3"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "大阪府営公園一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_park_list",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "banpaku-kinen",
+   "name": "Expo'70 Commemorative Park",
+   "name_ja": "万博記念公園",
+   "kana": "ばんぱくきねんこうえん",
+   "city": "Suita City",
+   "city_slug": "suita",
+   "ward": null,
+   "address": "吹田市千里万博公園",
+   "lat": 34.811603,
+   "lng": 135.527745,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.expo70-park.jp/",
+   "parking": {
+    "total_spaces": 4462,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.expo70-park.jp/guide/parking/",
+      "title": "万博記念公園 駐車場情報"
+     }
+    ],
+    "lots": [
+     {
+      "name": "East Lot",
+      "spaces": 982
+     },
+     {
+      "name": "South Lot",
+      "spaces": 1218
+     },
+     {
+      "name": "Central Lot",
+      "spaces": 971
+     },
+     {
+      "name": "West Lot",
+      "spaces": 744
+     },
+     {
+      "name": "Japanese Garden-front Lot",
+      "spaces": 547
+     }
+    ],
+    "fee": "Regular cars: weekdays from ¥410 (up to 2 hours) to ¥1,100 (over 4 hours up to 24 hours); weekends & holidays ¥620–1,600",
+    "hours": "Central, South and West: exit until 22:00 (South opens at 7:00). East and Japanese Garden-front: entry until 16:30; closed Wednesdays (open every day in spring and autumn)",
+    "notes": "Space counts include bus and accessible spaces. On Suita Stadium match days, reservations or changed entrances may apply. No overnight parking"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": true,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Play areas with a giant slide, an athletic maze, etc.",
+    "toilet": "Toilets at various places in the park (prefectural public toilet list)",
+    "parking": "Parking at the East, South, Central, West, Japanese Garden-front lots, etc. Check fees on the official website",
+    "pet": "Dogs are not allowed in the Natural Cultural Garden, the Japanese Garden (paid areas) or sports facilities (except assistance dogs). Dogs can be walked on paths etc. outside the paid areas",
+    "dog_run": "No dog run listed in the official facility guide",
+    "nursing_room": "4 in the Natural Cultural Garden, 1 in the Japanese Garden",
+    "barrier_free": "Many wheelchair-accessible toilets (prefectural public toilet list). Free loan of wheelchairs and strollers"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_barrier_free_toilet",
+      "license": "CC BY 4.0"
+     },
+     {
+      "name": "OpenStreetMap（© OpenStreetMap contributors）",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "izumigaoka-ryokuchi",
+   "name": "Izumigaoka Ryokuchi Park",
+   "name_ja": "泉ヶ丘緑地",
+   "kana": "いずみがおかりょくち",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区槇塚台4丁7-1他",
+   "lat": 34.482117,
+   "lng": 135.533905,
+   "park_type": "Urban green space",
+   "area_m2": 405300,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "No facility data because it is a green path / green space (check on site)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "daisen",
+   "name": "Daisen Park",
+   "name_ja": "大仙公園",
+   "kana": "だいせんこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Sakai Ward",
+   "address": "堺市堺区百舌鳥夕雲町2丁142-1",
+   "lat": 34.559212,
+   "lng": 135.488159,
+   "park_type": "Comprehensive park",
+   "area_m2": 387500,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
+   "parking": {
+    "total_spaces": 523,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/daisenkouen.html",
+      "title": "堺市 大仙公園"
+     },
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/keikaku/jigyo/daisenparkingbosyu.files/bosyu.pdf",
+      "title": "堺市 大仙公園駐車場 事業者募集要項（料金の参考）"
+     },
+     {
+      "url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/waribiki2.files/2025tyusyajyou.pdf",
+      "title": "堺市 市内公共施設における駐車場料金"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": 127
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 144
+     },
+     {
+      "name": "Lot 3",
+      "spaces": 98
+     },
+     {
+      "name": "East Lot (weekends & holidays only)",
+      "spaces": 90
+     },
+     {
+      "name": "Times Daisen Park Parking",
+      "spaces": 64
+     }
+    ],
+    "fee": "Lots 1–3: regular cars ¥200 for up to 2 hours, then ¥100/hour, daily max ¥600. Times lot has different fees",
+    "hours": "Lots 1–3: 5:00–22:00 (city park introduction); East: 8:00–18:00; Times: 24 hours",
+    "discount": "Fully exempt with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "The hours differ from the city's welfare guide (Lots 1 and 2: 7:00–18:00, Lot 3: 7:00–20:00). Please check on site"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "Lots 1–3 and West Lot (paid). Check fees in city documents",
+    "pet": "No statement prohibiting dogs in the park on the official websites etc. (Sakai City park etiquette). Dogs must be leashed; please take droppings home. Pets are not allowed in the Daisen Park Japanese Garden (paid), except assistance dogs",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "komyoike-ryokuchi",
+   "name": "Komyoike Ryokuchi Park",
+   "name_ja": "光明池緑地",
+   "kana": "こうみょういけりょくち",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区城山台4丁2-6",
+   "lat": 34.464584,
+   "lng": 135.488022,
+   "park_type": "Urban green space",
+   "area_m2": 335800,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "kanaoka",
+   "name": "Kanaoka Park",
+   "name_ja": "金岡公園",
+   "kana": "かなおかこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Kita Ward",
+   "address": "堺市北区長曽根町1179-18",
+   "lat": 34.57233,
+   "lng": 135.504929,
+   "park_type": "Sports park",
+   "area_m2": 177100,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kanaoka.html",
+   "parking": {
+    "total_spaces": 400,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kanaoka.html",
+      "title": "堺市 金岡公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "South Lot",
+      "spaces": 265
+     },
+     {
+      "name": "North Lot (weekends & holidays only)",
+      "spaces": 135
+     }
+    ],
+    "fee": "Regular cars ¥200 for up to 2 hours, then ¥100/hour, daily max ¥600",
+    "hours": "South 6:00–22:00; North 7:00–19:30 (until 17:30 in October–March)",
+    "discount": "Fully exempt with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "The South Lot also has 6 separate spaces for large buses and microbuses. Not available on the days of the Citizens' Olympics and the Kita Ward Exchange Festival"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025). Some toilets are not in use",
+    "parking": "South and North lots (paid; North on weekends & holidays only). Check fees in city documents",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "kozen",
+   "name": "Kozen Park",
+   "name_ja": "荒山公園",
+   "kana": "こうぜんこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区宮山台2丁3-1",
+   "lat": 34.502922,
+   "lng": 135.496719,
+   "park_type": "Comprehensive park",
+   "area_m2": 173500,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kozen/index.html",
+   "parking": {
+    "total_spaces": 90,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kozen/index.html",
+      "title": "堺市 荒山公園"
+     },
+     {
+      "url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/waribiki2.files/2025tyusyajyou.pdf",
+      "title": "堺市 市内公共施設における駐車場料金"
+     }
+    ],
+    "lots": [
+     {
+      "name": "P1–P3 (total)",
+      "spaces": 90
+     },
+     {
+      "name": "Temporary Lot (plum and cherry blossom season)",
+      "spaces": null
+     }
+    ],
+    "fee": "Usually free. All lots are paid during the plum and cherry blossom season (early February to early April)",
+    "hours": "7:30–18:30",
+    "discount": "Fully exempt with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "Temporary parking is added in the plum and cherry blossom season. Fees during the paid period not confirmed officially"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "P1–P3 and the temporary lot (paid in the plum and cherry blossom season). Check fees in city documents",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "sakai-shizen-fureai-no-mori",
+   "name": "Sakai Nature Forest",
+   "name_ja": "堺自然ふれあいの森",
+   "kana": "さかいしぜんふれあいのもり",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区富蔵640",
+   "lat": 34.460038,
+   "lng": 135.52553,
+   "park_type": "Urban forest",
+   "area_m2": 171900,
+   "area_note": null,
+   "official_url": "https://www.sakai-fureainomori.jp/",
+   "parking": {
+    "total_spaces": 40,
+    "free": true,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.sakai-fureainomori.jp/html/access/access.html",
+      "title": "堺自然ふれあいの森 アクセス"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Parking",
+      "spaces": 40
+     }
+    ],
+    "fee": "Free",
+    "notes": "Approx. 40 spaces. For car navigation, search for \"Sakai Koen Bochi\" (Sakai Park Cemetery)"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": false,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "Approx. 40 spaces for regular cars, free (city park introduction)",
+    "pet": "The facility's guide says \"pets are not allowed (except guide dogs and service dogs)\"",
+    "dog_run": "Pets not allowed (except guide dogs and service dogs). No dog run",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "ohama",
+   "name": "Ohama Park",
+   "name_ja": "大浜公園",
+   "kana": "おおはまこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Sakai Ward",
+   "address": "堺市堺区大浜北町4丁77-1",
+   "lat": 34.580608,
+   "lng": 135.461578,
+   "park_type": "Comprehensive park",
+   "area_m2": 163000,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohama.html",
+   "parking": {
+    "total_spaces": 335,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohama.html",
+      "title": "堺市 大浜公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Ohama Park Parking",
+      "spaces": 265
+     },
+     {
+      "name": "Baseball Stadium Lot (weekends & holidays only)",
+      "spaces": 70
+     }
+    ],
+    "fee": "Regular cars ¥200 for up to 2 hours, then ¥100/hour, daily max ¥600",
+    "hours": "Park Lot 6:00–22:00; Baseball Stadium Lot 8:00–17:30",
+    "discount": "Fully exempt with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "The Park Lot also has 5 separate spaces for large buses and microbuses. Not available on the days of the Citizens' Olympics and the Sakai Tairyo Yoichi night market"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "Park Lot and Baseball Stadium Lot (paid; Baseball Stadium Lot on weekends & holidays only). Check fees in city documents",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "ohasu",
+   "name": "Ohasu Park",
+   "name_ja": "大蓮公園",
+   "kana": "おおはすこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区若松台1丁1-9",
+   "lat": 34.49445,
+   "lng": 135.509872,
+   "park_type": "Scenic park",
+   "area_m2": 154600,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohasu.html",
+   "parking": {
+    "total_spaces": 31,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/oohasu.html",
+      "title": "堺市 大蓮公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Times Ohasu Park",
+      "spaces": 31
+     }
+    ],
+    "fee": "Free for up to 15 minutes, then ¥200/60 min. Max ¥900 (weekdays only, until 24:00 on the day)",
+    "hours": "24 hours",
+    "discount": "Fully exempt with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "No daily maximum on weekends & holidays"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "Park parking (paid). Check fees in city documents",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "kamotani",
+   "name": "Kamotani Park",
+   "name_ja": "鴨谷公園",
+   "kana": "かもたにこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区鴨谷台1丁2-1",
+   "lat": 34.474567,
+   "lng": 135.480301,
+   "park_type": "Comprehensive park",
+   "area_m2": 131200,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/kamotani.html",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": false,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "The park has no parking (city park introduction)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "1 of the 4 toilets has a multipurpose toilet (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "nishihara",
+   "name": "Nishihara Park",
+   "name_ja": "西原公園",
+   "kana": "にしはらこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区桃山台1丁3-3",
+   "lat": 34.489594,
+   "lng": 135.491791,
+   "park_type": "District park",
+   "area_m2": 126700,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/nisihara.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": false,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "The park has no parking (city park introduction)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Unconfirmed because the city and prefectural toilet lists disagree on whether there is a multipurpose toilet (check on site)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "shinhinoo",
+   "name": "Shinhinoo Park",
+   "name_ja": "新檜尾公園",
+   "kana": "しんひのおこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区新檜尾台1丁1-48",
+   "lat": 34.479076,
+   "lng": 135.479324,
+   "park_type": "Scenic park",
+   "area_m2": 110600,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/sinhinoo.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "miike",
+   "name": "Miike Park",
+   "name_ja": "御池公園",
+   "kana": "みいけこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区御池台2丁2-9",
+   "lat": 34.466873,
+   "lng": 135.503555,
+   "park_type": "Neighborhood park",
+   "area_m2": 91800,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/miike.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "shirasagi",
+   "name": "Shirasagi Park",
+   "name_ja": "白鷺公園",
+   "kana": "しらさぎこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Higashi Ward",
+   "address": "堺市東区白鷺町1丁1181-1",
+   "lat": 34.547451,
+   "lng": 135.51329,
+   "park_type": "Comprehensive park",
+   "area_m2": 90000,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/shirasagi.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "harayama",
+   "name": "Harayama Park",
+   "name_ja": "原山公園",
+   "kana": "はらやまこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区原山台2丁5-1",
+   "lat": 34.482552,
+   "lng": 135.492004,
+   "park_type": "Neighborhood park",
+   "area_m2": 78000,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/harayamakouen.html",
+   "parking": {
+    "total_spaces": 265,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/harayamakouen.html",
+      "title": "堺市 原山公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Harayama Park Parking",
+      "spaces": 265
+     }
+    ],
+    "fee": "¥300/hour. Maximum: weekdays ¥500, weekends & holidays ¥900 (no maximum during the outdoor pool season in July–August)",
+    "hours": "24 hours",
+    "discount": "Discounts for facility users (ask the facility for details)"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "Harayama Park Parking (265 spaces, 24 hours, paid; daily maximum, but none in summer). Check fees on the official website",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Unconfirmed because the city and prefectural toilet lists disagree on whether there is a multipurpose toilet (check on site)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "baraike",
+   "name": "Baraike Park",
+   "name_ja": "原池公園",
+   "kana": "ばらいけこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Naka Ward",
+   "address": "堺市中区八田寺町320-20",
+   "lat": 34.518122,
+   "lng": 135.494449,
+   "park_type": "Sports park",
+   "area_m2": 74100,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/baraike.html",
+   "parking": {
+    "total_spaces": 453,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/baraike.html",
+      "title": "堺市 原池公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Baraike Park Gymnasium Parking",
+      "spaces": 453
+     }
+    ],
+    "fee": "Regular cars: free for up to 30 minutes, ¥200 for up to 2 hours, then ¥100/hour (daily max ¥1,000)",
+    "hours": "7:00–21:30 (until 17:00 on days the gymnasium is closed)",
+    "discount": "Fully exempt by showing a disability certificate etc. at the gymnasium reception",
+    "notes": "12 separate spaces for large buses. Closed over the New Year holidays (12/29–1/4)"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "Gymnasium parking (paid). Check fees in city documents",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     },
+     {
+      "name": "OpenStreetMap（© OpenStreetMap contributors）",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "toga-ryokuchi",
+   "name": "Toga Ryokuchi Park",
+   "name_ja": "栂緑地",
+   "kana": "とがりょくち",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区御池台5丁3-1",
+   "lat": 34.456673,
+   "lng": 135.50528,
+   "park_type": "Urban green space",
+   "area_m2": 70600,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "niwashiro",
+   "name": "Niwashiro Park",
+   "name_ja": "庭代公園",
+   "kana": "にわしろこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区庭代台2丁2-1",
+   "lat": 34.475674,
+   "lng": 135.493851,
+   "park_type": "Neighborhood park",
+   "area_m2": 68900,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/niwashiro.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "doigawa",
+   "name": "Doigawa Park",
+   "name_ja": "土居川公園",
+   "kana": "どいがわこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Sakai Ward",
+   "address": "堺市堺区北半町東1-1",
+   "lat": 34.591122,
+   "lng": 135.484116,
+   "park_type": "Buffer green space",
+   "area_m2": 64300,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/doigawa.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "satsukino-ryokuchi",
+   "name": "Satsukino Ryokuchi Park",
+   "name_ja": "さつき野緑地",
+   "kana": "さつきのりょくち",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Mihara Ward",
+   "address": "堺市美原区さつき野西3丁目21",
+   "lat": 34.529682,
+   "lng": 135.578308,
+   "park_type": "Urban green space",
+   "area_m2": 62100,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "harumi",
+   "name": "Harumi Park",
+   "name_ja": "晴美公園",
+   "kana": "はるみこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区晴美台3丁6-2",
+   "lat": 34.486813,
+   "lng": 135.531464,
+   "park_type": "Neighborhood park",
+   "area_m2": 59000,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/harumi.html",
+   "parking": {
+    "total_spaces": 20,
+    "free": true,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/harumi.html",
+      "title": "堺市 晴美公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Parking",
+      "spaces": 20
+     }
+    ],
+    "fee": "Free"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "20 spaces for regular cars, free (city park introduction)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "shiroyama",
+   "name": "Shiroyama Park",
+   "name_ja": "城山公園",
+   "kana": "しろやまこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区城山台1丁19-1",
+   "lat": 34.470524,
+   "lng": 135.486221,
+   "park_type": "Neighborhood park",
+   "area_m2": 53700,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/shiroyama.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "chayama",
+   "name": "Chayama Park",
+   "name_ja": "茶山公園",
+   "kana": "ちゃやまこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区茶山台3丁24-1",
+   "lat": 34.489552,
+   "lng": 135.518143,
+   "park_type": "Neighborhood park",
+   "area_m2": 43900,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/tyayama.html",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": false,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "The park has no parking (city park introduction)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "akasaka",
+   "name": "Akasaka Park",
+   "name_ja": "赤坂公園",
+   "kana": "あかさかこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Minami Ward",
+   "address": "堺市南区赤坂台2丁4-1",
+   "lat": 34.488647,
+   "lng": 135.474823,
+   "park_type": "Neighborhood park",
+   "area_m2": 42600,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/area/minami-ku/akasaka.html",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": false,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "The park has no parking (city park introduction)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "ebara-oike",
+   "name": "Ebara Oike Park",
+   "name_ja": "家原大池公園",
+   "kana": "えばらおおいけこうえん",
+   "city": "Sakai City",
+   "city_slug": "sakai",
+   "ward": "Nishi Ward",
+   "address": "堺市西区家原寺町1丁133-2",
+   "lat": 34.536329,
+   "lng": 135.472216,
+   "park_type": "District park",
+   "area_m2": 41400,
+   "area_note": null,
+   "official_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/ebaraooike.html",
+   "parking": {
+    "total_spaces": 109,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/ebaraooike.html",
+      "title": "堺市 家原大池公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Gymnasium-front Lot",
+      "spaces": 53
+     },
+     {
+      "name": "Park-front Lot",
+      "spaces": 56
+     }
+    ],
+    "fee": "¥200 for the first 2 hours, then ¥100/hour, max ¥600",
+    "hours": "8:00–21:30",
+    "discount": "Fully exempt by showing a disability certificate etc. (Mirairo ID accepted) at the gymnasium reception"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Listed in the city's \"parks with play equipment\"",
+    "toilet": "Park toilets (Sakai City park toilet list, as of June 2025)",
+    "parking": "Gymnasium-front and Park-front lots (paid). Check fees in city documents",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Sakai City park etiquette, checked 2026-11-26). Dogs must be leashed; please take droppings home",
+    "dog_run": "No dog run mentioned on Sakai City's park introduction page (facilities, guide map)",
+    "barrier_free": "Multipurpose toilets (Sakai City park toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "堺市 公園一覧（堺市）",
+      "url": "https://data.bodik.jp/dataset/271403_sakai_park",
+      "license": "CC BY 4.0"
+     },
+     {
+      "name": "OpenStreetMap（© OpenStreetMap contributors）",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "kosobe-bosai",
+   "name": "Kosobe Bosai Park",
+   "name_ja": "古曽部防災公園",
+   "kana": "こそべぼうさいこうえん",
+   "city": "Takatsuki City",
+   "city_slug": "takatsuki",
+   "ward": null,
+   "address": "高槻市古曽部町三丁目",
+   "lat": 34.862731,
+   "lng": 135.621698,
+   "park_type": null,
+   "area_m2": 45600,
+   "area_note": null,
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5516.html",
+   "parking": {
+    "total_spaces": 84,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5516.html",
+      "title": "高槻市 古曽部防災公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Park Parking",
+      "spaces": 84
+     }
+    ],
+    "fee": "Regular cars ¥100 per hour (capped at ¥400 for over 3 hours)",
+    "hours": "7:30–22:00",
+    "discount": "Disability exemption available (see the city's information page)",
+    "notes": "Car navigation may guide you to a back entrance where vehicles cannot enter"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilets in the park (prefectural public toilet list)",
+    "parking": "84 spaces, paid (city park data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Takatsuki City park rules and manners, checked 2026-11-26). Dogs must be leashed in the park; please take droppings home",
+    "barrier_free": "Wheelchair-accessible toilet (prefectural public toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公園（高槻市）",
+      "url": "https://data.bodik.jp/dataset/272078_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "hagitani-sogo",
+   "name": "Hagitani Sogo Park",
+   "name_ja": "萩谷総合公園",
+   "kana": "はぎたにそうごうこうえん",
+   "city": "Takatsuki City",
+   "city_slug": "takatsuki",
+   "ward": null,
+   "address": "高槻市大字萩谷",
+   "lat": 34.88484,
+   "lng": 135.575387,
+   "park_type": null,
+   "area_m2": 339800,
+   "area_note": null,
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5514.html",
+   "parking": {
+    "total_spaces": 350,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5514.html",
+      "title": "高槻市 萩谷総合公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Park Parking",
+      "spaces": 350
+     }
+    ],
+    "fee": "Regular cars ¥100 per hour (capped at ¥400 for over 3 hours)",
+    "hours": "7:30–18:00 (until 19:00 in April, May and September; until 20:00 in June–August)",
+    "discount": "Disability exemption available (see the city's information page)",
+    "notes": "Car navigation may guide you onto roads that cannot be entered"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "There is a \"Wanpaku Hiroba\" (children's play area), but the play equipment is not confirmed",
+    "toilet": "4 outdoor toilets (prefectural public toilet list)",
+    "parking": "350 spaces, paid (city park data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Takatsuki City park rules and manners, checked 2026-11-26). Dogs must be leashed in the park; please take droppings home",
+    "barrier_free": "All 4 outdoor toilets are wheelchair accessible (prefectural public toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公園（高槻市）",
+      "url": "https://data.bodik.jp/dataset/272078_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "settsukyo",
+   "name": "Settsukyo Park",
+   "name_ja": "摂津峡公園",
+   "kana": "せっつきょうこうえん",
+   "city": "Takatsuki City",
+   "city_slug": "takatsuki",
+   "ward": null,
+   "address": "高槻市大字原",
+   "lat": 34.88055,
+   "lng": 135.584848,
+   "park_type": null,
+   "area_m2": 426500,
+   "area_note": null,
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5519.html",
+   "parking": {
+    "total_spaces": 153,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5519.html",
+      "title": "高槻市 摂津峡公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lower Entrance (Shimo-no-kuchi)",
+      "spaces": 123
+     },
+     {
+      "name": "Upper Entrance (Kami-no-kuchi)",
+      "spaces": 30
+     }
+    ],
+    "fee": "¥1,000 per visit",
+    "notes": "Inquiries: Takatsuki City Tourism Association"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilets near Sakura Hiroba and Shirataki Chaya (prefectural public toilet list)",
+    "parking": "123 spaces, fee per visit (city park data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Takatsuki City park rules and manners, checked 2026-11-26). Dogs must be leashed in the park; please take droppings home",
+    "barrier_free": "The toilet at Sakura Hiroba is wheelchair accessible (the one near Shirataki Chaya is not)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公園（高槻市）",
+      "url": "https://data.bodik.jp/dataset/272078_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "akutagawa-ryokuchi",
+   "name": "Akutagawa Ryokuchi Park",
+   "name_ja": "芥川緑地",
+   "kana": "あくたがわりょくち",
+   "city": "Takatsuki City",
+   "city_slug": "takatsuki",
+   "ward": null,
+   "address": "高槻市南平台五丁目",
+   "lat": 34.863658,
+   "lng": 135.591969,
+   "park_type": null,
+   "area_m2": 83000,
+   "area_note": null,
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5513.html",
+   "parking": {
+    "total_spaces": 119,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5513.html",
+      "title": "高槻市 芥川緑地"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Park Parking",
+      "spaces": 119
+     }
+    ],
+    "fee": "Regular cars ¥100 per hour (capped at ¥400 for over 3 hours)",
+    "hours": "8:00–18:30 (until 19:30 in June–September)",
+    "discount": "Disability exemption available (see the city's information page)",
+    "notes": "Closed 12/28–1/4. Large, medium and semi-medium vehicles cannot park"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Only fitness equipment is listed in city data (children's play equipment not confirmed)",
+    "toilet": "3 toilets (prefectural public toilet list)",
+    "parking": "119 spaces, paid (city park data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Takatsuki City park rules and manners, checked 2026-11-26). Dogs must be leashed in the park; please take droppings home",
+    "barrier_free": "All 3 are wheelchair accessible; the Health Promotion Square toilet also has ostomate facilities and diaper changing"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公園（高槻市）",
+      "url": "https://data.bodik.jp/dataset/272078_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "takatsuki-jo",
+   "name": "Takatsukijo Park",
+   "name_ja": "高槻城公園",
+   "kana": "たかつきじょうこうえん",
+   "city": "Takatsuki City",
+   "city_slug": "takatsuki",
+   "ward": null,
+   "address": "高槻市城内町、高槻市野見町",
+   "lat": 34.842428,
+   "lng": 135.623077,
+   "park_type": null,
+   "area_m2": 44700,
+   "area_note": null,
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5521.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": null,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Play zone and traffic park (city park data)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Takatsuki City park rules and manners, checked 2026-11-26). Dogs must be leashed in the park; please take droppings home"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公園（高槻市）",
+      "url": "https://data.bodik.jp/dataset/272078_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "shimizuike",
+   "name": "Shimizuike Park",
+   "name_ja": "清水池公園",
+   "kana": "しみずいけこうえん",
+   "city": "Takatsuki City",
+   "city_slug": "takatsuki",
+   "ward": null,
+   "address": "高槻市川西町三丁目、高槻市津之江北町",
+   "lat": 34.844964,
+   "lng": 135.6091,
+   "park_type": null,
+   "area_m2": 21900,
+   "area_note": null,
+   "official_url": "https://www.city.takatsuki.osaka.jp/soshiki/54/5520.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Playground area (city park data)",
+    "toilet": "Public toilet (prefectural public toilet list)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Takatsuki City park rules and manners, checked 2026-11-26). Dogs must be leashed in the park; please take droppings home",
+    "barrier_free": "Wheelchair-accessible toilet (prefectural public toilet list)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公園（高槻市）",
+      "url": "https://data.bodik.jp/dataset/272078_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "ama-iseki",
+   "name": "Ama Site Park",
+   "name_ja": "安満遺跡公園",
+   "kana": "あまいせきこうえん",
+   "city": "Takatsuki City",
+   "city_slug": "takatsuki",
+   "ward": null,
+   "address": "高槻市八丁畷町",
+   "lat": 34.857054,
+   "lng": 135.633327,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.seibu-la.co.jp/park/ama-sitepark/",
+   "parking": {
+    "total_spaces": 416,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.seibu-la.co.jp/park/ama-sitepark/access/",
+      "title": "安満遺跡公園 アクセス"
+     }
+    ],
+    "lots": [
+     {
+      "name": "West Lot",
+      "spaces": 152
+     },
+     {
+      "name": "East Lot",
+      "spaces": 264
+     }
+    ],
+    "fee": "¥100/30 min, daily max ¥800",
+    "discount": "Half price with a disability certificate etc. (go to the park office)",
+    "notes": "On weekends & holidays expanded to 164 spaces (West) and 336 spaces (East). The maximum charge is added again after 24:00; may change in busy periods"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "playground": "Children's play areas inside the Park Center etc.",
+    "toilet": "Toilets at the History Center etc. (prefectural public toilet list)",
+    "parking": "Two lots, West and East. Check spaces and fees on the official website",
+    "pet": "No statement prohibiting dogs in the park on the official websites etc. Dogs are not allowed on the lawn areas (including artificial turf), including at night",
+    "dog_run": "Paid dog run at the pet shop \"GRASS DOG&CAT\" in the East Area (1 hour: weekdays ¥880, weekends & holidays ¥1,100). 10:00–19:00 (last entry 18:00)",
+    "barrier_free": "Toilets with wheelchair access, ostomate facilities and diaper changing (prefectural public toilet list)"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_barrier_free_toilet",
+      "license": "CC BY 4.0"
+     },
+     {
+      "name": "OpenStreetMap（© OpenStreetMap contributors）",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "senri-chuo",
+   "name": "Senri Chuo Park",
+   "name_ja": "千里中央公園",
+   "kana": "せんりちゅうおうこうえん",
+   "city": "Toyonaka City",
+   "city_slug": "toyonaka",
+   "ward": null,
+   "address": "豊中市新千里東町3-9",
+   "lat": 34.810909,
+   "lng": 135.506059,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/hokubu/senrityuo.html",
+   "parking": {
+    "total_spaces": 144,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.toyonaka.osaka.jp/machi/kouen_midori/kouen_joho/kouentyusyajyo.html",
+      "title": "豊中市 公園駐車場"
+     },
+     {
+      "url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/hokubu/senrityuo.html",
+      "title": "豊中市 千里中央公園"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1 (north side of the gymnasium)",
+      "spaces": 100
+     },
+     {
+      "name": "Lot 2 (south side of the gymnasium)",
+      "spaces": 44
+     }
+    ],
+    "fee": "Free for the first 30 minutes, then ¥100/30 min. 20:00–8:00 max ¥500",
+    "hours": "24 hours",
+    "discount": "Free with a disability certificate etc. or a recipient certificate for designated intractable diseases etc.",
+    "notes": "For users of Senri Chuo Park and Senri Higashimachi Park"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilets in the central area, North Square and Observatory parking (Toyonaka City public toilet list)",
+    "parking": "Observatory parking exists (from the location name in the toilet list). Spaces and fees not confirmed",
+    "pet": "No statement prohibiting dogs on the Toyonaka City website (checked 2026-11-26). Walking dogs off-leash is prohibited by prefectural ordinance; please take droppings home",
+    "dog_run": "The city's redevelopment master plan includes a plan for a dog run. Whether it has been built could not be confirmed officially",
+    "barrier_free": "Wheelchair-accessible toilets (central area and North Square also have ostomate facilities). Central area and North Square have baby facilities"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（豊中市）",
+      "url": "https://data.bodik.jp/dataset/272035_public_toilet",
+      "license": "CC BY 4.0"
+     },
+     {
+      "name": "OpenStreetMap（© OpenStreetMap contributors）",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "teshima",
+   "name": "Teshima Park",
+   "name_ja": "豊島公園",
+   "kana": "てしまこうえん",
+   "city": "Toyonaka City",
+   "city_slug": "toyonaka",
+   "ward": null,
+   "address": "豊中市曽根南町1-70",
+   "lat": 34.767139,
+   "lng": 135.469269,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koen/seibu/teshima.html",
+   "parking": {
+    "total_spaces": 105,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.toyonaka.osaka.jp/machi/kouen_midori/kouen_joho/kouentyusyajyo.html",
+      "title": "豊中市 公園駐車場"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Teshima Park Car Parking",
+      "spaces": 105
+     }
+    ],
+    "fee": "Free for the first 30 minutes, then ¥100/30 min",
+    "hours": "5:00–22:00",
+    "discount": "Free with a disability certificate etc. (Mirairo ID accepted) or a recipient certificate for designated intractable diseases etc.",
+    "notes": "When crowded, visitors are asked not to stop and wait to enter"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilets on the west side and at the baseball field (Toyonaka City public toilet list)",
+    "parking": "Teshima Park Car Parking (approx. 105 spaces, for park users). Check fees on site or on the official website",
+    "pet": "No statement prohibiting dogs on the Toyonaka City website (checked 2026-11-26). Walking dogs off-leash is prohibited by prefectural ordinance; please take droppings home",
+    "barrier_free": "Wheelchair-accessible toilets (the west side also has baby facilities)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（豊中市）",
+      "url": "https://data.bodik.jp/dataset/272035_public_toilet",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "hanazono-chuo",
+   "name": "Hanazono Central Park",
+   "name_ja": "花園中央公園",
+   "kana": "はなぞのちゅうおうこうえん",
+   "city": "Higashiosaka City",
+   "city_slug": "higashiosaka",
+   "ward": null,
+   "address": "東大阪市松原南1-1",
+   "lat": 34.668728,
+   "lng": 135.626572,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://hanazono-centralparks-hos.com/",
+   "parking": {
+    "total_spaces": 405,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://hanazono-centralparks-hos.com/hanazono-parking/",
+      "title": "花園中央公園駐車場"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": 141
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 61
+     },
+     {
+      "name": "Lot 3",
+      "spaces": 81
+     },
+     {
+      "name": "Lot 4",
+      "spaces": 100
+     },
+     {
+      "name": "Lot 5",
+      "spaces": 22
+     }
+    ],
+    "fee": "Free within 30 minutes. 7:00–22:00: weekdays ¥200/60 min, max ¥1,000; weekends & holidays ¥300/60 min, max ¥1,500. Different fees on specific days",
+    "hours": "Entry: Lot 1 8:00–21:00, Lots 2 and 5 8:00–20:00, Lot 4 6:00–22:00, Lot 3 24 hours (exit possible 24 hours)",
+    "discount": "Free with a disability certificate etc. (Mirairo ID accepted)",
+    "notes": "Crowded on event days; public transport is recommended. Parking at nearby commercial facilities is prohibited"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": false,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "7 locations in the park (Higashiosaka City public toilet list)",
+    "parking": "Lots 1–5 (paid). Lots 1 and 2 tend to fill up on weekends & holidays",
+    "pet": "No statement prohibiting dogs on the Higashiosaka City website (checked 2026-11-26). Letting dogs off the leash in city parks is prohibited; please take droppings home",
+    "dog_run": "No dog run in the park map or facility list on the designated manager's official website",
+    "barrier_free": "All 7 are wheelchair accessible. Those in front of the art museum, the iris pond, etc. also have baby facilities"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（東大阪市）",
+      "url": "https://data.bodik.jp/dataset/272272_13",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "nishigawara",
+   "name": "Nishigawara Park",
+   "name_ja": "西河原公園",
+   "kana": "にしがわらこうえん",
+   "city": "Ibaraki City",
+   "city_slug": "ibaraki",
+   "ward": null,
+   "address": "茨木市西河原一丁目・二丁目",
+   "lat": 34.835781,
+   "lng": 135.574838,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.city.ibaraki.osaka.jp/kikou/kensetsu/koen/menu/koen_yugu/koen_yugu_syokai/nisigawara.html",
+   "parking": {
+    "total_spaces": 108,
+    "free": false,
+    "checked_at": "2026-12-11",
+    "sources": [
+     {
+      "url": "https://www.city.ibaraki.osaka.jp/kikou/shimin/sports_suishin/osirase/shisetsuosirase/1407305748272.html",
+      "title": "茨木市 スポーツ施設駐車場について（2023-06-12更新）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Nishigawara Park North Lot",
+      "spaces": 66
+     },
+     {
+      "name": "Nishigawara Park South Lot",
+      "spaces": 42
+     }
+    ],
+    "fee": "Free for the first 30 minutes. 8:00–20:00: ¥100/30 min (max ¥600); 20:00–8:00: ¥100/60 min. Daily max ¥1,200",
+    "hours": "24 hours",
+    "notes": "Listed as parking for Ibaraki City sports facilities (page updated June 2023). Exemptions for people with disabilities etc. are explained on a separate city page"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "South and North toilet buildings (prefectural public toilet list)",
+    "parking": "North and South lots (108 spaces in total, first 30 minutes free). Accessible spaces available. See the parking table for details (checked 2026-12-11)",
+    "pet": "No statement prohibiting dogs in the Ibaraki City urban park ordinance etc. (checked 2026-11-26). Under prefectural ordinance, dogs must be leashed; please take droppings home",
+    "barrier_free": "Both buildings have wheelchair access, ostomate facilities and diaper changing"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_barrier_free_toilet",
+      "license": "CC BY 4.0"
+     },
+     {
+      "name": "OpenStreetMap（© OpenStreetMap contributors）",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "iwakura",
+   "name": "Iwakura Park",
+   "name_ja": "岩倉公園",
+   "kana": "いわくらこうえん",
+   "city": "Ibaraki City",
+   "city_slug": "ibaraki",
+   "ward": null,
+   "address": "茨木市岩倉町",
+   "lat": 34.810659,
+   "lng": 135.562565,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": null,
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": false,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilet available (prefectural public toilet list)",
+    "parking": "The park has no parking (prefectural barrier-free information, updated 2015)",
+    "pet": "No statement prohibiting dogs in the Ibaraki City urban park ordinance etc. (checked 2026-11-26). Under prefectural ordinance, dogs must be leashed; please take droppings home",
+    "barrier_free": "Wheelchair access, ostomate facilities and diaper changing"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_barrier_free_toilet",
+      "license": "CC BY 4.0"
+     },
+     {
+      "name": "OpenStreetMap（© OpenStreetMap contributors）",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "teragaike",
+   "name": "Teragaike Park",
+   "name_ja": "寺ケ池公園",
+   "kana": "てらがいけこうえん",
+   "city": "Kawachinagano City",
+   "city_slug": "kawachinagano",
+   "ward": null,
+   "address": "河内長野市小山田町674-5",
+   "lat": 34.457809,
+   "lng": 135.556747,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.city.kawachinagano.lg.jp/soshiki/23/4034.html",
+   "parking": {
+    "total_spaces": 71,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.teragaike-park.com/",
+      "title": "寺ケ池公園 公式サイト"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Shiki no Hiroba Parking",
+      "spaces": 41
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 30
+     }
+    ],
+    "notes": "Shiki no Hiroba has 38 regular spaces plus 3 accessible spaces. For the tennis courts, baseball field and pool, use Lot 2"
+   },
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilet at the management office (prefectural public toilet list)",
+    "parking": "Free parking (approx. 84 spaces, excluding temporary parking; city documents, May 2026)",
+    "pet": "No statement prohibiting dogs in the Kawachinagano City park ordinance etc. (checked 2026-11-26). Dogs must be leashed under prefectural ordinance; leaving droppings is prohibited by city ordinance",
+    "barrier_free": "Wheelchair-accessible toilet"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公衆トイレ一覧（大阪府）",
+      "url": "https://data.bodik.jp/dataset/270008_barrier_free_toilet",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "wani",
+   "name": "Wani Park",
+   "name_ja": "王仁公園",
+   "kana": "わにこうえん",
+   "city": "Hirakata City",
+   "city_slug": "hirakata",
+   "ward": null,
+   "address": "枚方市王仁公園町1-1",
+   "lat": 34.817968,
+   "lng": 135.706976,
+   "park_type": null,
+   "area_m2": 92940,
+   "area_note": null,
+   "official_url": "https://www.city.hirakata.osaka.jp/0000004640.html",
+   "parking": {
+    "total_spaces": 203,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.hirakata.osaka.jp/0000004640.html",
+      "title": "枚方市 王仁公園について"
+     },
+     {
+      "url": "https://gomypark.com/news/post-3961",
+      "title": "王仁公園駐車場 利用料金（指定管理者）"
+     }
+    ],
+    "lots": [
+     {
+      "name": "Lot 1",
+      "spaces": 57
+     },
+     {
+      "name": "Lot 2",
+      "spaces": 112
+     },
+     {
+      "name": "Sports Field Lot",
+      "spaces": 34
+     }
+    ],
+    "fee": "First 30 minutes free. 24-hour max ¥600 (¥800 during the pool season)",
+    "notes": "Large vehicles cannot park. Maximum charge revised in April 2025"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Swings, slide, sandbox, etc. (city data, 2021)",
+    "toilet": "2 locations (city data, 2021)",
+    "parking": "Paid parking (3 lots, approx. 200 spaces; first 30 minutes free) (city and designated manager information, checked 2026-12-07)",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Hirakata City park usage guide, checked 2026-11-26). Dogs must always be leashed; please take droppings home"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "都市公園情報（枚方市）",
+      "url": "https://www.city.hirakata.osaka.jp/0000004691.html",
+      "license": "CC BY 2.1 JP"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "kurumazuka",
+   "name": "Kurumazuka Park",
+   "name_ja": "車塚公園",
+   "kana": "くるまづかこうえん",
+   "city": "Hirakata City",
+   "city_slug": "hirakata",
+   "ward": null,
+   "address": "枚方市車塚1丁目・2丁目",
+   "lat": 34.833546,
+   "lng": 135.669031,
+   "park_type": null,
+   "area_m2": 50165,
+   "area_note": null,
+   "official_url": "https://www.city.hirakata.osaka.jp/0000004707.html",
+   "parking": null,
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Slide, sandbox and fitness equipment (city data, 2021)",
+    "toilet": "1 location (city data, 2021)",
+    "parking": "Parking available (city data, 2021). Spaces and fees not confirmed",
+    "pet": "No statement prohibiting dogs on the official websites etc. (Hirakata City park usage guide, checked 2026-11-26). Dogs must always be leashed; please take droppings home"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "都市公園情報（枚方市）",
+      "url": "https://www.city.hirakata.osaka.jp/0000004691.html",
+      "license": "CC BY 2.1 JP"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "tobu",
+   "name": "Tobu Park",
+   "name_ja": "東部公園",
+   "kana": "とうぶこうえん",
+   "city": "Hirakata City",
+   "city_slug": "hirakata",
+   "ward": null,
+   "address": "枚方市大字尊延寺2987-1",
+   "lat": 34.80133,
+   "lng": 135.745787,
+   "park_type": null,
+   "area_m2": 65175,
+   "area_note": null,
+   "official_url": "https://www.city.hirakata.osaka.jp/0000049238.html",
+   "parking": {
+    "total_spaces": 90,
+    "free": false,
+    "checked_at": "2026-12-07",
+    "sources": [
+     {
+      "url": "https://www.city.hirakata.osaka.jp/0000049238.html",
+      "title": "枚方市 東部公園について"
+     },
+     {
+      "url": "https://www.city.hirakata.osaka.jp/0000053561.html",
+      "title": "枚方市 東部公園駐車場の有料化"
+     }
+    ],
+    "lots": [
+     {
+      "name": "General Lot",
+      "spaces": 88
+     },
+     {
+      "name": "Small buses only",
+      "spaces": 2
+     }
+    ],
+    "fee": "First 30 minutes free, then ¥300/60 min. 24-hour max ¥800 (not repeated)",
+    "discount": "Fully exempt for cars driven by or carrying a person holding a disability certificate etc.",
+    "notes": "Paid since October 1, 2026. Large vehicles cannot park. The park is open 9:00–18:00"
+   },
+   "facilities": {
+    "playground": true,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": true,
+    "nursing_room": null,
+    "barrier_free": null
+   },
+   "facility_notes": {
+    "playground": "Combination play structure and fitness equipment (city data, 2021)",
+    "toilet": "2 locations (city data, 2021)",
+    "parking": "Paid parking (approx. 90 spaces). Paid since October 1, 2026 (city information, checked 2026-12-07)",
+    "pet": "No statement prohibiting dogs on the official websites etc. Free dog run (small-dog area and medium/large-dog area). Dogs must always be leashed outside the dog run",
+    "dog_run": "Small-dog area (approx. 500 m²) and medium/large-dog area (approx. 800 m²). Free, no reservation needed (vaccination within the past year required). Available during park hours (9:00–18:00). Trial operation by the city"
+   },
+   "checked_at": "2026-11-28",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "都市公園情報（枚方市）",
+      "url": "https://www.city.hirakata.osaka.jp/0000004691.html",
+      "license": "CC BY 2.1 JP"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "uchiagegawa-chisui-ryokuchi",
+   "name": "Uchiagegawachisui-ryokuchi Green Space",
+   "name_ja": "打上川治水緑地",
+   "kana": "うちあげがわちすいりょくち",
+   "city": "Neyagawa City",
+   "city_slug": "neyagawa",
+   "ward": null,
+   "address": "寝屋川市太秦桜が丘",
+   "lat": 34.766992,
+   "lng": 135.639699,
+   "park_type": null,
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.city.neyagawa.osaka.jp/organization_list/toshidesign/toshiyonka/sinai_no_kouenn_ni_tuite/tosikouenn_no_syoukai/1378271780241.html",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": null,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Public toilet (Neyagawa City public toilet list)",
+    "pet": "No statement prohibiting dogs on the Neyagawa City or Osaka Prefecture websites (checked 2026-11-26). Dogs must be leashed under prefectural ordinance; leaving droppings is prohibited by city ordinance",
+    "barrier_free": "Wheelchair-accessible toilet"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "都市公園一覧（寝屋川市）",
+      "url": "https://data.bodik.jp/dataset/272159_city_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  },
+  {
+   "id": "mizuma",
+   "name": "Mizuma Park",
+   "name_ja": "水間公園",
+   "kana": "みずまこうえん",
+   "city": "Kaizuka City",
+   "city_slug": "kaizuka",
+   "ward": null,
+   "address": "貝塚市水間",
+   "lat": 34.397789,
+   "lng": 135.383694,
+   "park_type": "District park",
+   "area_m2": null,
+   "area_note": null,
+   "official_url": "https://www.city.kaizuka.lg.jp/kakuka/toshiseibi/koen/menu/kouennituite/kouen_ryokuti_itiran/mizumakouen.html",
+   "parking": null,
+   "facilities": {
+    "playground": null,
+    "toilet": true,
+    "parking": true,
+    "pet": true,
+    "dog_run": null,
+    "nursing_room": null,
+    "barrier_free": true
+   },
+   "facility_notes": {
+    "toilet": "Toilet next to the management building (Kaizuka City park list and public toilet list)",
+    "parking": "Parking available (Kaizuka City park list). Spaces and fees not confirmed",
+    "pet": "No statement prohibiting dogs on the Kaizuka City website (checked 2026-11-26). Dogs must be leashed; take droppings home; do not let dogs play on the play equipment",
+    "barrier_free": "Accessible toilet (also ostomate facilities and baby facilities)"
+   },
+   "checked_at": "2026-11-26",
+   "check_method": "official websites, open data and other public information",
+   "source": {
+    "datasets": [
+     {
+      "name": "公園・緑地一覧（貝塚市）",
+      "url": "https://data.bodik.jp/dataset/272086_park",
+      "license": "CC BY 4.0"
+     }
+    ],
+    "retrieved_at": "2026-11-23"
+   }
+  }
+ ]
+}

@@ -2,6 +2,10 @@
 (function () {
   'use strict';
 
+  // 英語版（/en/。<html lang="en">）では英語の文言と en/data/parks.json を使う。日本語版の動きは変えない（2026-12-16 追加）
+  var EN = document.documentElement.lang === 'en';
+  function t(ja, en) { return EN ? en : ja; }
+
   // 区の並び（政令市のみ）。tools/build_pages.py の WARD_SLUGS と同じ順
   var WARD_ORDER = {
     osaka: ['北区', '都島区', '福島区', '此花区', '中央区', '西区', '港区', '大正区', '天王寺区', '浪速区',
@@ -16,9 +20,9 @@
     'higashiosaka', 'sennan', 'shijonawate', 'katano', 'osakasayama', 'hannan', 'shimamoto', 'toyono', 'nose',
     'tadaoka', 'kumatori', 'tajiri', 'misaki', 'taishi', 'kanan', 'chihayaakasaka'];
   var FACILITY_ORDER = ['playground', 'toilet', 'parking', 'pet', 'dog_run', 'nursing_room', 'barrier_free'];
-  var CHIP_LABELS = { dog_run: 'ドッグラン有' }; // 絞り込みボタンだけの表記（オーナー指定）
+  var CHIP_LABELS = EN ? {} : { dog_run: 'ドッグラン有' }; // 絞り込みボタンだけの表記（オーナー指定）
   var AD_AFTER = 6; // 一覧のこの件数の後に広告枠を入れる
-  var SHOW_ADS = true; // false にすると広告をすべて隠す
+  var SHOW_ADS = !EN; // false にすると広告をすべて隠す（英語版では出さない）
 
   /* ---------- 広告（もしもアフィリエイト経由の楽天市場） ---------- */
   var MOSHIMO = 'a_id=5916582&p_id=54&pc_id=54&pl_id=616';
@@ -74,20 +78,24 @@
   }
 
   function fmtArea(m2) {
-    if (!m2) return '未確認';
+    if (!m2) return t('未確認', 'Unknown');
+    if (EN) {
+      var e = m2.toLocaleString('en-US');
+      return m2 >= 10000 ? 'approx. ' + (m2 / 10000).toFixed(1) + ' ha (' + e + ' m²)' : e + ' m²';
+    }
     var n = m2.toLocaleString('ja-JP');
     return m2 >= 10000 ? '約' + (m2 / 10000).toFixed(1) + 'ha（' + n + '㎡）' : n + '㎡';
   }
 
   function status(v, key) {
-    if (v === true) return { cls: 'yes', text: key === 'pet' ? '可' : 'あり', icon: '○' };
-    if (v === false) return { cls: 'no', text: key === 'pet' ? '不可' : 'なし', icon: '×' };
-    return { cls: 'unknown', text: '未確認', icon: '？' };
+    if (v === true) return { cls: 'yes', text: key === 'pet' ? t('可', 'Allowed') : t('あり', 'Yes'), icon: '○' };
+    if (v === false) return { cls: 'no', text: key === 'pet' ? t('不可', 'Not allowed') : t('なし', 'No'), icon: '×' };
+    return { cls: 'unknown', text: t('未確認', 'Unknown'), icon: '？' };
   }
 
   function badge(label, v, key) {
     var s = status(v, key);
-    return '<span class="badge badge-' + s.cls + '" title="' + esc(label + '：' + s.text) + '">' +
+    return '<span class="badge badge-' + s.cls + '" title="' + esc(label + t('：', ': ') + s.text) + '">' +
       s.icon + ' ' + esc(label) + '</span>';
   }
 
@@ -104,11 +112,12 @@
       else known.push('<li>' + badge(label, p.facilities[k], k) + '</li>');
     });
     if (!known.length) {
-      return '<li><span class="badge badge-unknown" title="設備：すべて未確認">？ 設備は未確認</span></li>';
+      return t('<li><span class="badge badge-unknown" title="設備：すべて未確認">？ 設備は未確認</span></li>',
+        '<li><span class="badge badge-unknown" title="Facilities: all unknown">？ Facilities not yet checked</span></li>');
     }
     if (unknown.length) {
-      known.push('<li><span class="badge badge-unknown" title="' + esc('未確認：' + unknown.join('・')) + '">？ 未確認：' +
-        esc(unknown.join('・')) + '</span></li>');
+      var u = unknown.join(t('・', ', ')), uh = t('未確認：', 'Unknown: ');
+      known.push('<li><span class="badge badge-unknown" title="' + esc(uh + u) + '">？ ' + esc(uh + u) + '</span></li>');
     }
     return known.join('');
   }
@@ -119,7 +128,10 @@
 
   // 公園ページへの相対パス（トップから）
   function parkUrl(p) { return 'parks/' + p.city_slug + '/' + p.id + '/'; }
-  function placeLabel(p) { return (p.city || '') + (p.ward || ''); }
+  function placeLabel(p) {
+    if (EN) return p.ward ? p.ward + ', ' + (p.city || '') : (p.city || '');
+    return (p.city || '') + (p.ward || '');
+  }
 
   /* ---------- 検索用の正規化 ---------- */
   // 全角半角をそろえ（NFKC：半角カナ→全角、全角英数→半角）、カタカナ→ひらがな、小文字化、空白除去
@@ -132,7 +144,10 @@
   }
 
   function searchText(p) {
-    if (p._search == null) p._search = norm(p.name) + '\n' + norm(p.kana) + '\n' + norm(p.address);
+    if (p._search == null) {
+      p._search = norm(p.name) + '\n' + norm(p.kana) + '\n' + norm(p.address);
+      if (p.name_ja) p._search += '\n' + norm(p.name_ja); // 英語版：日本語名でも探せるように
+    }
     return p._search;
   }
 
@@ -170,8 +185,9 @@
 
   function fmtDist(m) {
     if (!isFinite(m)) return '';
-    if (m < 1000) return '約' + Math.max(100, Math.round(m / 100) * 100) + 'm';
-    return '約' + (m < 10000 ? (Math.round(m / 100) / 10).toFixed(1) : Math.round(m / 1000)) + 'km';
+    var pre = t('約', '~'), sp = t('', ' ');
+    if (m < 1000) return pre + Math.max(100, Math.round(m / 100) * 100) + sp + 'm';
+    return pre + (m < 10000 ? (Math.round(m / 100) / 10).toFixed(1) : Math.round(m / 1000)) + sp + 'km';
   }
 
   function nearStatus(msg) { $('near-status').textContent = msg; }
@@ -190,14 +206,15 @@
     var list = filtered();
     var nearest = list.length ? distM(list[0]) : Infinity;
     nearStatus(nearest > 30000 ?
-      '現在地から近い順に並べました（いちばん近い公園まで' + fmtDist(nearest) + '。大阪府の外にいるようです）' :
-      '現在地から近い順に並べました。');
+      t('現在地から近い順に並べました（いちばん近い公園まで' + fmtDist(nearest) + '。大阪府の外にいるようです）',
+        'Sorted by distance from your location (the nearest park is ' + fmtDist(nearest) + ' away; you seem to be outside Osaka Prefecture).') :
+      t('現在地から近い順に並べました。', 'Sorted by distance from your location.'));
 
     if (map && window.L) {
       if (hereMarker) map.removeLayer(hereMarker);
       hereMarker = L.circleMarker([here.lat, here.lng], {
         radius: 8, color: '#ffffff', weight: 3, fillColor: '#2b6cd4', fillOpacity: 1
-      }).addTo(map).bindTooltip('現在地');
+      }).addTo(map).bindTooltip(t('現在地', 'You are here'));
       var pts = [[here.lat, here.lng]];
       list.slice(0, 5).forEach(function (p) { if (isFinite(distM(p))) pts.push([p.lat, p.lng]); });
       if (nearest <= 30000) map.fitBounds(pts, { padding: [30, 30], maxZoom: 15 });
@@ -209,15 +226,17 @@
   function onHereError(err) {
     $('near-btn').removeAttribute('aria-busy');
     nearStatus(err && err.code === 1 ?
-      '位置情報の利用が許可されていません。ブラウザの設定でこのサイトの位置情報を「許可」にしてください。' :
-      '現在地を取得できませんでした。電波のよい場所でもう一度お試しください。');
+      t('位置情報の利用が許可されていません。ブラウザの設定でこのサイトの位置情報を「許可」にしてください。',
+        'Location access is not allowed. Please allow location for this site in your browser settings.') :
+      t('現在地を取得できませんでした。電波のよい場所でもう一度お試しください。',
+        'Could not get your location. Please try again somewhere with a better signal.'));
   }
 
   function findHere() {
     var btn = $('near-btn');
     if (btn.getAttribute('aria-busy') === 'true') return;
     btn.setAttribute('aria-busy', 'true');
-    nearStatus('現在地を確認しています…');
+    nearStatus(t('現在地を確認しています…', 'Finding your location…'));
     navigator.geolocation.getCurrentPosition(onHere, onHereError,
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
   }
@@ -263,24 +282,26 @@
 
   function officialBtnHtml(p) {
     return /^https?:\/\//.test(p.official_url || '') ?
-      '<a class="btn btn-ghost" href="' + esc(p.official_url) + '" target="_blank" rel="noopener">公式HPへ</a>' :
-      '<span class="btn btn-disabled" aria-disabled="true" title="公式HPが見つかっていません">公式HPなし</span>';
+      '<a class="btn btn-ghost" href="' + esc(p.official_url) + '" target="_blank" rel="noopener">' + t('公式HPへ', 'Official site') + '</a>' :
+      '<span class="btn btn-disabled" aria-disabled="true" title="' + t('公式HPが見つかっていません', 'No official website found') + '">' +
+        t('公式HPなし', 'No official site') + '</span>';
   }
 
   function cardHtml(p) {
     var checked = hasKnown(p) && p.checked_at ?
-      '<span class="checked-mini">設備確認 ' + esc(p.checked_at) + '</span>' : '';
+      '<span class="checked-mini">' + t('設備確認 ', 'Checked ') + esc(p.checked_at) + '</span>' : '';
     return '<li class="park-card' + (p.id === activeId ? ' is-active' : '') + '" data-id="' + esc(p.id) + '">' +
-      '<h3><a href="' + esc(parkUrl(p)) + '" data-open="' + esc(p.id) + '">' + esc(p.name) + '</a></h3>' +
+      '<h3><a href="' + esc(parkUrl(p)) + '" data-open="' + esc(p.id) + '">' + esc(p.name) + '</a>' +
+      (p.name_ja ? ' <small lang="ja">' + esc(p.name_ja) + '</small>' : '') + '</h3>' +
       '<p class="meta">' + (here && isFinite(distM(p)) ? '<span class="dist">' + esc(fmtDist(distM(p))) + '</span>' : '') +
-      '<span class="tag">' + esc(placeLabel(p) || '所在地不明') + '</span>' +
-      esc(p.area_m2 ? fmtArea(p.area_m2) : '面積 未確認') + checked + '</p>' +
-      '<ul class="fac-mini" aria-label="設備">' + cardFacilitiesHtml(p) + '</ul>' +
+      '<span class="tag">' + esc(placeLabel(p) || t('所在地不明', 'Location unknown')) + '</span>' +
+      esc(p.area_m2 ? fmtArea(p.area_m2) : t('面積 未確認', 'Area unknown')) + checked + '</p>' +
+      '<ul class="fac-mini" aria-label="' + t('設備', 'Facilities') + '">' + cardFacilitiesHtml(p) + '</ul>' +
       '<div class="card-actions">' +
-      '<button type="button" class="btn" data-open="' + esc(p.id) + '">詳しく見る</button>' +
+      '<button type="button" class="btn" data-open="' + esc(p.id) + '">' + t('詳しく見る', 'Details') + '</button>' +
       officialBtnHtml(p) +
-      '<button type="button" class="btn btn-ghost" data-open="' + esc(p.id) + '" data-open-reviews>口コミ</button>' +
-      '<button type="button" class="btn btn-ghost" data-locate="' + esc(p.id) + '">地図で見る</button>' +
+      (EN ? '' : '<button type="button" class="btn btn-ghost" data-open="' + esc(p.id) + '" data-open-reviews>口コミ</button>') +
+      '<button type="button" class="btn btn-ghost" data-locate="' + esc(p.id) + '">' + t('地図で見る', 'Show on map') + '</button>' +
       '</div></li>';
   }
 
@@ -294,14 +315,18 @@
     if (list.length && list.length <= AD_AFTER) html += adSlotHtml();
     $('park-list').innerHTML = html;
     $('empty').hidden = list.length > 0;
-    $('result-count').textContent = list.length + '件の公園（全' + state.parks.length + '件中）';
+    $('result-count').textContent = t(list.length + '件の公園（全' + state.parks.length + '件中）',
+      list.length + ' park' + (list.length === 1 ? '' : 's') + ' (of ' + state.parks.length + ')');
 
     var knownCount = state.parks.filter(hasKnown).length;
     var noticeText = $('unknown-notice-text');
     if (noticeText) noticeText.textContent = knownCount ?
-      '設備情報は、確認できた公園から順に載せています（' + knownCount + '／' + state.parks.length +
-      '件）。「未確認」は、設備が無いという意味ではありません。' :
-      '設備情報は現在確認中のため、すべて「未確認」と表示しています。';
+      t('設備情報は、確認できた公園から順に載せています（' + knownCount + '／' + state.parks.length +
+        '件）。「未確認」は、設備が無いという意味ではありません。',
+        'Facility information is added as parks are checked (' + knownCount + ' of ' + state.parks.length +
+        ' parks). "Unknown" does not mean the facility is absent.') :
+      t('設備情報は現在確認中のため、すべて「未確認」と表示しています。',
+        'Facility information is being checked, so everything is shown as "Unknown".');
 
     // 地図のマーカー
     var visible = {};
@@ -317,7 +342,7 @@
   function initMap() {
     map = L.map('map', { scrollWheelZoom: false, tap: true }).setView([34.67, 135.50], 11);
     L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
-      attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
+      attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">' + t('地理院タイル', 'GSI Tiles') + '</a>',
       minZoom: 5, maxZoom: 18
     }).addTo(map);
     map.on('focus', function () { map.scrollWheelZoom.enable(); });
@@ -333,7 +358,7 @@
       m.bindPopup(
         '<span class="popup-name">' + esc(p.name) + '</span>' +
         '<span class="popup-ward">' + esc(placeLabel(p)) + '</span>' +
-        '<button type="button" class="popup-btn" data-open="' + esc(p.id) + '">詳しく見る</button>'
+        '<button type="button" class="popup-btn" data-open="' + esc(p.id) + '">' + t('詳しく見る', 'Details') + '</button>'
       );
       m.baseRadius = m.getRadius();
       m.on('click', function () { setActive(p.id, false); });
@@ -380,30 +405,35 @@
     var d = p.parking;
     if (!d || p.facilities.parking === false) return '';
     var rows = [];
-    if (d.total_spaces) rows.push(['台数', '約' + Number(d.total_spaces).toLocaleString('ja-JP') + '台']);
-    var fee = d.fee || (d.free === true ? '無料' : d.free === false ? '有料（金額は公式情報をご確認ください）' : '');
-    if (fee) rows.push(['料金', fee]);
-    if (d.hours) rows.push(['営業時間', d.hours]);
-    if (d.notes) rows.push(['注意', d.notes]);
+    if (d.total_spaces) rows.push([t('台数', 'Spaces'), t('約' + Number(d.total_spaces).toLocaleString('ja-JP') + '台',
+      'approx. ' + Number(d.total_spaces).toLocaleString('en-US') + ' spaces')]);
+    var fee = d.fee || (d.free === true ? t('無料', 'Free') : d.free === false ?
+      t('有料（金額は公式情報をご確認ください）', 'Paid – see the official website (Japanese) for fees') : '');
+    if (fee) rows.push([t('料金', 'Fees'), fee]);
+    if (d.hours) rows.push([t('営業時間', 'Hours'), d.hours]);
+    if (d.notes) rows.push([t('注意', 'Notes'), d.notes]);
     if (!rows.length) return '';
-    return '<h3>駐車場</h3><table class="info-table parking-table"><tbody>' + rows.map(function (r) {
+    return '<h3>' + t('駐車場', 'Parking') + '</h3><table class="info-table parking-table"><tbody>' + rows.map(function (r) {
       return '<tr><th scope="row">' + r[0] + '</th><td>' + esc(r[1]) + '</td></tr>';
     }).join('') + '</tbody></table>' +
-      '<p class="checked"><small>' + esc(d.checked_at || '') + '時点。料金・時間は変わることがあります。</small></p>';
+      '<p class="checked"><small>' + t(esc(d.checked_at || '') + '時点。料金・時間は変わることがあります。',
+        'As of ' + esc(d.checked_at || 'the check date') + '. Fees and hours may change.') + '</small></p>';
   }
 
   function detailHtml(p) {
     var facRows = FACILITY_ORDER.map(function (k) {
       var v = p.facilities[k], s = status(v, k);
-      var note = (p.facility_notes && p.facility_notes[k]) || (v == null ? 'まだ確認できていません' : '');
+      var note = (p.facility_notes && p.facility_notes[k]) || (v == null ? t('まだ確認できていません', 'Not yet checked') : '');
       return '<tr><th scope="row">' + esc(state.labels[k] || k) + '</th>' +
         '<td><span class="badge badge-' + s.cls + '">' + s.icon + ' ' + s.text + '</span></td>' +
         '<td>' + esc(note) + '</td></tr>';
     }).join('');
     var src = (p.source && p.source.datasets || []).map(function (d) {
-      return '<li><a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.name) + '</a>（' + esc(d.license) + '）</li>';
+      return '<li><a href="' + esc(d.url) + '" target="_blank" rel="noopener"' + (EN ? ' lang="ja"' : '') + '>' + esc(d.name) +
+        '</a>' + t('（', ' (') + esc(d.license) + t('）', ')') + '</li>';
     }).join('');
     var gsi = 'https://maps.gsi.go.jp/#16/' + p.lat + '/' + p.lng + '/';
+    if (EN) return detailHtmlEn(p, facRows, src, gsi);
     return '<div class="detail">' +
       '<h2 id="modal-title">' + esc(p.name) + '</h2>' +
       (p.kana ? '<p class="kana">' + esc(p.kana) + '</p>' : '') +
@@ -438,6 +468,37 @@
       '</div></div>';
   }
 
+  // 英語版の詳細（口コミ・広告なし。住所は日本語のまま）
+  function detailHtmlEn(p, facRows, src, gsi) {
+    return '<div class="detail">' +
+      '<h2 id="modal-title">' + esc(p.name) + '</h2>' +
+      '<p class="kana">Japanese name: <span lang="ja">' + esc(p.name_ja || '') + (p.kana ? '（' + esc(p.kana) + '）' : '') + '</span></p>' +
+      '<h3>Basic information</h3>' +
+      '<table class="info-table"><tbody>' +
+      '<tr><th scope="row">Location</th><td>' + esc(placeLabel(p) || 'Unknown') + '</td></tr>' +
+      '<tr><th scope="row">Address (Japanese)</th><td lang="ja">' + esc(p.address || '未確認') + '</td></tr>' +
+      '<tr><th scope="row">Area</th><td>' + esc(fmtArea(p.area_m2)) +
+      (p.area_note ? '<br><small>' + esc(p.area_note) + '</small>' : '') + '</td></tr>' +
+      '<tr><th scope="row">Type</th><td>' + esc(p.park_type || 'Unknown') + '</td></tr>' +
+      '</tbody></table>' +
+      parkingHtml(p) +
+      '<h3>Facilities</h3>' +
+      '<table class="info-table fac-table"><tbody>' + facRows + '</tbody></table>' +
+      '<p class="checked">Facilities checked: <strong>' + esc(p.checked_at || 'not yet') + '</strong>' +
+      (p.check_method && p.checked_at ? ' (based on ' + esc(p.check_method) + ')' : '') +
+      '<br><small>"Unknown" does not mean the facility is absent. Please check the official information before you go.</small></p>' +
+      '<h3>Sources</h3>' +
+      '<div class="source-box">Basic information (name, address, location, area and type) is based on the following open data ' +
+      '(in Japanese), processed by the operator (retrieved ' + esc(p.source && p.source.retrieved_at) + ').<ul>' + src + '</ul>' +
+      'Facility information was checked independently by the operator (' +
+      (hasKnown(p) ? 'check date and method are shown above' : 'not yet checked for this park') + ').</div>' +
+      '<div class="detail-actions">' +
+      '<a class="btn" href="' + esc(parkUrl(p)) + '">Open the park page</a>' +
+      '<button type="button" class="btn btn-ghost" data-locate="' + esc(p.id) + '" data-close>Show on map</button>' +
+      '<a class="btn btn-ghost" href="' + esc(gsi) + '" target="_blank" rel="noopener">Open in GSI Maps</a>' +
+      '</div></div>';
+  }
+
   function openModal(id, push, toReviews) {
     var p = byId(id);
     if (!p) return;
@@ -446,7 +507,7 @@
     if (window.ParkReviews) window.ParkReviews.mountPark($('modal-reviews'));
     $('modal').hidden = false;
     document.body.style.overflow = 'hidden';
-    document.title = p.name + '｜おおさか公園さがし';
+    document.title = p.name + t('｜おおさか公園さがし', ' | Osaka Park Finder');
     setActive(id, false);
     $('modal').querySelector('.modal-panel').focus();
     if (toReviews && $('modal-reviews')) $('modal-reviews').scrollIntoView({ block: 'start' });
@@ -491,16 +552,16 @@
     });
     Object.keys(cities).sort(compareCity).forEach(function (slug) {
       var o = document.createElement('option');
-      o.value = slug; o.textContent = cities[slug].name + '（' + cities[slug].n + '）';
+      o.value = slug; o.textContent = cities[slug].name + t('（', ' (') + cities[slug].n + t('）', ')');
       $('city').appendChild(o);
     });
     function fillWards() {
       var sel = $('ward'), c = cities[state.city];
-      sel.innerHTML = '<option value="">すべての区</option>';
+      sel.innerHTML = '<option value="">' + t('すべての区', 'All wards') + '</option>';
       var names = c ? Object.keys(c.wards) : [];
       names.sort(function (a, b) { return wardIndex(state.city, a) - wardIndex(state.city, b); }).forEach(function (w) {
         var o = document.createElement('option');
-        o.value = w; o.textContent = w + '（' + c.wards[w] + '）';
+        o.value = w; o.textContent = w + t('（', ' (') + c.wards[w] + t('）', ')');
         sel.appendChild(o);
       });
       sel.disabled = names.length === 0;
@@ -562,15 +623,17 @@
       .then(function (data) {
         state.parks = data.parks || [];
         state.labels = data.facility_labels || {};
+        if (data.ward_order) WARD_ORDER = data.ward_order; // 英語版：区の英語名の並び
         bind();
-        if (window.L) initMap(); else $('map').textContent = '地図を読み込めませんでした。';
+        if (window.L) initMap(); else $('map').textContent = t('地図を読み込めませんでした。', 'Could not load the map.');
         render();
         fromHash();
         mountLatestReviews();
         document.documentElement.setAttribute('data-ready', 'true');
       })
       .catch(function (err) {
-        showError('公園データを読み込めませんでした（' + err.message + '）。ローカルで見る場合は README の手順でサーバーを起動してください。');
+        showError(t('公園データを読み込めませんでした（' + err.message + '）。ローカルで見る場合は README の手順でサーバーを起動してください。',
+          'Could not load the park data (' + err.message + ').'));
         document.documentElement.setAttribute('data-ready', 'error');
       });
   }

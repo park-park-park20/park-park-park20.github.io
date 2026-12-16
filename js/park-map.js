@@ -3,12 +3,13 @@
   'use strict';
   var el = document.getElementById('park-map');
   if (!el) return;
-  if (!window.L) { el.textContent = '地図を読み込めませんでした。'; return; }
+  var EN = document.documentElement.lang === 'en'; // 英語版（/en/）のページ（2026-12-16 追加）
+  if (!window.L) { el.textContent = EN ? 'Could not load the map.' : '地図を読み込めませんでした。'; return; }
   var lat = parseFloat(el.getAttribute('data-lat')), lng = parseFloat(el.getAttribute('data-lng'));
-  if (isNaN(lat) || isNaN(lng)) { el.textContent = '位置情報がありません。'; return; }
+  if (isNaN(lat) || isNaN(lng)) { el.textContent = EN ? 'No location data.' : '位置情報がありません。'; return; }
   var map = L.map(el, { scrollWheelZoom: false, tap: true }).setView([lat, lng], 15);
   L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
-    attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a>',
+    attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">' + (EN ? 'GSI Tiles' : '地理院タイル') + '</a>',
     minZoom: 5, maxZoom: 18
   }).addTo(map);
   map.on('focus', function () { map.scrollWheelZoom.enable(); });

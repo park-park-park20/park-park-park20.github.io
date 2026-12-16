@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- BUILD:head -->
+  <title>Parks in Osaka: Map of Playgrounds, Toilets &amp; Parking | Osaka Park Finder</title>
+  <meta name="description" content="Unofficial English guide to 99 parks in Osaka, Japan. Find parks near you on a map and filter by playground, toilets, parking, nursing room and more. Facilities are shown with the date they were checked.">
+  <link rel="canonical" href="https://park-park-park20.github.io/en/">
+  <link rel="alternate" hreflang="ja" href="https://park-park-park20.github.io/">
+  <link rel="alternate" hreflang="en" href="https://park-park-park20.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://park-park-park20.github.io/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Osaka Park Finder">
+  <meta property="og:title" content="Parks in Osaka: Map of Playgrounds, Toilets &amp; Parking | Osaka Park Finder">
+  <meta property="og:description" content="Unofficial English guide to 99 parks in Osaka, Japan. Find parks near you on a map and filter by playground, toilets, parking, nursing room and more. Facilities are shown with the date they were checked.">
+  <meta property="og:url" content="https://park-park-park20.github.io/en/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Osaka Park Finder","url":"https://park-park-park20.github.io/en/","inLanguage":"en","description":"Unofficial English guide to 99 parks in Osaka, Japan. Find parks near you on a map and filter by playground, toilets, parking, nursing room and more. Facilities are shown with the date they were checked."}</script>
+  <!-- /BUILD:head -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2713%27 r=%279%27 fill=%27%235fae6e%27/%3E%3Crect x=%2714.5%27 y=%2718%27 width=%273%27 height=%2710%27 rx=%271.5%27 fill=%27%237a5a3a%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <!-- 英語版トップ（Osaka Park Finder）。動きは日本語版と同じ js/app.js（<html lang="en"> を見て英語の文言と en/data/parks.json を使う）。
+       口コミ・広告・コラムのバナー・運営者カードは英語版には出さない -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="./">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="13" r="9" fill="#5fae6e"/><rect x="14.5" y="18" width="3" height="10" rx="1.5" fill="#7a5a3a"/></svg>
+        </span>
+        <span class="logo-text">Osaka Park Finder</span>
+      </a>
+      <nav class="header-nav">
+        <a class="nav-about" href="about.html">About</a>
+        <a class="lang-switch" href="../" hreflang="ja" lang="ja">日本語</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <!-- BUILD:intro -->
+      <h1>Find parks in Osaka with playgrounds, toilets and parking</h1>
+      <p>Search 99 parks in Osaka Prefecture by city, facilities and name, or find parks near you. Facility information includes <strong>only what the operator has confirmed</strong>, with the date it was checked.</p>
+      <!-- /BUILD:intro -->
+    </section>
+
+    <section class="filters" aria-label="Filters">
+      <div class="near-row" id="near-row" hidden>
+        <button type="button" id="near-btn" class="btn near-btn">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Parks near me
+        </button>
+        <span id="near-status" class="near-status" role="status">Your location is used only on this device. It is not sent or saved.</span>
+      </div>
+      <div class="filter-row">
+        <label class="search">
+          <span class="visually-hidden">Search by park name</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="Park name (e.g. Nagai, 長居)" autocomplete="off">
+        </label>
+        <label class="select">
+          <span class="visually-hidden">Filter by city</span>
+          <select id="city"><option value="">All cities and towns</option></select>
+        </label>
+        <label class="select">
+          <span class="visually-hidden">Filter by ward</span>
+          <select id="ward" disabled><option value="">All wards</option></select>
+        </label>
+        <label class="select">
+          <span class="visually-hidden">Sort order</span>
+          <select id="sort">
+            <option value="area">Largest first</option>
+            <option value="ward">By area</option>
+            <option value="near" id="sort-near" disabled>Nearest first (your location)</option>
+          </select>
+        </label>
+      </div>
+
+      <fieldset class="facility-filter">
+        <legend>Filter by facilities</legend>
+        <div id="facility-chips" class="chips"></div>
+        <label class="toggle">
+          <input id="include-unknown" type="checkbox" checked>
+          <span>Also show parks where it is "Unknown"</span>
+        </label>
+      </fieldset>
+
+      <p class="notice" id="unknown-notice" role="status">
+        <span class="badge badge-unknown">? Unknown</span>
+        <span id="unknown-notice-text">Facility information is being checked, so everything is shown as "Unknown".</span>
+      </p>
+    </section>
+
+    <div class="layout">
+      <section class="map-pane" aria-label="Map">
+        <div id="map" role="region" aria-label="Map of parks"></div>
+      </section>
+
+      <section class="list-pane" aria-label="Park list">
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <ul id="park-list" class="park-list"></ul>
+        <p id="empty" class="empty" hidden>No parks match your filters. Try removing some filters or turn on "Also show parks where it is Unknown".</p>
+      </section>
+    </div>
+
+    <!-- BUILD:areas -->
+    <section class="area-index" aria-labelledby="area-index-title">
+      <h2 id="area-index-title">Browse by city</h2>
+      <ul class="area-index-list">
+        <li><a class="city-link" href="area/osaka/">Osaka City (40)</a>
+          <ul class="ward-links"><li><a href="area/osaka/kita/">Kita Ward (4)</a></li><li><a href="area/osaka/miyakojima/">Miyakojima Ward (1)</a></li><li><a href="area/osaka/fukushima/">Fukushima Ward (1)</a></li><li><a href="area/osaka/konohana/">Konohana Ward (2)</a></li><li><a href="area/osaka/chuo/">Chuo Ward (2)</a></li><li><a href="area/osaka/nishi/">Nishi Ward (2)</a></li><li><a href="area/osaka/minato/">Minato Ward (1)</a></li><li><a href="area/osaka/taisho/">Taisho Ward (3)</a></li><li><a href="area/osaka/tennoji/">Tennoji Ward (2)</a></li><li><a href="area/osaka/nishiyodogawa/">Nishiyodogawa Ward (3)</a></li><li><a href="area/osaka/yodogawa/">Yodogawa Ward (2)</a></li><li><a href="area/osaka/ikuno/">Ikuno Ward (2)</a></li><li><a href="area/osaka/asahi/">Asahi Ward (2)</a></li><li><a href="area/osaka/tsurumi/">Tsurumi Ward (1)</a></li><li><a href="area/osaka/abeno/">Abeno Ward (2)</a></li><li><a href="area/osaka/suminoe/">Suminoe Ward (3)</a></li><li><a href="area/osaka/sumiyoshi/">Sumiyoshi Ward (2)</a></li><li><a href="area/osaka/higashisumiyoshi/">Higashisumiyoshi Ward (2)</a></li><li><a href="area/osaka/hirano/">Hirano Ward (1)</a></li><li><a href="area/osaka/nishinari/">Nishinari Ward (2)</a></li></ul>
+        </li>
+        <li><a class="city-link" href="area/sakai/">Sakai City (26)</a>
+          <ul class="ward-links"><li><a href="area/sakai/sakai/">Sakai Ward (3)</a></li><li><a href="area/sakai/naka/">Naka Ward (1)</a></li><li><a href="area/sakai/higashi/">Higashi Ward (1)</a></li><li><a href="area/sakai/nishi/">Nishi Ward (2)</a></li><li><a href="area/sakai/minami/">Minami Ward (16)</a></li><li><a href="area/sakai/kita/">Kita Ward (2)</a></li><li><a href="area/sakai/mihara/">Mihara Ward (1)</a></li></ul>
+        </li>
+        <li><a class="city-link" href="area/kishiwada/">Kishiwada City (1)</a></li>
+        <li><a class="city-link" href="area/toyonaka/">Toyonaka City (3)</a></li>
+        <li><a class="city-link" href="area/suita/">Suita City (1)</a></li>
+        <li><a class="city-link" href="area/takatsuki/">Takatsuki City (7)</a></li>
+        <li><a class="city-link" href="area/kaizuka/">Kaizuka City (2)</a></li>
+        <li><a class="city-link" href="area/hirakata/">Hirakata City (4)</a></li>
+        <li><a class="city-link" href="area/ibaraki/">Ibaraki City (2)</a></li>
+        <li><a class="city-link" href="area/yao/">Yao City (1)</a></li>
+        <li><a class="city-link" href="area/izumisano/">Izumisano City (1)</a></li>
+        <li><a class="city-link" href="area/tondabayashi/">Tondabayashi City (1)</a></li>
+        <li><a class="city-link" href="area/neyagawa/">Neyagawa City (2)</a></li>
+        <li><a class="city-link" href="area/kawachinagano/">Kawachinagano City (2)</a></li>
+        <li><a class="city-link" href="area/daito/">Daito City (1)</a></li>
+        <li><a class="city-link" href="area/minoh/">Minoh City (1)</a></li>
+        <li><a class="city-link" href="area/habikino/">Habikino City (1)</a></li>
+        <li><a class="city-link" href="area/higashiosaka/">Higashiosaka City (2)</a></li>
+        <li><a class="city-link" href="area/misaki/">Misaki Town (1)</a></li>
+      </ul>
+    </section>
+    <!-- /BUILD:areas -->
+
+    <section class="area-index" aria-labelledby="about-site-title">
+      <h2 id="about-site-title">About this site</h2>
+      <p>Osaka Park Finder is the English version of <span lang="ja">おおさか公園さがし</span>, an unofficial park guide run by Park-loving Owl (<span lang="ja">公園好きフクロウ</span>), who works in park management in Osaka. Facility information is based only on public information such as official websites. <a href="about.html">Read more</a></p>
+    </section>
+  </main>
+
+  <!-- 公園詳細モーダル -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="about.html">About this site</a>
+        <a href="about.html#data">Data sources</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="../" hreflang="ja" lang="ja">日本語版</a>
+      </div>
+
+      <div class="credit">
+        <h2>Data sources</h2>
+        <ul>
+          <!-- BUILD:credit -->
+          <li><span lang="ja">「マップナビおおさか オープンデータ 施設情報ポイントデータ（公園・スポーツ）（大阪市）」</span>
+            <a href="https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html" target="_blank" rel="noopener">https://www.city.osaka.lg.jp/toshikeikaku/page/0000250227.html</a>
+            / CC BY</li>
+          <li><span lang="ja">「大阪市都市公園一覧表（令和8年4月1日現在）（大阪市建設局）」</span>
+            <a href="https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html" target="_blank" rel="noopener">https://www.city.osaka.lg.jp/kensetsu/page/0000372135.html</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「大阪府営公園一覧（大阪府）」</span>
+            <a href="https://data.bodik.jp/dataset/270008_park_list" target="_blank" rel="noopener">https://data.bodik.jp/dataset/270008_park_list</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「公衆トイレ一覧（大阪府）」</span>
+            <a href="https://data.bodik.jp/dataset/270008_barrier_free_toilet" target="_blank" rel="noopener">https://data.bodik.jp/dataset/270008_barrier_free_toilet</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「OpenStreetMap（© OpenStreetMap contributors）」</span>
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">https://www.openstreetmap.org/copyright</a>
+            / ODbL 1.0</li>
+          <li><span lang="ja">「堺市 公園一覧（堺市）」</span>
+            <a href="https://data.bodik.jp/dataset/271403_sakai_park" target="_blank" rel="noopener">https://data.bodik.jp/dataset/271403_sakai_park</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「公園（高槻市）」</span>
+            <a href="https://data.bodik.jp/dataset/272078_park" target="_blank" rel="noopener">https://data.bodik.jp/dataset/272078_park</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「公衆トイレ一覧（豊中市）」</span>
+            <a href="https://data.bodik.jp/dataset/272035_public_toilet" target="_blank" rel="noopener">https://data.bodik.jp/dataset/272035_public_toilet</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「公衆トイレ一覧（東大阪市）」</span>
+            <a href="https://data.bodik.jp/dataset/272272_13" target="_blank" rel="noopener">https://data.bodik.jp/dataset/272272_13</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「都市公園情報（枚方市）」</span>
+            <a href="https://www.city.hirakata.osaka.jp/0000004691.html" target="_blank" rel="noopener">https://www.city.hirakata.osaka.jp/0000004691.html</a>
+            / <a href="https://creativecommons.org/licenses/by/2.1/jp/" target="_blank" rel="noopener">CC BY 2.1 JP</a></li>
+          <li><span lang="ja">「都市公園一覧（寝屋川市）」</span>
+            <a href="https://data.bodik.jp/dataset/272159_city_park" target="_blank" rel="noopener">https://data.bodik.jp/dataset/272159_city_park</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><span lang="ja">「公園・緑地一覧（貝塚市）」</span>
+            <a href="https://data.bodik.jp/dataset/272086_park" target="_blank" rel="noopener">https://data.bodik.jp/dataset/272086_park</a>
+            / <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <!-- /BUILD:credit -->
+        </ul>
+        <p>* Created by processing the data above (merging names, extracting fields, adding facility information, etc.). Processing details are on each park's Japanese page.<br>
+          * This site is not created or run by Osaka Prefecture or any municipality.<br>
+          * Facility information was checked independently by the operator (the check date is shown on each park page). Please check the official information before you go.</p>
+        <p>Map: <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">GSI Tiles (Geospatial Information Authority of Japan)</a></p>
+      </div>
+
+      <div class="disclaimer">
+        <h2>Before you go</h2>
+        <p>Information is as of each park's check date. Facilities, fees and rules may have changed. Please check the official information for each park before you go. The operator is not responsible for any loss resulting from the use of this information.</p>
+        <p>This English version is a translation of the Japanese site (<span lang="ja">おおさか公園さがし</span>); if they differ, the Japanese version takes precedence.</p>
+      </div>
+
+      <p class="copyright">© Osaka Park Finder (unofficial) · Run by Park-loving Owl</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
