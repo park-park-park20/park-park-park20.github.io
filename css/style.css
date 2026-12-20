@@ -345,3 +345,7 @@ img, svg { vertical-align: middle; }
   .talk-icon img { width: 40px; height: 40px; }
   .talk-bubble { max-width: calc(100% - 56px); }
 }
+
+/* コラムの見出しを強調（2026-12-21）：緑の帯に白文字で、項目の区切りをはっきりさせる */
+.column-article h2 { font-size: 19px; line-height: 1.45; margin: 40px 0 14px; padding: 10px 14px; border-left: none; border-radius: 10px; background: var(--green); color: #fff; }
+.column-article h3 { font-size: 16px; margin: 22px 0 6px; padding: 2px 0 4px 10px; border-left: 4px solid var(--green); border-bottom: 1px dashed var(--line); }
