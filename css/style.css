@@ -349,3 +349,12 @@ img, svg { vertical-align: middle; }
 /* コラムの見出しを強調（2026-12-21）：緑の帯に白文字で、項目の区切りをはっきりさせる */
 .column-article h2 { font-size: 19px; line-height: 1.45; margin: 40px 0 14px; padding: 10px 14px; border-left: none; border-radius: 10px; background: var(--green); color: #fff; }
 .column-article h3 { font-size: 16px; margin: 22px 0 6px; padding: 2px 0 4px 10px; border-left: 4px solid var(--green); border-bottom: 1px dashed var(--line); }
+
+/* note 有料記事の案内（2026-12-22） */
+.note-promo { display: flex; gap: 14px; align-items: center; border: 2px solid #e2a62b; background: #fffaf0; border-radius: 14px; padding: 12px 14px; margin: 22px 0; }
+.note-promo img { flex: 0 0 auto; width: 200px; height: auto; border-radius: 8px; }
+.note-promo-label { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: #e2562b; border-radius: 999px; padding: 2px 10px; margin: 0 0 4px; }
+.note-promo-title { font-weight: 700; margin: 2px 0 4px; line-height: 1.5; }
+.note-promo-text { font-size: 14px; color: var(--ink-sub); margin: 0 0 8px; }
+.note-promo .btn { display: inline-block; }
+@media (max-width: 560px) { .note-promo { flex-direction: column; align-items: stretch; } .note-promo img { width: 100%; } }
