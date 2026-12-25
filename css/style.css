@@ -358,3 +358,13 @@ img, svg { vertical-align: middle; }
 .note-promo-text { font-size: 14px; color: var(--ink-sub); margin: 0 0 8px; }
 .note-promo .btn { display: inline-block; }
 @media (max-width: 560px) { .note-promo { flex-direction: column; align-items: stretch; } .note-promo img { width: 100%; } }
+
+/* コラムの「解説」囲み（2026-12-25）：法令・公的資料をもとにした補足。オーナーの話（吹き出し）と区別する */
+.column-kaisetsu { border: 2px solid #8fb3d1; background: #f4f8fc; border-radius: 12px; padding: 12px 16px; margin: 18px 0; }
+.column-kaisetsu p, .column-kaisetsu li { margin: 6px 0; line-height: 1.8; }
+.column-kaisetsu ul { margin: 6px 0; padding-left: 1.3em; }
+.column-kaisetsu-title { font-weight: 700; color: #2f5d85; }
+.column-kaisetsu-title::before { content: "解説"; display: inline-block; background: #2f5d85; color: #fff; font-size: 0.78em; border-radius: 999px; padding: 1px 10px; margin-right: 8px; vertical-align: 0.1em; }
+.column-kaisetsu blockquote { margin: 8px 0; padding: 6px 12px; border-left: 3px solid #8fb3d1; background: #fff; font-size: 0.95em; }
+.column-source { font-size: 0.82em; color: #5a6a78; border-top: 1px dashed #c5d6e5; padding-top: 6px; margin-top: 10px !important; }
+.column-source a { color: #2f5d85; }
